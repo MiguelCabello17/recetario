@@ -1103,16 +1103,16 @@ form.hero-row .btn { flex: none; }
   /* Secciones del súper, en el orden en que se suele recorrer. La primera regla que encaja gana. */
   var PASILLOS = [
     ["congelados", "Congelados", "c-pescado", /\bedamame/],
-    ["bebidas", "Vinos y bebidas", "c-aperitivo", /\bvinos?\b|cerveza|brandy|pedro ximenez/],
-    ["conservas", "Conservas, caldos y salsas", "c-sopa", /leche de coco|tomate (triturado|concentrado|frito)|tomates? secos|caldo|\batun\b|ventresca|anchoa|aceitunas|alcaparra|pepinillo|piparra|garbanzos? cocidos|salsa|soja|mayonesa|mostaza|ketchup|tabasco|gochujang|sriracha|tahini|crema de cacahuete|worcestershire|vinagre|mirin/],
-    ["pescaderia", "Pescadería", "c-pescado", /salmon|merluza|gamba|gambon|langostino|almeja|bacalao|pescado|marisco/],
-    ["despensa", "Pasta, arroz, legumbres y harinas", "c-arroz", /pasta|espagueti|tagliatelle|macarron|fideo|udon|lasana|trofie|linguine|arroz|quinoa|lenteja|garbanzo|alubia|harina|pan rallado|maicena/],
+    ["bebidas", "Vinos y bebidas", "c-aperitivo", /^(?!.*vinagre).*(\bvinos?\b|cerveza|brandy|pedro ximenez)/],
+    ["conservas", "Conservas, caldos y salsas", "c-sopa", /leche de coco|tomate (triturado|concentrado|frito)|tomates? secos|caldo|\batun\b(?! fresco)|ventresca|choricero|anchoa|aceitunas|alcaparra|pepinillo|piparra|garbanzos? cocidos|salsa|soja|mayonesa|mostaza|ketchup|tabasco|gochujang|sriracha|tahini|crema de cacahuete|worcestershire|vinagre|mirin|alioli/],
+    ["pescaderia", "Pescadería", "c-pescado", /salmon|merluza|gamba|gambon|langostino|almeja|bacalao|pescado|marisco|atun fresco|sepia|calamar|pulpo|mejillon|dorada|lubina|sardina|boqueron|caballa|chipiron|vieira/],
+    ["despensa", "Pasta, arroz, legumbres y harinas", "c-arroz", /pasta|espagueti|tagliatelle|macarron|fideo|udon|lasana|trofie|linguine|arroz|quinoa|lenteja|garbanzo|alubia|\bfabes\b|harina|pan rallado|maicena|tortillas? de (maiz|trigo)|canelon/],
     ["basicos", "Aceite, especias y básicos", "c-otros", /aceite|\bsal\b|pimienta|comino|pimenton|oregano|curry|garam|nuez moscada|canela|laurel|tomillo|romero|cayena|guindilla|azafran|curcuma|colorante|ajo en polvo|\bagua\b/],
-    ["carniceria", "Carnicería y charcutería", "c-carne", /pollo|pechuga|contramuslo|alita|muslo|ternera|cerdo|carne|solomillo|costilla|panceta|bacon|chorizo|morcill|jamon|guanciale|pavo|carrillera/],
-    ["lacteos", "Lácteos, huevos y frescos", "c-huevo", /leche|nata|yogur|queso|mantequilla|huevo|yema|claras|parmesano|pecorino|grana padano|feta|mozzarella|cottage|masa quebrada/],
-    ["desayuno", "Desayuno, dulce y frutos secos", "c-postre", /azucar|miel|cacao|chocolate|avena|chia|vainilla|levadura|bicarbonato|nueces|pinones|sesamo|pipas|nachos/],
+    ["carniceria", "Carnicería y charcutería", "c-carne", /pollo|pechuga|contramuslo|alita|muslo|ternera|cerdo|carne|solomillo|costilla|panceta|bacon|chorizo|morcill|jamon|guanciale|pavo|carrillera|secreto|lacon/],
+    ["lacteos", "Lácteos, huevos y frescos", "c-huevo", /leche|nata|yogur|queso|mantequilla|huevo|yema|claras|parmesano|pecorino|grana padano|feta|mozzarella|cottage|masa quebrada|tofu/],
+    ["desayuno", "Desayuno, dulce y frutos secos", "c-postre", /azucar|miel|cacao|chocolate|avena|chia|vainilla|levadura|bicarbonato|nueces|\bpinones|sesamo|pipas|nachos|almendra|\bcoco\b|\bpasas\b|arandanos|galleta|cacahuete/],
     ["panaderia", "Panadería", "c-horno", /\bpan\b|\bpanes\b/],
-    ["fruteria", "Fruta y verdura", "c-ensalada", /cebolla|cebolleta|\bajos?\b|puerro|zanahoria|patata|tomate|pimiento|calabac|calabaza|berenjena|espinaca|lechuga|pepino|aguacate|limon|\blima\b|platano|frutos rojos|setas|shiitake|champinon|apio|chalota|jengibre|albahaca|perejil|cilantro|menta|cebollino|boniato|jalapeno|chile|crudites/]
+    ["fruteria", "Fruta y verdura", "c-ensalada", /cebolla|cebolleta|\bajos?\b|puerro|zanahoria|patata|tomate|pimiento|calabac|calabaza|berenjena|espinaca|lechuga|pepino|aguacate|limon|\blima\b|platano|frutos rojos|setas|shiitake|champinon|apio|chalota|jengibre|albahaca|perejil|cilantro|menta|cebollino|boniato|jalapeno|chile|crudites|\bcol\b|lombarda|judias? verdes?|guisante|alcachofa|coliflor|brocoli|hierbabuena|eneldo|manzana/]
   ];
   var ORDEN_PASILLOS = ["fruteria", "carniceria", "pescaderia", "lacteos", "panaderia", "despensa", "conservas", "desayuno", "basicos", "bebidas", "congelados", "otros"];
   function pasillo(t) {
@@ -1301,6 +1301,7 @@ form.hero-row .btn { flex: none; }
   function plural(w) {
     if (/[sx]$/i.test(w) || METRIC.test(w)) return w;
     if (/ón$/.test(w)) return w.slice(0, -2) + "ones";
+    if (/[áéíú]n$/.test(w)) return w.slice(0, -2) + { "á": "a", "é": "e", "í": "i", "ú": "u" }[w.slice(-2, -1)] + "nes";
     if (/z$/.test(w)) return w.slice(0, -1) + "ces";
     if (/[aeiouáéó]$/i.test(w)) return w + "s";
     if (/[a-zñ]$/i.test(w)) return w + "es";
@@ -1902,10 +1903,10 @@ form.hero-row .btn { flex: none; }
      Alérgenos y sustituciones
      ========================================================== */
   var ALERG = [
-    { k: "gluten", label: "Gluten", re: /\b(harinas?|pan|panes|panko|pasta|espaguetis?|macarrones|fideos?|tallarines|cuscus|bulgur|cebada|centeno|trigo|cerveza|galletas?|bizcochos?|masa quebrada|hojaldre|seitan|salsa de soja|lasanas?|tortillas? de trigo|picatostes|rebozad\w*|empanad\w*|croutons?)\b/, no: /sin gluten|harina de (arroz|maiz|garbanzo)|maicena|pan sin/ },
+    { k: "gluten", label: "Gluten", re: /\b(harinas?|pan|panes|panko|pasta|espaguetis?|macarrones|fideos?|tallarines|cuscus|bulgur|cebada|centeno|trigo|cerveza|galletas?|bizcochos?|masa quebrada|hojaldre|seitan|salsa de soja|lasanas?|tortillas? de trigo|picatostes|rebozad\w*|empanad\w*|croutons?|avena)\b/, no: /sin gluten|harina de (arroz|maiz|garbanzo)|maicena|pan sin|bebida de avena|leche de avena/ },
     { k: "lactosa", label: "Lactosa", re: /\b(leche|nata|quesos?|mantequilla|yogur\w*|mascarpone|parmesano|mozzarella|requeson|bechamel|kefir|crema fresca|ricotta|burrata|cuajada|ghee|feta)\b/, no: /leche de (coco|avena|almendras?|soja|arroz)|sin lactosa|vegetal/ },
     { k: "huevo", label: "Huevo", re: /\b(huevos?|yemas?|claras?|mayonesa|alioli)\b/ },
-    { k: "frutos", label: "Frutos secos", re: /\b(almendras?|nuez|nueces|avellanas?|anacardos?|pistachos?|pinones|pinon|cacahuetes?|pecanas?|macadamias?)\b/ },
+    { k: "frutos", label: "Frutos secos", re: /\b(almendras?|nuez|nueces|avellanas?|anacardos?|pistachos?|pinones|pinon|cacahuetes?|pecanas?|macadamias?)\b/, no: /nuez moscada/ },
     { k: "pescado", label: "Pescado", re: /\b(atun|salmon|bacalao|merluza|sardinas?|anchoas?|boquerones|ventresca|caballa|dorada|lubina|rape|bonito|pescados?|trucha|lenguado|emperador|melva|surimi)\b/ },
     { k: "marisco", label: "Marisco", re: /\b(gambas?|langostinos?|mejillones|almejas?|calamar\w*|sepia|pulpo|chipirones|cigalas?|berberechos?|marisco\w*|navajas?|vieiras?)\b/ },
     { k: "soja", label: "Soja", re: /\b(soja|tofu|edamame|tempeh|miso)\b/, no: /salsa de soja/ },

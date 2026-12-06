@@ -2579,5 +2579,2446 @@
       "fibra": 6,
       "estimada": true
     }
+  },
+  {
+    "id": "bacalao-vizcaina",
+    "titulo": "Bacalao a la vizcaína",
+    "categoria": "Pescados y mariscos",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "50 min"
+    },
+    "resumen": "Lomos de bacalao confitados en una salsa de pimiento choricero y cebolla pochada, el clásico vasco.",
+    "ingredientes": [
+      {
+        "items": [
+          "4 lomos de bacalao desalado (unos 600 g)",
+          "2 cebollas",
+          "3 dientes de ajo",
+          "4 pimientos choriceros (o 2 cucharadas de carne de pimiento choricero)",
+          "400 g de tomate triturado",
+          "1 cucharada de harina",
+          "4 cucharadas de aceite de oliva",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Si usas pimientos choriceros secos, ponlos en agua caliente 20 min y saca la carne con una cuchara.",
+      "Pica la cebolla y el ajo y pócalos en el aceite a fuego suave 20 min, hasta que estén muy blandos.",
+      "Añade la carne del choricero y el tomate, cocina 15 min y tritura la salsa. Prueba de sal.",
+      "Seca el bacalao, pásalo por harina y dóralo en una sartén con un poco de aceite, 2 min por cada lado.",
+      "Pon el bacalao en la salsa con la piel hacia arriba y cuécelo a fuego muy suave 5 min, moviendo la cazuela."
+    ],
+    "notas": [
+      "El bacalao desalado congelado te ahorra las 48 h de remojo.",
+      "Mejora de un día para otro."
+    ],
+    "nutricion": {
+      "kcal": 330,
+      "proteina": 32,
+      "hidratos": 14,
+      "grasa": 15,
+      "fibra": 4,
+      "estimada": true
+    }
+  },
+  {
+    "id": "atun-encebollado",
+    "titulo": "Atún encebollado",
+    "categoria": "Pescados y mariscos",
+    "etiquetas": [],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "40 min"
+    },
+    "resumen": "Tacos de atún fresco sobre mucha cebolla caramelizada con laurel, pimentón y vino blanco.",
+    "ingredientes": [
+      {
+        "items": [
+          "600 g de atún fresco en tacos",
+          "3 cebollas grandes",
+          "2 dientes de ajo",
+          "1 hoja de laurel",
+          "100 ml de vino blanco",
+          "1 cucharadita de pimentón dulce",
+          "4 cucharadas de aceite de oliva",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Corta la cebolla en juliana y lamina el ajo. Pócalos con el laurel en el aceite a fuego suave 25 min, hasta que la cebolla esté dorada y dulce.",
+      "Añade el pimentón, remueve y vierte el vino. Deja que se evapore 3 min.",
+      "Salpimienta el atún, sube el fuego a medio-alto y añádelo. Cocina 3-4 min, removiendo con cuidado: por dentro debe quedar rosado.",
+      "Apaga el fuego y deja reposar 5 min antes de servir."
+    ],
+    "notas": [
+      "No lo cocines más de la cuenta: el atún pasado queda seco.",
+      "También se hace con bonito en temporada (verano)."
+    ],
+    "nutricion": {
+      "kcal": 340,
+      "proteina": 36,
+      "hidratos": 12,
+      "grasa": 15,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "mejillones-marinera",
+    "titulo": "Mejillones a la marinera",
+    "categoria": "Pescados y mariscos",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "25 min"
+    },
+    "resumen": "Mejillones abiertos al vapor con vino y servidos en una salsa de tomate, pimentón y su propio caldo.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 kg de mejillones",
+          "1 cebolla",
+          "2 dientes de ajo",
+          "200 g de tomate triturado",
+          "100 ml de vino blanco",
+          "1 cucharadita de pimentón dulce",
+          "1 guindilla (opcional)",
+          "1 cucharada de harina",
+          "2 cucharadas de aceite de oliva",
+          "Perejil fresco"
+        ]
+      }
+    ],
+    "pasos": [
+      "Limpia los mejillones: quita las barbas y tira los que estén abiertos o rotos.",
+      "Ponlos en una cazuela con el vino, tapa y cuécelos a fuego fuerte 4-5 min, hasta que se abran. Quita media concha y cuela el caldo.",
+      "Sofríe la cebolla y el ajo picados con la guindilla 8 min. Añade la harina y el pimentón, remueve 1 min y agrega el tomate y 150 ml del caldo colado. Cocina 10 min.",
+      "Echa los mejillones, remueve 2 min y termina con perejil picado."
+    ],
+    "notas": [
+      "Ten pan a mano para la salsa."
+    ],
+    "nutricion": {
+      "kcal": 360,
+      "proteina": 30,
+      "hidratos": 18,
+      "grasa": 16,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "dorada-espalda",
+    "titulo": "Dorada a la espalda con patatas",
+    "categoria": "Pescados y mariscos",
+    "etiquetas": [],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "30 min"
+    },
+    "resumen": "Dorada abierta al horno sobre una cama de patata fina y regada con un refrito de ajo, guindilla y vinagre.",
+    "ingredientes": [
+      {
+        "items": [
+          "2 doradas de ración abiertas a la espalda (pídelo en la pescadería)",
+          "2 patatas medianas",
+          "4 dientes de ajo",
+          "1 guindilla",
+          "4 cucharadas de aceite de oliva",
+          "1 cucharada de vinagre de vino",
+          "Perejil fresco",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 200 °C.",
+      "Corta las patatas en rodajas finas, mézclalas con 1 cucharada de aceite y sal y hornéalas 15 min en una bandeja.",
+      "Pon las doradas encima con la piel hacia abajo, sálalas y hornea 12-15 min, hasta que la carne se separe de la espina.",
+      "Mientras, dora el ajo laminado y la guindilla en el resto del aceite 2 min. Fuera del fuego, añade el vinagre con cuidado (salpica).",
+      "Riega las doradas con el refrito y espolvorea perejil al servir."
+    ],
+    "notas": [
+      "Sirve igual con lubina."
+    ],
+    "nutricion": {
+      "kcal": 420,
+      "proteina": 38,
+      "hidratos": 22,
+      "grasa": 20,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "sepia-plancha-alioli",
+    "titulo": "Sepia a la plancha con alioli ligero",
+    "categoria": "Pescados y mariscos",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "20 min"
+    },
+    "resumen": "Sepia muy dorada a la plancha con majado de ajo y perejil, y un alioli de yogur para mojar.",
+    "ingredientes": [
+      {
+        "grupo": "Sepia",
+        "items": [
+          "600 g de sepia limpia",
+          "2 dientes de ajo",
+          "Perejil fresco",
+          "3 cucharadas de aceite de oliva",
+          "½ limón",
+          "Sal gruesa"
+        ]
+      },
+      {
+        "grupo": "Alioli ligero",
+        "items": [
+          "125 g de yogur griego",
+          "1 diente de ajo",
+          "1 cucharadita de aceite de oliva",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Corta la sepia en tiras o dados y sécala muy bien con papel.",
+      "Pica el ajo y el perejil y mézclalos con 2 cucharadas de aceite.",
+      "Calienta la plancha al máximo con el resto del aceite y haz la sepia 3-4 min, sin moverla al principio, hasta que dore.",
+      "Fuera del fuego, riégala con el majado, un chorro de limón y sal gruesa.",
+      "Para el alioli, mezcla el yogur con el ajo rallado, el aceite y una pizca de sal."
+    ],
+    "notas": [
+      "La sepia congelada sale muy tierna: descongélala en la nevera y sécala bien."
+    ],
+    "nutricion": {
+      "kcal": 400,
+      "proteina": 42,
+      "hidratos": 6,
+      "grasa": 22,
+      "fibra": 1,
+      "estimada": true
+    }
+  },
+  {
+    "id": "pulpo-gallega",
+    "titulo": "Pulpo a la gallega con cachelos",
+    "categoria": "Pescados y mariscos",
+    "etiquetas": [],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "30 min"
+    },
+    "resumen": "Pulpo cocido sobre patata, con sal gruesa, pimentón de la Vera y buen aceite.",
+    "ingredientes": [
+      {
+        "items": [
+          "2 patas de pulpo cocido (unos 500 g)",
+          "4 patatas medianas",
+          "1 cucharada de pimentón de la Vera (dulce, o mitad picante)",
+          "4 cucharadas de aceite de oliva virgen extra",
+          "Sal gruesa"
+        ]
+      }
+    ],
+    "pasos": [
+      "Cuece las patatas con piel en agua con sal 20-25 min, hasta que estén tiernas.",
+      "Los últimos 2 min, mete el pulpo en el mismo agua para templarlo.",
+      "Pela las patatas y córtalas en rodajas gruesas. Corta el pulpo con tijeras en rodajas de 1 cm.",
+      "Pon las patatas en una tabla o plato, el pulpo encima, y termina con sal gruesa, pimentón y el aceite."
+    ],
+    "notas": [
+      "El pulpo ya cocido que venden envasado funciona muy bien y ahorra 1 h de cocción."
+    ],
+    "nutricion": {
+      "kcal": 460,
+      "proteina": 40,
+      "hidratos": 34,
+      "grasa": 17,
+      "fibra": 4,
+      "estimada": true
+    }
+  },
+  {
+    "id": "salmon-papillote",
+    "titulo": "Salmón en papillote con verduras",
+    "categoria": "Pescados y mariscos",
+    "etiquetas": [
+      "Rápida",
+      "Ligera"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "30 min"
+    },
+    "resumen": "Salmón cocinado al vapor dentro de un paquete de papel con calabacín, zanahoria, puerro y limón.",
+    "ingredientes": [
+      {
+        "items": [
+          "2 lomos de salmón (unos 300 g)",
+          "1 calabacín",
+          "1 zanahoria",
+          "½ puerro",
+          "1 limón",
+          "2 ramitas de eneldo o tomillo",
+          "1 cucharada de aceite de oliva",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 200 °C.",
+      "Corta las verduras en bastones finos.",
+      "En dos hojas de papel de horno, pon las verduras, el salmón encima, sal, pimienta, rodajas de limón, las hierbas y un hilo de aceite. Cierra bien los paquetes doblando los bordes.",
+      "Hornea 15 min y abre los paquetes en la mesa."
+    ],
+    "notas": [
+      "El vapor queda dentro: el salmón sale jugoso y casi no se mancha nada."
+    ],
+    "nutricion": {
+      "kcal": 420,
+      "proteina": 32,
+      "hidratos": 10,
+      "grasa": 28,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "tacos-pescado",
+    "titulo": "Tacos de pescado con salsa de yogur",
+    "categoria": "Pescados y mariscos",
+    "etiquetas": [
+      "Rápida",
+      "Picante"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "25 min"
+    },
+    "resumen": "Pescado blanco especiado en tortillas de maíz con col lombarda, aguacate y salsa de yogur picante.",
+    "ingredientes": [
+      {
+        "grupo": "Tacos",
+        "items": [
+          "500 g de merluza o bacalao en lomos",
+          "8 tortillas de maíz pequeñas",
+          "1 cucharadita de pimentón ahumado",
+          "1 cucharadita de comino",
+          "½ col lombarda pequeña",
+          "1 aguacate",
+          "1 lima",
+          "Cilantro fresco",
+          "1 cucharada de aceite",
+          "Sal"
+        ]
+      },
+      {
+        "grupo": "Salsa",
+        "items": [
+          "125 g de yogur griego",
+          "1 cucharadita de salsa picante (tipo sriracha)",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Mezcla el pimentón, el comino y la sal y unta el pescado.",
+      "Hazlo en una sartén con el aceite 3 min por cada lado y desmígalo en trozos grandes.",
+      "Corta la col muy fina y alíñala con el zumo de media lima y sal.",
+      "Mezcla el yogur con la salsa picante y una pizca de sal.",
+      "Calienta las tortillas 30 s por cada lado y monta: col, pescado, aguacate, salsa y cilantro. Sirve con gajos de lima."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 380,
+      "proteina": 28,
+      "hidratos": 32,
+      "grasa": 15,
+      "fibra": 7,
+      "estimada": true
+    }
+  },
+  {
+    "id": "fajitas-pollo",
+    "titulo": "Fajitas de pollo",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "25 min"
+    },
+    "resumen": "Tiras de pollo marinadas con comino y pimentón ahumado, salteadas con pimientos y cebolla.",
+    "ingredientes": [
+      {
+        "grupo": "Fajitas",
+        "items": [
+          "600 g de pechuga de pollo en tiras",
+          "1 pimiento rojo",
+          "1 pimiento verde",
+          "1 cebolla",
+          "8 tortillas de trigo",
+          "1 cucharadita de comino",
+          "1 cucharadita de pimentón ahumado",
+          "½ cucharadita de ajo en polvo",
+          "1 lima",
+          "2 cucharadas de aceite",
+          "Sal"
+        ]
+      },
+      {
+        "grupo": "Para servir",
+        "items": [
+          "125 g de yogur griego",
+          "1 tomate"
+        ]
+      }
+    ],
+    "pasos": [
+      "Mezcla el pollo con las especias, sal, el zumo de la lima y 1 cucharada de aceite. Deja 10 min.",
+      "Corta los pimientos y la cebolla en tiras.",
+      "En una sartén muy caliente con el resto del aceite, haz el pollo 5-6 min y apártalo.",
+      "En la misma sartén, saltea las verduras 5 min, que queden algo crujientes, y junta con el pollo.",
+      "Calienta las tortillas y sirve con el yogur y el tomate en dados."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 530,
+      "proteina": 42,
+      "hidratos": 52,
+      "grasa": 16,
+      "fibra": 5,
+      "estimada": true
+    }
+  },
+  {
+    "id": "pollo-tikka-masala",
+    "titulo": "Pollo tikka masala",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Picante",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "45 min (+30 de marinado)"
+    },
+    "resumen": "Contramuslos marinados en yogur y especias, tostados y terminados en una salsa de tomate con nata.",
+    "ingredientes": [
+      {
+        "grupo": "Pollo marinado",
+        "items": [
+          "700 g de contramuslos de pollo deshuesados",
+          "200 g de yogur natural",
+          "2 cucharaditas de garam masala",
+          "1 cucharadita de cúrcuma",
+          "1 cucharadita de comino",
+          "1 cucharadita de pimentón picante o chile en polvo",
+          "Sal"
+        ]
+      },
+      {
+        "grupo": "Salsa",
+        "items": [
+          "1 cebolla",
+          "3 dientes de ajo",
+          "1 trozo de jengibre fresco de 3 cm",
+          "400 g de tomate triturado",
+          "100 ml de nata para cocinar",
+          "1 cucharada de aceite",
+          "Cilantro fresco"
+        ]
+      }
+    ],
+    "pasos": [
+      "Corta el pollo en trozos y mézclalo con el yogur, la mitad de las especias y sal. Déjalo 30 min (o toda la noche en la nevera).",
+      "Dora el pollo en una sartén muy caliente 6-8 min, hasta que se tueste por fuera. Apártalo.",
+      "Sofríe la cebolla picada en el aceite 8 min. Añade el ajo y el jengibre rallados 1 min y el resto de especias 30 s.",
+      "Agrega el tomate y cocina 10 min. Tritúralo si la quieres fina.",
+      "Añade la nata y el pollo y cocina 10 min a fuego suave. Termina con cilantro."
+    ],
+    "notas": [
+      "Con arroz basmati suma unas 200 kcal por ración."
+    ],
+    "nutricion": {
+      "kcal": 430,
+      "proteina": 38,
+      "hidratos": 14,
+      "grasa": 24,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "carrilleras-vino-tinto",
+    "titulo": "Carrilleras al vino tinto",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Fin de semana",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "3 h"
+    },
+    "resumen": "Carrilleras ibéricas guisadas a fuego lento en vino tinto hasta que se deshacen con la cuchara.",
+    "ingredientes": [
+      {
+        "items": [
+          "8 carrilleras de cerdo ibérico (unos 1 kg)",
+          "2 cebollas",
+          "2 zanahorias",
+          "1 puerro",
+          "3 dientes de ajo",
+          "400 ml de vino tinto",
+          "300 ml de caldo de carne",
+          "1 cucharada de harina",
+          "2 hojas de laurel",
+          "3 cucharadas de aceite de oliva",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Limpia las carrilleras de grasa y telillas, salpimiéntalas y pásalas por harina.",
+      "Dóralas en el aceite 2-3 min por cada lado y apártalas.",
+      "En el mismo aceite, pocha las verduras picadas 15 min.",
+      "Vierte el vino y deja que reduzca 5 min a fuego fuerte.",
+      "Vuelve a meter las carrilleras con el caldo y el laurel, tapa y cuece a fuego suave 2 h 30 min (o 45 min en olla exprés).",
+      "Saca las carrilleras, quita el laurel, tritura la salsa y júntalo todo 5 min."
+    ],
+    "notas": [
+      "Están aún mejor al día siguiente.",
+      "Con puré de patata o de boniato quedan redondas."
+    ],
+    "nutricion": {
+      "kcal": 540,
+      "proteina": 42,
+      "hidratos": 14,
+      "grasa": 32,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "hamburguesas-caseras",
+    "titulo": "Hamburguesas caseras de ternera",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Fin de semana"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "25 min"
+    },
+    "resumen": "Hamburguesas jugosas de ternera con cheddar fundido y una salsa rápida de mayonesa, kétchup y mostaza.",
+    "ingredientes": [
+      {
+        "grupo": "Hamburguesas",
+        "items": [
+          "600 g de carne picada de ternera (15 % de grasa)",
+          "1 cucharadita de sal",
+          "Pimienta",
+          "4 panes de hamburguesa",
+          "4 lonchas de queso cheddar",
+          "1 tomate",
+          "½ cebolla morada",
+          "Lechuga",
+          "Pepinillos"
+        ]
+      },
+      {
+        "grupo": "Salsa",
+        "items": [
+          "2 cucharadas de mayonesa",
+          "1 cucharada de kétchup",
+          "1 cucharadita de mostaza"
+        ]
+      }
+    ],
+    "pasos": [
+      "Divide la carne en 4 bolas sin amasarla mucho y aplástalas a 2 cm de grosor. Haz un hueco con el pulgar en el centro para que no se abomben.",
+      "Sala y pon pimienta justo antes de cocinarlas.",
+      "Hazlas en una sartén o plancha muy caliente 3 min, dales la vuelta, pon el queso encima y cocina 3 min más.",
+      "Tuesta los panes por dentro y mezcla los ingredientes de la salsa.",
+      "Monta: pan, salsa, lechuga, hamburguesa, tomate, cebolla y pepinillos."
+    ],
+    "notas": [
+      "La sal dentro de la masa la vuelve compacta: mejor solo por fuera."
+    ],
+    "nutricion": {
+      "kcal": 720,
+      "proteina": 42,
+      "hidratos": 44,
+      "grasa": 42,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "secreto-pimientos",
+    "titulo": "Secreto ibérico con pimientos",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "30 min"
+    },
+    "resumen": "Secreto ibérico a la plancha, cortado en tiras con sal en escamas, sobre pimientos rojos y verdes confitados.",
+    "ingredientes": [
+      {
+        "items": [
+          "600 g de secreto ibérico",
+          "2 pimientos rojos",
+          "2 pimientos verdes italianos",
+          "2 cucharadas de aceite de oliva",
+          "Sal en escamas",
+          "Pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Saca el secreto de la nevera 20 min antes.",
+      "Corta los pimientos en tiras y hazlos en una sartén con el aceite a fuego medio 15 min, removiendo, hasta que estén blandos. Sálalos.",
+      "Calienta una plancha al máximo sin aceite y haz el secreto 4-5 min por cada lado.",
+      "Déjalo reposar 5 min, córtalo en tiras y sírvelo sobre los pimientos con sal en escamas y pimienta."
+    ],
+    "notas": [
+      "Es una carne grasa y sabrosa: con una ensalada verde al lado queda equilibrado."
+    ],
+    "nutricion": {
+      "kcal": 560,
+      "proteina": 27,
+      "hidratos": 9,
+      "grasa": 45,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "pollo-chilindron",
+    "titulo": "Pollo al chilindrón",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "1 h"
+    },
+    "resumen": "Pollo guisado con pimientos rojos, jamón y tomate, el guiso clásico de Aragón y Navarra.",
+    "ingredientes": [
+      {
+        "items": [
+          "8 contramuslos de pollo (o 1 pollo troceado)",
+          "2 pimientos rojos",
+          "1 cebolla",
+          "3 dientes de ajo",
+          "100 g de jamón serrano en taquitos",
+          "400 g de tomate triturado",
+          "100 ml de vino blanco",
+          "1 cucharadita de pimentón dulce",
+          "3 cucharadas de aceite de oliva",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Salpimienta el pollo y dóralo en el aceite 8-10 min. Apártalo.",
+      "En el mismo aceite, haz la cebolla, los pimientos y el ajo en tiras 15 min. Añade el jamón 2 min.",
+      "Echa el pimentón, remueve unos segundos, vierte el vino y deja 2 min. Añade el tomate.",
+      "Vuelve a meter el pollo, tapa y cuece a fuego suave 35 min."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 460,
+      "proteina": 40,
+      "hidratos": 14,
+      "grasa": 26,
+      "fibra": 4,
+      "estimada": true
+    }
+  },
+  {
+    "id": "huevos-rotos-jamon",
+    "titulo": "Huevos rotos con jamón",
+    "categoria": "Huevos y verduras",
+    "etiquetas": [
+      "Fin de semana"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "35 min"
+    },
+    "resumen": "Patatas fritas (o al horno) con huevos de yema líquida y jamón serrano, para romper en la mesa.",
+    "ingredientes": [
+      {
+        "items": [
+          "3 patatas medianas",
+          "4 huevos",
+          "80 g de jamón serrano",
+          "Aceite de oliva para freír (o 2 cucharadas si las haces al horno)",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Corta las patatas en bastones o láminas gruesas.",
+      "Fríelas en abundante aceite a fuego medio 15 min y sube el fuego al final 3 min para dorarlas. Si las haces al horno: 200 °C 30 min con 2 cucharadas de aceite, dándoles la vuelta a mitad.",
+      "Escúrrelas y sálalas.",
+      "Fríe los huevos con puntilla y la yema líquida.",
+      "Pon las patatas en una fuente, los huevos encima y el jamón. Rómpelos en la mesa."
+    ],
+    "notas": [
+      "Al horno ahorras unas 150 kcal por ración."
+    ],
+    "nutricion": {
+      "kcal": 600,
+      "proteina": 26,
+      "hidratos": 40,
+      "grasa": 36,
+      "fibra": 4,
+      "estimada": true
+    }
+  },
+  {
+    "id": "pisto-con-huevo",
+    "titulo": "Pisto manchego con huevo",
+    "categoria": "Huevos y verduras",
+    "etiquetas": [
+      "Vegetariana",
+      "Ligera",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "1 h"
+    },
+    "resumen": "Verduras de huerta pochadas despacio en tomate, con huevos cuajados encima.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 cebolla",
+          "1 pimiento rojo",
+          "1 pimiento verde",
+          "2 calabacines",
+          "1 berenjena",
+          "2 dientes de ajo",
+          "400 g de tomate triturado",
+          "4 huevos",
+          "4 cucharadas de aceite de oliva",
+          "1 cucharadita de azúcar",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pica todas las verduras en dados pequeños, por separado.",
+      "Pocha la cebolla y el ajo en el aceite 10 min. Añade los pimientos y cocina 10 min.",
+      "Agrega el calabacín y la berenjena y cocina 15 min más, removiendo de vez en cuando.",
+      "Echa el tomate, el azúcar y sal y deja a fuego suave 20 min.",
+      "Haz cuatro huecos, casca un huevo en cada uno, tapa y deja 5 min, hasta que cuaje la clara."
+    ],
+    "notas": [
+      "El pisto solo aguanta 4 días en la nevera y se congela bien: haz el doble."
+    ],
+    "nutricion": {
+      "kcal": 280,
+      "proteina": 11,
+      "hidratos": 20,
+      "grasa": 18,
+      "fibra": 7,
+      "estimada": true
+    }
+  },
+  {
+    "id": "revuelto-setas-gambas",
+    "titulo": "Revuelto de setas y gambas",
+    "categoria": "Huevos y verduras",
+    "etiquetas": [
+      "Rápida",
+      "Ligera"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "15 min"
+    },
+    "resumen": "Revuelto jugoso con setas salteadas, gambas y ajo, listo en un cuarto de hora.",
+    "ingredientes": [
+      {
+        "items": [
+          "250 g de setas variadas o champiñones",
+          "150 g de gambas peladas",
+          "4 huevos",
+          "1 diente de ajo",
+          "1 cucharada de aceite de oliva",
+          "Perejil fresco",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Lamina las setas y pica el ajo.",
+      "Saltéalos en el aceite a fuego fuerte 5 min, hasta que las setas doren. Añade las gambas y cocina 1-2 min.",
+      "Baja el fuego, añade los huevos batidos con sal y remueve despacio 1-2 min.",
+      "Retíralo cuando aún esté jugoso y termina con perejil."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 330,
+      "proteina": 32,
+      "hidratos": 5,
+      "grasa": 20,
+      "fibra": 2,
+      "estimada": true
+    }
+  },
+  {
+    "id": "menestra-verduras",
+    "titulo": "Menestra de verduras con jamón",
+    "categoria": "Huevos y verduras",
+    "etiquetas": [
+      "Ligera",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "40 min"
+    },
+    "resumen": "Verduras de temporada cocidas al punto y ligadas con un sofrito de cebolla y jamón.",
+    "ingredientes": [
+      {
+        "items": [
+          "200 g de judías verdes",
+          "200 g de guisantes (congelados)",
+          "4 alcachofas (o 1 bote de corazones)",
+          "2 zanahorias",
+          "200 g de coliflor",
+          "100 g de jamón serrano en taquitos",
+          "1 cebolla",
+          "2 dientes de ajo",
+          "1 cucharada de harina",
+          "2 cucharadas de aceite de oliva",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Corta las judías y las zanahorias en trozos y la coliflor en ramilletes pequeños.",
+      "Cuece las zanahorias y las judías en agua con sal 8 min. Añade la coliflor y los guisantes y cuece 5 min más. Escurre y guarda 200 ml del agua.",
+      "Si usas alcachofas frescas, límpialas y cuécelas 15 min aparte; si son de bote, escúrrelas.",
+      "Sofríe la cebolla y el ajo picados 8 min, añade el jamón 2 min y la harina 1 min.",
+      "Vierte el agua de cocción, remueve y añade todas las verduras. Cocina 5 min."
+    ],
+    "notas": [
+      "Quítale el jamón y es vegetariana."
+    ],
+    "nutricion": {
+      "kcal": 240,
+      "proteina": 14,
+      "hidratos": 22,
+      "grasa": 10,
+      "fibra": 10,
+      "estimada": true
+    }
+  },
+  {
+    "id": "tofu-brocoli-sesamo",
+    "titulo": "Tofu salteado con brócoli y sésamo",
+    "categoria": "Huevos y verduras",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "25 min"
+    },
+    "resumen": "Tofu dorado y crujiente con brócoli en una salsa de soja, miel, ajo y jengibre.",
+    "ingredientes": [
+      {
+        "grupo": "Salteado",
+        "items": [
+          "400 g de tofu firme",
+          "1 brócoli (unos 400 g)",
+          "1 cucharada de aceite",
+          "1 cucharada de semillas de sésamo"
+        ]
+      },
+      {
+        "grupo": "Salsa",
+        "items": [
+          "3 cucharadas de salsa de soja",
+          "1 cucharada de miel",
+          "1 cucharadita de maicena",
+          "2 dientes de ajo",
+          "1 trozo de jengibre fresco de 2 cm"
+        ]
+      }
+    ],
+    "pasos": [
+      "Envuelve el tofu en papel de cocina con un peso encima 10 min para que suelte agua. Córtalo en dados.",
+      "Mezcla la salsa: soja, miel, maicena, 3 cucharadas de agua y el ajo y el jengibre rallados.",
+      "Dora el tofu en una sartén grande con el aceite 8 min, moviéndolo poco, hasta que esté crujiente.",
+      "Añade el brócoli en ramilletes con 3 cucharadas de agua, tapa y cocina 4 min.",
+      "Vierte la salsa y remueve 1-2 min, hasta que espese y brille. Termina con el sésamo."
+    ],
+    "notas": [
+      "Con arroz o fideos de arroz es un plato completo."
+    ],
+    "nutricion": {
+      "kcal": 480,
+      "proteina": 38,
+      "hidratos": 24,
+      "grasa": 26,
+      "fibra": 8,
+      "estimada": true
+    }
+  },
+  {
+    "id": "ensalada-griega",
+    "titulo": "Ensalada griega",
+    "categoria": "Ensaladas",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "15 min"
+    },
+    "resumen": "Tomate, pepino, pimiento y cebolla morada en trozos grandes, con un bloque de feta, aceitunas y orégano.",
+    "ingredientes": [
+      {
+        "items": [
+          "3 tomates maduros",
+          "1 pepino",
+          "½ cebolla morada",
+          "1 pimiento verde",
+          "100 g de queso feta",
+          "12 aceitunas negras de Kalamata",
+          "1 cucharadita de orégano seco",
+          "2 cucharadas de aceite de oliva virgen extra",
+          "1 cucharada de vinagre de vino tinto",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Corta la cebolla en pluma fina y déjala 5 min en agua fría para suavizarla.",
+      "Corta el tomate, el pepino y el pimiento en trozos grandes.",
+      "Mezcla el aceite, el vinagre y una pizca de sal.",
+      "Junta las verduras y la cebolla escurrida con las aceitunas, pon el feta en bloque encima, riega con el aliño y espolvorea el orégano."
+    ],
+    "notas": [
+      "Con 1 lata de garbanzos escurridos pasa a ser plato único."
+    ],
+    "nutricion": {
+      "kcal": 330,
+      "proteina": 10,
+      "hidratos": 14,
+      "grasa": 26,
+      "fibra": 4,
+      "estimada": true
+    }
+  },
+  {
+    "id": "ensaladilla-rusa",
+    "titulo": "Ensaladilla rusa",
+    "categoria": "Ensaladas",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "40 min (+1 h de nevera)"
+    },
+    "resumen": "La ensaladilla de bar, con atún, huevo y aceitunas, y una mayonesa aligerada con yogur.",
+    "ingredientes": [
+      {
+        "items": [
+          "4 patatas medianas (unos 700 g)",
+          "2 zanahorias",
+          "100 g de guisantes",
+          "3 huevos",
+          "2 latas de atún en aceite (unos 160 g escurrido)",
+          "12 aceitunas",
+          "6 cucharadas de mayonesa",
+          "125 g de yogur griego",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Cuece las patatas con piel y las zanahorias en agua con sal 25 min; añade los guisantes los últimos 5 min. Cuece los huevos 10 min aparte.",
+      "Deja enfriar, pela y corta las patatas y las zanahorias en dados pequeños. Pica 2 huevos.",
+      "Mezcla la mayonesa con el yogur y una pizca de sal.",
+      "Junta las verduras, el huevo picado, el atún desmigado y la salsa sin chafar demasiado.",
+      "Decora con el huevo restante y las aceitunas y déjala en la nevera al menos 1 h."
+    ],
+    "notas": [
+      "Mitad mayonesa y mitad yogur griego: queda igual de cremosa con bastante menos grasa."
+    ],
+    "nutricion": {
+      "kcal": 430,
+      "proteina": 20,
+      "hidratos": 34,
+      "grasa": 24,
+      "fibra": 5,
+      "estimada": true
+    }
+  },
+  {
+    "id": "ensalada-garbanzos-pollo-aguacate",
+    "titulo": "Ensalada de garbanzos, pollo y aguacate",
+    "categoria": "Ensaladas",
+    "etiquetas": [
+      "Rápida",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "15 min"
+    },
+    "resumen": "Ensalada completa con garbanzos, pollo a la plancha, aguacate y verduras, aliñada con limón y comino.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 bote de garbanzos cocidos (400 g)",
+          "250 g de pechuga de pollo",
+          "1 aguacate",
+          "10 tomates cherry",
+          "½ pepino",
+          "¼ de cebolla morada",
+          "1 limón",
+          "1 cucharada de aceite de oliva",
+          "1 cucharadita de comino",
+          "Perejil fresco",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Haz el pollo a la plancha con sal y la mitad del comino, 5 min por cada lado. Déjalo templar y córtalo en dados.",
+      "Enjuaga y escurre los garbanzos.",
+      "Corta los tomates por la mitad, el pepino en dados, la cebolla muy fina y el aguacate en trozos.",
+      "Mezcla el zumo del limón, el aceite, el resto del comino y sal, y aliña todo con el perejil picado."
+    ],
+    "notas": [
+      "Para llevar en tupper, añade el aguacate en el momento."
+    ],
+    "nutricion": {
+      "kcal": 500,
+      "proteina": 42,
+      "hidratos": 30,
+      "grasa": 22,
+      "fibra": 12,
+      "estimada": true
+    }
+  },
+  {
+    "id": "ensalada-thai-ternera",
+    "titulo": "Ensalada thai de ternera",
+    "categoria": "Ensaladas",
+    "etiquetas": [
+      "Picante",
+      "Ligera"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "25 min"
+    },
+    "resumen": "Ternera sellada en lonchas finas con lechuga, hierbas frescas y un aliño de lima, salsa de pescado y guindilla.",
+    "ingredientes": [
+      {
+        "grupo": "Ensalada",
+        "items": [
+          "300 g de filete de ternera (cadera o babilla)",
+          "1 lechuga romana",
+          "½ pepino",
+          "1 zanahoria",
+          "¼ de cebolla morada",
+          "1 puñado de cilantro",
+          "1 puñado de hierbabuena",
+          "2 cucharadas de cacahuetes tostados"
+        ]
+      },
+      {
+        "grupo": "Aliño",
+        "items": [
+          "2 cucharadas de salsa de pescado (o de soja)",
+          "1 lima",
+          "1 cucharadita de azúcar",
+          "1 guindilla fresca",
+          "1 diente de ajo"
+        ]
+      }
+    ],
+    "pasos": [
+      "Mezcla el aliño: salsa de pescado, zumo de lima, azúcar, guindilla picada y ajo rallado.",
+      "Sella la ternera en una sartén muy caliente 2 min por cada lado. Déjala reposar 5 min y córtala en lonchas finas.",
+      "Corta la lechuga, el pepino y la zanahoria en tiras y la cebolla muy fina.",
+      "Mezcla las verduras con las hierbas y la carne, riega con el aliño y termina con los cacahuetes picados."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 380,
+      "proteina": 36,
+      "hidratos": 16,
+      "grasa": 18,
+      "fibra": 5,
+      "estimada": true
+    }
+  },
+  {
+    "id": "paella-mixta",
+    "titulo": "Paella mixta",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Fin de semana"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "1 h"
+    },
+    "resumen": "Paella de pollo y marisco con judía plana, pimiento, azafrán y su socarrat.",
+    "ingredientes": [
+      {
+        "items": [
+          "320 g de arroz bomba",
+          "400 g de contramuslo de pollo troceado",
+          "200 g de calamar en anillas",
+          "12 gambas",
+          "1 pimiento rojo",
+          "100 g de judía verde plana",
+          "200 g de tomate triturado",
+          "2 dientes de ajo",
+          "1 cucharadita de pimentón dulce",
+          "1 sobre de azafrán",
+          "1,2 l de caldo de pescado o de pollo caliente",
+          "4 cucharadas de aceite de oliva",
+          "Sal",
+          "1 limón"
+        ]
+      }
+    ],
+    "pasos": [
+      "En la paellera con el aceite, dora las gambas 1 min y apártalas. Dora el pollo con sal 10 min.",
+      "Añade el pimiento en tiras y la judía troceada 5 min, y luego el calamar 3 min.",
+      "Echa el ajo picado y el pimentón, remueve unos segundos y añade el tomate. Cocina 5 min.",
+      "Vierte el caldo con el azafrán, prueba de sal (debe quedar algo salado) y deja hervir 5 min.",
+      "Reparte el arroz por toda la paellera. Cocina 10 min a fuego fuerte y 8 min a fuego medio-bajo, sin remover. Pon las gambas encima los últimos 5 min.",
+      "Déjala reposar 5 min tapada con un paño y sírvela con limón."
+    ],
+    "notas": [
+      "Si al final suena a fritura y huele a tostado, tienes socarrat: 1 min más a fuego fuerte."
+    ],
+    "nutricion": {
+      "kcal": 620,
+      "proteina": 40,
+      "hidratos": 70,
+      "grasa": 18,
+      "fibra": 4,
+      "estimada": true
+    }
+  },
+  {
+    "id": "fideua",
+    "titulo": "Fideuá",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "40 min"
+    },
+    "resumen": "Fideos tostados cocidos en caldo de pescado con sepia y gambas, terminados al gratinador.",
+    "ingredientes": [
+      {
+        "items": [
+          "320 g de fideos gruesos con agujero (fideuá n.º 2)",
+          "300 g de sepia o calamar en dados",
+          "12 gambas",
+          "2 dientes de ajo",
+          "200 g de tomate triturado",
+          "1 cucharadita de pimentón dulce",
+          "1 l de caldo de pescado caliente",
+          "4 cucharadas de aceite de oliva",
+          "Sal",
+          "Alioli para servir"
+        ]
+      }
+    ],
+    "pasos": [
+      "Tuesta los fideos en la paellera con 2 cucharadas de aceite, removiendo, 4-5 min, hasta que estén dorados. Apártalos.",
+      "Con el resto del aceite, dora las gambas 1 min y apártalas. Saltea la sepia 4 min.",
+      "Añade el ajo picado, el pimentón y el tomate y cocina 5 min.",
+      "Echa los fideos y el caldo y cuece a fuego fuerte 8-10 min, sin remover, hasta que se absorba. Pon las gambas encima.",
+      "Mete la paellera bajo el gratinador del horno 2-3 min para que las puntas suban y se tuesten. Sirve con alioli."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 520,
+      "proteina": 32,
+      "hidratos": 66,
+      "grasa": 14,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "arroz-tres-delicias",
+    "titulo": "Arroz tres delicias",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Rápida",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "25 min"
+    },
+    "resumen": "Arroz frito al wok con tortilla, jamón cocido, gambas, guisantes y zanahoria, y un toque de soja.",
+    "ingredientes": [
+      {
+        "items": [
+          "600 g de arroz cocido y frío (unos 250 g en crudo)",
+          "150 g de jamón cocido en dados",
+          "150 g de gambas peladas",
+          "3 huevos",
+          "100 g de guisantes",
+          "1 zanahoria",
+          "3 cebolletas",
+          "3 cucharadas de salsa de soja",
+          "2 cucharadas de aceite"
+        ]
+      }
+    ],
+    "pasos": [
+      "Bate los huevos y haz una tortilla fina en el wok con un poco de aceite, 1-2 min. Córtala en tiras.",
+      "Corta la zanahoria en dados pequeños y la cebolleta en rodajas, separando lo verde.",
+      "En el wok muy caliente con el resto del aceite, saltea la zanahoria y la parte blanca de la cebolleta 3 min, los guisantes 2 min, las gambas 2 min y el jamón 1 min.",
+      "Añade el arroz frío y saltéalo 4-5 min, separando los granos.",
+      "Echa la soja, la tortilla y la cebolleta verde y mezcla."
+    ],
+    "notas": [
+      "Usa arroz cocido del día anterior: el recién hecho se apelmaza."
+    ],
+    "nutricion": {
+      "kcal": 450,
+      "proteina": 24,
+      "hidratos": 60,
+      "grasa": 12,
+      "fibra": 4,
+      "estimada": true
+    }
+  },
+  {
+    "id": "pasta-pollo-brocoli",
+    "titulo": "Pasta con pollo, brócoli y parmesano",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "25 min"
+    },
+    "resumen": "Pasta cremosa sin nata: pollo, brócoli y una salsa de leche evaporada y parmesano.",
+    "ingredientes": [
+      {
+        "items": [
+          "320 g de pasta corta (mejor de legumbres, para más proteína)",
+          "500 g de pechuga de pollo en dados",
+          "1 brócoli",
+          "3 dientes de ajo",
+          "200 ml de leche evaporada",
+          "50 g de parmesano rallado",
+          "1 cucharada de aceite de oliva",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Cuece la pasta en agua con sal. 4 min antes del final, añade el brócoli en ramilletes.",
+      "Mientras, saltea el pollo salpimentado en el aceite 6 min y añade el ajo laminado 1 min.",
+      "Vierte la leche evaporada y el parmesano y cocina 2 min.",
+      "Escurre la pasta y el brócoli guardando un vaso del agua. Júntalo todo con la salsa y aligera con el agua si hace falta."
+    ],
+    "notas": [
+      "Con pasta de lentejas o garbanzos sube a unos 60 g de proteína por ración."
+    ],
+    "nutricion": {
+      "kcal": 590,
+      "proteina": 50,
+      "hidratos": 68,
+      "grasa": 12,
+      "fibra": 6,
+      "estimada": true
+    }
+  },
+  {
+    "id": "gazpacho-andaluz",
+    "titulo": "Gazpacho andaluz",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Vegetariana",
+      "Ligera",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "15 min (+2 h de nevera)"
+    },
+    "resumen": "Sopa fría de tomate maduro, pimiento, pepino y ajo, emulsionada con aceite de oliva virgen extra.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 kg de tomates maduros",
+          "1 pimiento verde italiano",
+          "½ pepino",
+          "1 diente de ajo",
+          "50 g de pan del día anterior (opcional)",
+          "60 ml de aceite de oliva virgen extra",
+          "2 cucharadas de vinagre de Jerez",
+          "200 ml de agua fría",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Trocea los tomates, el pimiento y el pepino y ponlos en el vaso de la batidora con el ajo, el pan, el agua y sal.",
+      "Tritura 2 min, hasta que quede muy fino.",
+      "Con la batidora en marcha, añade el aceite en hilo para que emulsione. Añade el vinagre.",
+      "Cuélalo si lo quieres más fino, prueba de sal y vinagre y déjalo en la nevera al menos 2 h."
+    ],
+    "notas": [
+      "Aguanta 3 días en la nevera en una botella."
+    ],
+    "nutricion": {
+      "kcal": 210,
+      "proteina": 3,
+      "hidratos": 16,
+      "grasa": 15,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "fabada-asturiana",
+    "titulo": "Fabada asturiana",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Fin de semana",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "6",
+      "tiempo": "3 h (+12 h de remojo)"
+    },
+    "resumen": "Fabes cocidas a fuego muy lento con chorizo, morcilla y panceta, el plato de cuchara asturiano por excelencia.",
+    "ingredientes": [
+      {
+        "items": [
+          "500 g de fabes de La Granja",
+          "2 chorizos asturianos",
+          "2 morcillas asturianas",
+          "200 g de panceta curada (o tocino)",
+          "1 trozo de lacón (unos 200 g, opcional)",
+          "1 sobre de azafrán",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "La noche anterior, pon las fabes en remojo en agua fría. Si el lacón está salado, ponlo también en remojo aparte.",
+      "En una olla amplia, pon las fabes escurridas y el compango (chorizo, morcilla, panceta y lacón) y cubre con agua fría dos dedos por encima.",
+      "Lleva a hervor y retira la espuma. Baja a fuego muy suave y cuece 2 h 30 min sin remover: mueve la olla de vez en cuando y, si deja de cubrir, añade un chorrito de agua fría.",
+      "A mitad de cocción, añade el azafrán. Prueba de sal solo al final.",
+      "Deja reposar 20 min fuera del fuego, corta el compango y sírvelo aparte o con las fabes."
+    ],
+    "notas": [
+      "Al día siguiente está todavía mejor.",
+      "Es un plato contundente: con una ensalada al lado basta."
+    ],
+    "nutricion": {
+      "kcal": 720,
+      "proteina": 38,
+      "hidratos": 50,
+      "grasa": 40,
+      "fibra": 18,
+      "estimada": true
+    }
+  },
+  {
+    "id": "potaje-vigilia",
+    "titulo": "Potaje de garbanzos, bacalao y espinacas",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "40 min"
+    },
+    "resumen": "El potaje de vigilia en versión rápida, con garbanzos cocidos, bacalao desmigado, espinacas y huevo duro.",
+    "ingredientes": [
+      {
+        "items": [
+          "2 botes de garbanzos cocidos (800 g)",
+          "300 g de bacalao desalado desmigado",
+          "300 g de espinacas frescas",
+          "1 cebolla",
+          "2 dientes de ajo",
+          "1 cucharadita de pimentón dulce",
+          "800 ml de caldo de verduras o de pescado",
+          "1 hoja de laurel",
+          "2 huevos duros",
+          "2 cucharadas de aceite de oliva",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Sofríe la cebolla y el ajo picados en el aceite 10 min.",
+      "Aparta del fuego, añade el pimentón y remueve unos segundos para que no se queme.",
+      "Vierte el caldo, el laurel y los garbanzos escurridos y deja hervir 10 min.",
+      "Añade las espinacas y cocina 3 min. Agrega el bacalao y cuece 5 min a fuego suave.",
+      "Prueba de sal (el bacalao sala) y sirve con huevo duro picado por encima."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 430,
+      "proteina": 36,
+      "hidratos": 40,
+      "grasa": 12,
+      "fibra": 12,
+      "estimada": true
+    }
+  },
+  {
+    "id": "crema-calabacin-quesitos",
+    "titulo": "Crema de calabacín con quesitos",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Vegetariana",
+      "Ligera",
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "30 min"
+    },
+    "resumen": "Crema suave de calabacín con piel, cebolla y quesitos, que gusta a todo el mundo.",
+    "ingredientes": [
+      {
+        "items": [
+          "4 calabacines (1 kg)",
+          "1 cebolla",
+          "1 patata pequeña",
+          "500 ml de caldo de verduras",
+          "4 quesitos (o 80 g de queso crema ligero)",
+          "1 cucharada de aceite de oliva",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pocha la cebolla picada en el aceite 8 min.",
+      "Añade el calabacín con piel y la patata en trozos y rehoga 3 min.",
+      "Vierte el caldo justo para cubrir y cuece 15 min.",
+      "Añade los quesitos, tritura muy fino y salpimienta."
+    ],
+    "notas": [
+      "Si queda espesa, añade un poco de caldo; si queda líquida, cuece unos minutos sin tapa."
+    ],
+    "nutricion": {
+      "kcal": 150,
+      "proteina": 6,
+      "hidratos": 15,
+      "grasa": 7,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "pizza-casera",
+    "titulo": "Pizza casera",
+    "categoria": "Al horno",
+    "etiquetas": [
+      "Fin de semana"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "1 h 30 min (1 h de levado)"
+    },
+    "resumen": "Masa fina hecha en casa con tomate, mozzarella fresca, jamón y albahaca, al horno muy caliente.",
+    "ingredientes": [
+      {
+        "grupo": "Masa",
+        "items": [
+          "250 g de harina de fuerza",
+          "150 ml de agua templada",
+          "5 g de levadura seca de panadería",
+          "1 cucharada de aceite de oliva",
+          "1 cucharadita de sal"
+        ]
+      },
+      {
+        "grupo": "Cobertura",
+        "items": [
+          "150 g de tomate triturado",
+          "1 cucharadita de orégano",
+          "150 g de mozzarella fresca",
+          "60 g de jamón serrano",
+          "Albahaca fresca"
+        ]
+      }
+    ],
+    "pasos": [
+      "Mezcla la harina, la levadura y la sal, añade el agua y el aceite y amasa 8 min, hasta que la masa esté lisa.",
+      "Tápala y déjala levar 1 h, hasta que doble su tamaño.",
+      "Precalienta el horno al máximo (250 °C) con la bandeja dentro, unos 20 min.",
+      "Estira la masa muy fina sobre papel de horno. Úntala con el tomate mezclado con orégano y sal, y reparte la mozzarella escurrida en trozos.",
+      "Pásala con el papel a la bandeja caliente y hornea 10-12 min, hasta que los bordes estén dorados.",
+      "Al sacarla, pon el jamón y la albahaca."
+    ],
+    "notas": [
+      "Si sobra masa, se congela en bola bien envuelta."
+    ],
+    "nutricion": {
+      "kcal": 800,
+      "proteina": 36,
+      "hidratos": 96,
+      "grasa": 28,
+      "fibra": 5,
+      "estimada": true
+    }
+  },
+  {
+    "id": "canelones-pollo",
+    "titulo": "Canelones de pollo y espinacas",
+    "categoria": "Al horno",
+    "etiquetas": [
+      "Fin de semana",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "1 h 15 min"
+    },
+    "resumen": "Canelones rellenos de pollo asado y espinacas, cubiertos de bechamel y gratinados.",
+    "ingredientes": [
+      {
+        "grupo": "Relleno",
+        "items": [
+          "16 placas de canelones",
+          "500 g de pollo asado deshuesado (o 2 pechugas a la plancha)",
+          "1 cebolla",
+          "200 g de espinacas",
+          "1 cucharada de aceite de oliva",
+          "Sal"
+        ]
+      },
+      {
+        "grupo": "Bechamel",
+        "items": [
+          "40 g de mantequilla",
+          "40 g de harina",
+          "700 ml de leche",
+          "Nuez moscada",
+          "60 g de queso rallado"
+        ]
+      }
+    ],
+    "pasos": [
+      "Hidrata o cuece las placas según el envase.",
+      "Sofríe la cebolla picada en el aceite 10 min y añade las espinacas 2 min.",
+      "Para la bechamel, funde la mantequilla, añade la harina y remueve 2 min. Vierte la leche poco a poco sin dejar de remover y cocina 8-10 min, hasta que espese. Sala y añade nuez moscada.",
+      "Desmiga el pollo y mézclalo con el sofrito y 4 cucharadas de bechamel. Rellena las placas y enróllalas.",
+      "Precalienta el horno a 200 °C. Pon un poco de bechamel en la fuente, los canelones encima, el resto de la bechamel y el queso.",
+      "Hornea 20 min y gratina 3 min, hasta que se dore."
+    ],
+    "notas": [
+      "Buen destino para el pollo asado que sobra."
+    ],
+    "nutricion": {
+      "kcal": 620,
+      "proteina": 44,
+      "hidratos": 52,
+      "grasa": 26,
+      "fibra": 4,
+      "estimada": true
+    }
+  },
+  {
+    "id": "calabacines-rellenos-atun",
+    "titulo": "Calabacines rellenos de atún",
+    "categoria": "Al horno",
+    "etiquetas": [
+      "Ligera",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "45 min"
+    },
+    "resumen": "Barcas de calabacín horneadas y rellenas de su pulpa con atún, tomate y huevo duro, gratinadas con queso.",
+    "ingredientes": [
+      {
+        "items": [
+          "2 calabacines grandes",
+          "2 latas de atún al natural (unos 160 g escurrido)",
+          "1 cebolla",
+          "1 pimiento rojo pequeño",
+          "200 g de tomate frito",
+          "2 huevos duros",
+          "60 g de queso rallado",
+          "1 cucharada de aceite de oliva",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 200 °C.",
+      "Parte los calabacines a lo largo y vacíalos con una cuchara dejando 1 cm de borde. Sala las barcas y hornéalas 15 min.",
+      "Pica la pulpa, la cebolla y el pimiento y sofríelos en el aceite 10 min.",
+      "Añade el atún, el tomate y el huevo picado y cocina 2 min.",
+      "Rellena las barcas, cubre con el queso, hornea 10 min y gratina 3 min."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 260,
+      "proteina": 22,
+      "hidratos": 14,
+      "grasa": 13,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "pastel-patata-carne",
+    "titulo": "Pastel de patata y carne",
+    "categoria": "Al horno",
+    "etiquetas": [
+      "Fin de semana",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "1 h"
+    },
+    "resumen": "Carne picada guisada con verduras y vino, cubierta de puré de patata y gratinada.",
+    "ingredientes": [
+      {
+        "grupo": "Carne",
+        "items": [
+          "500 g de carne picada mixta",
+          "1 cebolla",
+          "1 zanahoria",
+          "2 dientes de ajo",
+          "200 g de tomate triturado",
+          "100 ml de vino tinto",
+          "1 cucharada de aceite de oliva",
+          "Sal y pimienta"
+        ]
+      },
+      {
+        "grupo": "Puré",
+        "items": [
+          "800 g de patatas",
+          "150 ml de leche",
+          "20 g de mantequilla",
+          "Nuez moscada",
+          "50 g de queso rallado"
+        ]
+      }
+    ],
+    "pasos": [
+      "Cuece las patatas peladas en trozos 20 min. Haz un puré con la leche caliente, la mantequilla, sal y nuez moscada.",
+      "Sofríe la cebolla, la zanahoria y el ajo picados en el aceite 10 min. Añade la carne y cocina 8 min, desmenuzándola.",
+      "Vierte el vino y deja 3 min. Añade el tomate, salpimienta y cocina 10 min.",
+      "Precalienta el horno a 200 °C. Pon la carne en una fuente, cubre con el puré y el queso.",
+      "Hornea 20 min y gratina hasta que se dore."
+    ],
+    "notas": [
+      "Se congela bien en porciones."
+    ],
+    "nutricion": {
+      "kcal": 590,
+      "proteina": 34,
+      "hidratos": 42,
+      "grasa": 30,
+      "fibra": 5,
+      "estimada": true
+    }
+  },
+  {
+    "id": "coliflor-gratinada",
+    "titulo": "Coliflor gratinada",
+    "categoria": "Al horno",
+    "etiquetas": [
+      "Ligera"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "45 min"
+    },
+    "resumen": "Coliflor al dente con jamón cocido, cubierta de bechamel ligera y gratinada con queso.",
+    "ingredientes": [
+      {
+        "grupo": "Coliflor",
+        "items": [
+          "1 coliflor (unos 1 kg)",
+          "100 g de jamón cocido en taquitos (opcional)",
+          "70 g de queso rallado"
+        ]
+      },
+      {
+        "grupo": "Bechamel",
+        "items": [
+          "30 g de mantequilla",
+          "30 g de harina",
+          "500 ml de leche",
+          "Nuez moscada",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Separa la coliflor en ramilletes y cuécela en agua con sal 8 min, que quede al dente. Escúrrela muy bien.",
+      "Haz la bechamel: funde la mantequilla, añade la harina 2 min y la leche poco a poco, removiendo 10 min hasta que espese. Sala y añade nuez moscada.",
+      "Precalienta el horno a 220 °C.",
+      "Pon la coliflor en una fuente con el jamón, cubre con la bechamel y el queso y hornea 15 min, hasta que esté dorada."
+    ],
+    "notas": [
+      "Escúrrela bien: si suelta agua, la bechamel se corta."
+    ],
+    "nutricion": {
+      "kcal": 290,
+      "proteina": 17,
+      "hidratos": 22,
+      "grasa": 15,
+      "fibra": 6,
+      "estimada": true
+    }
+  },
+  {
+    "id": "patatas-bravas",
+    "titulo": "Patatas bravas",
+    "categoria": "Aperitivos",
+    "etiquetas": [
+      "Picante"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "40 min"
+    },
+    "resumen": "Patatas crujientes al horno con una salsa brava casera de pimentón picante.",
+    "ingredientes": [
+      {
+        "grupo": "Patatas",
+        "items": [
+          "4 patatas medianas (800 g)",
+          "2 cucharadas de aceite de oliva",
+          "Sal"
+        ]
+      },
+      {
+        "grupo": "Salsa brava",
+        "items": [
+          "2 cucharadas de aceite de oliva",
+          "1 cucharada de harina",
+          "1 cucharadita de pimentón dulce",
+          "1 cucharadita de pimentón picante",
+          "250 ml de caldo de pollo",
+          "1 cucharadita de vinagre",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 220 °C.",
+      "Corta las patatas en dados irregulares de 3 cm, mézclalas con el aceite y sal y hornéalas 30-35 min, dándoles la vuelta a mitad, hasta que estén doradas.",
+      "Para la salsa, calienta el aceite, añade la harina y remueve 1 min. Aparta del fuego y añade los pimentones.",
+      "Vierte el caldo poco a poco, removiendo, y cocina 5 min hasta que espese. Añade el vinagre y sal y tritura.",
+      "Sirve las patatas con la salsa por encima."
+    ],
+    "notas": [
+      "Fritas quedan más crujientes: primero 8 min a fuego medio y luego 3 min a fuego fuerte.",
+      "Con alioli al lado son mixtas."
+    ],
+    "nutricion": {
+      "kcal": 330,
+      "proteina": 5,
+      "hidratos": 40,
+      "grasa": 16,
+      "fibra": 4,
+      "estimada": true
+    }
+  },
+  {
+    "id": "pimientos-padron",
+    "titulo": "Pimientos de Padrón",
+    "categoria": "Aperitivos",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida",
+      "Ligera"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "10 min"
+    },
+    "resumen": "Pimientos de Padrón fritos hasta que se llenan de ampollas, con sal gruesa. Unos pican y otros no.",
+    "ingredientes": [
+      {
+        "items": [
+          "400 g de pimientos de Padrón",
+          "3 cucharadas de aceite de oliva",
+          "Sal gruesa"
+        ]
+      }
+    ],
+    "pasos": [
+      "Lava los pimientos y sécalos muy bien.",
+      "Calienta el aceite en una sartén grande y fríe los pimientos a fuego fuerte 3-4 min, moviéndolos, hasta que tengan ampollas.",
+      "Escúrrelos sobre papel y échales sal gruesa."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 110,
+      "proteina": 2,
+      "hidratos": 5,
+      "grasa": 10,
+      "fibra": 2,
+      "estimada": true
+    }
+  },
+  {
+    "id": "champinones-ajillo",
+    "titulo": "Champiñones al ajillo",
+    "categoria": "Aperitivos",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida",
+      "Ligera"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "15 min"
+    },
+    "resumen": "Champiñones dorados a fuego fuerte con ajo laminado, guindilla, un golpe de vino blanco y perejil.",
+    "ingredientes": [
+      {
+        "items": [
+          "500 g de champiñones",
+          "4 dientes de ajo",
+          "1 guindilla",
+          "50 ml de vino blanco",
+          "3 cucharadas de aceite de oliva",
+          "Perejil fresco",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Limpia los champiñones con papel húmedo y córtalos en cuartos.",
+      "Saltéalos en el aceite a fuego fuerte 5 min, sin moverlos mucho, hasta que se doren.",
+      "Añade el ajo laminado y la guindilla y cocina 1 min.",
+      "Vierte el vino y deja que se evapore 2 min. Termina con perejil y sal."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 120,
+      "proteina": 4,
+      "hidratos": 5,
+      "grasa": 10,
+      "fibra": 2,
+      "estimada": true
+    }
+  },
+  {
+    "id": "tzatziki",
+    "titulo": "Tzatziki",
+    "categoria": "Aperitivos",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "10 min (+30 min de nevera)"
+    },
+    "resumen": "Salsa griega de yogur con pepino rallado, ajo, limón y eneldo, para mojar o acompañar carne y pescado.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 pepino",
+          "400 g de yogur griego",
+          "1 diente de ajo",
+          "1 cucharada de aceite de oliva",
+          "½ limón",
+          "1 cucharada de eneldo o hierbabuena picada",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Ralla el pepino con piel, sálalo y déjalo escurrir en un colador 10 min. Apriétalo para quitar el agua.",
+      "Mezcla el yogur con el pepino, el ajo rallado, el zumo de limón, el aceite y el eneldo.",
+      "Prueba de sal y déjalo en la nevera 30 min antes de servir."
+    ],
+    "notas": [
+      "Con pan de pita o bastones de zanahoria y pepino."
+    ],
+    "nutricion": {
+      "kcal": 140,
+      "proteina": 6,
+      "hidratos": 6,
+      "grasa": 10,
+      "fibra": 1,
+      "estimada": true
+    }
+  },
+  {
+    "id": "tostas-salmon-aguacate",
+    "titulo": "Tostas de salmón ahumado y aguacate",
+    "categoria": "Aperitivos",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "10 min"
+    },
+    "resumen": "Pan tostado con queso crema, aguacate machacado, salmón ahumado, alcaparras y eneldo.",
+    "ingredientes": [
+      {
+        "items": [
+          "8 rebanadas de pan de centeno o de hogaza",
+          "150 g de queso crema",
+          "200 g de salmón ahumado",
+          "1 aguacate",
+          "½ limón",
+          "Eneldo fresco",
+          "1 cucharada de alcaparras",
+          "Pimienta",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Tuesta el pan.",
+      "Machaca el aguacate con el zumo de limón y sal.",
+      "Unta cada tosta con queso crema y aguacate, pon el salmón encima y termina con alcaparras, eneldo y pimienta."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 360,
+      "proteina": 17,
+      "hidratos": 30,
+      "grasa": 19,
+      "fibra": 6,
+      "estimada": true
+    }
+  },
+  {
+    "id": "arroz-con-leche",
+    "titulo": "Arroz con leche",
+    "categoria": "Postres",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "6",
+      "tiempo": "1 h"
+    },
+    "resumen": "Arroz cocido despacio en leche con canela y piel de limón, cremoso y con canela por encima.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 l de leche entera",
+          "120 g de arroz redondo",
+          "100 g de azúcar",
+          "1 rama de canela",
+          "La piel de 1 limón (solo la parte amarilla)",
+          "Canela molida"
+        ]
+      }
+    ],
+    "pasos": [
+      "Calienta la leche con la canela y la piel de limón hasta que hierva y baja el fuego.",
+      "Añade el arroz y cuece a fuego suave 45 min, removiendo a menudo para que no se pegue.",
+      "Añade el azúcar los últimos 5 min.",
+      "Retira la canela y la piel, reparte en cuencos, deja enfriar y espolvorea canela molida."
+    ],
+    "notas": [
+      "Al enfriar espesa: si lo quieres muy cremoso, retíralo cuando aún parezca algo líquido."
+    ],
+    "nutricion": {
+      "kcal": 260,
+      "proteina": 7,
+      "hidratos": 42,
+      "grasa": 6,
+      "fibra": 0,
+      "estimada": true
+    }
+  },
+  {
+    "id": "flan-casero",
+    "titulo": "Flan de huevo",
+    "categoria": "Postres",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "6",
+      "tiempo": "1 h (+4 h de nevera)"
+    },
+    "resumen": "Flan de huevo al baño María con caramelo casero.",
+    "ingredientes": [
+      {
+        "grupo": "Flan",
+        "items": [
+          "4 huevos",
+          "500 ml de leche entera",
+          "100 g de azúcar",
+          "1 cucharadita de extracto de vainilla"
+        ]
+      },
+      {
+        "grupo": "Caramelo",
+        "items": [
+          "80 g de azúcar",
+          "2 cucharadas de agua"
+        ]
+      }
+    ],
+    "pasos": [
+      "Para el caramelo, pon el azúcar con el agua a fuego medio sin remover 8-10 min, hasta que esté dorado. Repártelo en el fondo de la flanera o de flaneras individuales.",
+      "Precalienta el horno a 170 °C.",
+      "Bate los huevos con el azúcar y la vainilla sin hacer espuma y añade la leche templada.",
+      "Vierte sobre el caramelo y hornea al baño María 45 min, hasta que al pinchar salga limpio.",
+      "Deja enfriar y mételo en la nevera al menos 4 h. Desmolda pasando un cuchillo por el borde."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 220,
+      "proteina": 7,
+      "hidratos": 33,
+      "grasa": 6,
+      "fibra": 0,
+      "estimada": true
+    }
+  },
+  {
+    "id": "natillas-caseras",
+    "titulo": "Natillas caseras",
+    "categoria": "Postres",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "25 min (+2 h de nevera)"
+    },
+    "resumen": "Natillas de yema perfumadas con canela y limón, con su galleta María encima.",
+    "ingredientes": [
+      {
+        "items": [
+          "500 ml de leche entera",
+          "3 yemas de huevo",
+          "70 g de azúcar",
+          "20 g de maicena",
+          "1 rama de canela",
+          "La piel de ½ limón",
+          "4 galletas María",
+          "Canela molida"
+        ]
+      }
+    ],
+    "pasos": [
+      "Calienta la leche con la canela y la piel de limón y déjala infusionar 10 min fuera del fuego.",
+      "Bate las yemas con el azúcar, la maicena y un poco de leche fría.",
+      "Cuela la leche, añade la mezcla de yemas y cocina a fuego medio-bajo removiendo 5-6 min, hasta que espese sin llegar a hervir.",
+      "Reparte en cuencos, pon una galleta encima y deja en la nevera 2 h. Espolvorea canela al servir."
+    ],
+    "notas": [
+      "Las claras sobrantes sirven para una tortilla o un revuelto."
+    ],
+    "nutricion": {
+      "kcal": 260,
+      "proteina": 7,
+      "hidratos": 38,
+      "grasa": 9,
+      "fibra": 0,
+      "estimada": true
+    }
+  },
+  {
+    "id": "brownie",
+    "titulo": "Brownie de chocolate y nueces",
+    "categoria": "Postres",
+    "etiquetas": [
+      "Fin de semana",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "12",
+      "tiempo": "45 min"
+    },
+    "resumen": "Brownie denso y húmedo por dentro, con costra fina y nueces.",
+    "ingredientes": [
+      {
+        "items": [
+          "200 g de chocolate negro (70 %)",
+          "150 g de mantequilla",
+          "3 huevos",
+          "150 g de azúcar",
+          "80 g de harina",
+          "1 pizca de sal",
+          "80 g de nueces"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 180 °C y forra un molde de 20 × 20 cm con papel.",
+      "Funde el chocolate con la mantequilla en el microondas en tandas de 30 s, removiendo entre medias.",
+      "Bate los huevos con el azúcar 2 min.",
+      "Mezcla con el chocolate y añade la harina, la sal y las nueces troceadas.",
+      "Hornea 22-25 min: el centro debe quedar algo húmedo. Deja enfriar del todo antes de cortar en 12 trozos."
+    ],
+    "notas": [
+      "Recién sacado parece crudo: al enfriar se asienta."
+    ],
+    "nutricion": {
+      "kcal": 310,
+      "proteina": 5,
+      "hidratos": 28,
+      "grasa": 21,
+      "fibra": 2,
+      "estimada": true
+    }
+  },
+  {
+    "id": "tostada-aguacate-huevo",
+    "titulo": "Tostada de aguacate y huevo poché",
+    "categoria": "Desayunos",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "15 min"
+    },
+    "resumen": "Pan tostado con aguacate machacado con limón y un huevo poché de yema líquida.",
+    "ingredientes": [
+      {
+        "items": [
+          "2 rebanadas grandes de pan integral o de masa madre",
+          "1 aguacate",
+          "2 huevos",
+          "½ limón",
+          "1 cucharada de vinagre",
+          "Copos de chile o pimienta",
+          "Sal en escamas"
+        ]
+      }
+    ],
+    "pasos": [
+      "Tuesta el pan y machaca el aguacate con el zumo de limón y sal.",
+      "Para el poché, calienta agua con el vinagre hasta que apenas hierva, haz un remolino y casca el huevo en el centro. Cuécelo 3 min y sácalo con una espumadera.",
+      "Unta el pan con el aguacate, pon el huevo encima y termina con chile y sal en escamas."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 390,
+      "proteina": 15,
+      "hidratos": 30,
+      "grasa": 23,
+      "fibra": 9,
+      "estimada": true
+    }
+  },
+  {
+    "id": "pan-tomate-jamon",
+    "titulo": "Pan con tomate y jamón",
+    "categoria": "Desayunos",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "10 min"
+    },
+    "resumen": "El desayuno de siempre: pan tostado con tomate rallado, aceite de oliva virgen extra y jamón serrano.",
+    "ingredientes": [
+      {
+        "items": [
+          "4 rebanadas de pan de payés o de barra",
+          "2 tomates maduros",
+          "1 diente de ajo (opcional)",
+          "2 cucharadas de aceite de oliva virgen extra",
+          "60 g de jamón serrano",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Tuesta el pan y, si te gusta, frótalo con el ajo.",
+      "Ralla los tomates y sálalos.",
+      "Unta el pan con el tomate, riégalo con el aceite y pon el jamón encima."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 380,
+      "proteina": 16,
+      "hidratos": 42,
+      "grasa": 16,
+      "fibra": 3,
+      "estimada": true
+    }
+  },
+  {
+    "id": "granola-casera",
+    "titulo": "Granola casera",
+    "categoria": "Desayunos",
+    "etiquetas": [
+      "Vegetariana",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "10 raciones",
+      "tiempo": "35 min"
+    },
+    "resumen": "Avena, almendras y semillas tostadas al horno con miel y canela, para el yogur de toda la semana.",
+    "ingredientes": [
+      {
+        "items": [
+          "300 g de copos de avena",
+          "100 g de almendras troceadas",
+          "50 g de semillas de calabaza",
+          "30 g de coco rallado",
+          "80 g de miel",
+          "40 ml de aceite de oliva suave",
+          "1 cucharadita de canela",
+          "1 pizca de sal",
+          "80 g de pasas o arándanos secos"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 160 °C.",
+      "Mezcla la avena, las almendras, las semillas, el coco, la canela y la sal.",
+      "Calienta un poco la miel con el aceite, viértelo sobre la mezcla y remueve hasta que todo quede impregnado.",
+      "Extiéndela en una bandeja con papel y hornea 20-25 min, removiendo a mitad, hasta que esté dorada.",
+      "Deja enfriar del todo (cruje al enfriar) y añade las pasas. Guárdala en un bote hermético."
+    ],
+    "notas": [
+      "Aguanta unas 3 semanas en un bote cerrado.",
+      "Una ración son unos 50 g: con 150 g de yogur griego, un desayuno completo."
+    ],
+    "nutricion": {
+      "kcal": 300,
+      "proteina": 8,
+      "hidratos": 36,
+      "grasa": 14,
+      "fibra": 5,
+      "estimada": true
+    }
+  },
+  {
+    "id": "revuelto-cremoso-salmon",
+    "titulo": "Huevos revueltos cremosos con salmón",
+    "categoria": "Desayunos",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "10 min"
+    },
+    "resumen": "Revuelto lento y muy cremoso con queso crema, salmón ahumado y cebollino, sobre pan tostado.",
+    "ingredientes": [
+      {
+        "items": [
+          "5 huevos",
+          "100 g de salmón ahumado",
+          "1 cucharada de mantequilla",
+          "2 cucharadas de queso crema",
+          "Cebollino",
+          "Pimienta",
+          "2 rebanadas de pan tostado"
+        ]
+      }
+    ],
+    "pasos": [
+      "Bate los huevos con pimienta, sin sal: el salmón ya sala.",
+      "Funde la mantequilla en una sartén a fuego bajo, añade los huevos y remueve con una espátula 3-4 min, hasta que estén cremosos.",
+      "Fuera del fuego, añade el queso crema, el salmón en tiras y el cebollino picado.",
+      "Sírvelo sobre el pan tostado."
+    ],
+    "notas": [
+      "El truco es el fuego bajo: si lo tienes fuerte, salen grumos secos."
+    ],
+    "nutricion": {
+      "kcal": 470,
+      "proteina": 32,
+      "hidratos": 24,
+      "grasa": 27,
+      "fibra": 2,
+      "estimada": true
+    }
+  },
+  {
+    "id": "porridge-manzana-canela",
+    "titulo": "Porridge de manzana y canela",
+    "categoria": "Desayunos",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida",
+      "Ligera"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "15 min"
+    },
+    "resumen": "Gachas de avena cocidas con manzana rallada y canela, con manzana caramelizada y nueces por encima.",
+    "ingredientes": [
+      {
+        "items": [
+          "80 g de copos de avena",
+          "400 ml de leche (o bebida vegetal)",
+          "1 manzana",
+          "1 cucharadita de canela",
+          "1 cucharada de miel",
+          "20 g de nueces",
+          "1 pizca de sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Ralla media manzana y corta la otra mitad en dados.",
+      "Pon la avena, la leche, la manzana rallada, la canela y la sal a fuego medio y cocina 5-6 min, removiendo, hasta que espese.",
+      "Mientras, haz los dados de manzana en una sartén con la miel 3 min.",
+      "Sirve el porridge con la manzana caramelizada y las nueces picadas."
+    ],
+    "notas": [],
+    "nutricion": {
+      "kcal": 380,
+      "proteina": 14,
+      "hidratos": 52,
+      "grasa": 13,
+      "fibra": 6,
+      "estimada": true
+    }
+  },
+  {
+    "id": "batido-platano-cacahuete",
+    "titulo": "Batido de plátano, avena y crema de cacahuete",
+    "categoria": "Desayunos",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "1",
+      "tiempo": "5 min"
+    },
+    "resumen": "Batido espeso y saciante de plátano, avena, yogur griego y crema de cacahuete.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 plátano maduro (mejor congelado)",
+          "250 ml de leche",
+          "30 g de copos de avena",
+          "1 cucharada de crema de cacahuete",
+          "100 g de yogur griego",
+          "1 pizca de canela"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pon todo en el vaso de la batidora y tritura 1 min, hasta que quede liso.",
+      "Si queda muy espeso, añade un poco más de leche."
+    ],
+    "notas": [
+      "Con el plátano congelado en rodajas queda como un helado."
+    ],
+    "nutricion": {
+      "kcal": 560,
+      "proteina": 25,
+      "hidratos": 70,
+      "grasa": 20,
+      "fibra": 7,
+      "estimada": true
+    }
   }
 ]
