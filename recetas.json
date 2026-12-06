@@ -2531,5 +2531,53 @@
       "Cantidades no indicadas."
     ],
     "pasos": []
+  },
+  {
+    "id": "tortilla-patatas-cebolla-pimiento",
+    "titulo": "Tortilla de patatas con cebolla a la plancha y pimiento verde",
+    "categoria": "Huevos y verduras",
+    "etiquetas": [
+      "Vegetariana",
+      "Receta propia"
+    ],
+    "anadida": "2026-12-06",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "50 min (25 de pochado)"
+    },
+    "resumen": "Tortilla de patatas pochadas con cebolla y pimiento italiano hechos aparte a la plancha, para que queden dorados y dulces.",
+    "ingredientes": [
+      {
+        "items": [
+          "4 patatas medianas (unos 800 g)",
+          "2 cebollas (unos 300 g)",
+          "1 pimiento verde italiano",
+          "6 huevos",
+          "400 ml de aceite de oliva para pochar (se recupera)",
+          "1 cucharada de aceite de oliva para la plancha",
+          "1 cucharadita de sal (repartida)"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pela las patatas y córtalas en láminas finas. Corta las cebollas en juliana y el pimiento en tiras finas.",
+      "Pocha la patata en el aceite a fuego medio con una pizca de sal, 20-25 min, hasta que esté muy blanda. Escúrrela bien en un colador (guarda el aceite para otra vez).",
+      "Mientras tanto, calienta la plancha o una sartén con 1 cucharada de aceite y haz la cebolla y el pimiento a fuego medio-alto, removiendo de vez en cuando, 12-15 min, hasta que estén blandos y dorados. Sálalos un poco.",
+      "Bate los huevos con el resto de la sal, añade la patata, la cebolla y el pimiento templados y deja reposar 5-10 min.",
+      "Calienta una sartén de 24-26 cm con 1 cucharada del aceite de pochar. Vierte la mezcla y cuaja 2 min a fuego medio-alto, despegando los bordes.",
+      "Dale la vuelta con un plato, cocina 1-2 min por el otro lado y sírvela jugosa."
+    ],
+    "notas": [
+      "Al hacer la cebolla y el pimiento a la plancha en vez de pocharlos con la patata, se doran y caramelizan: la tortilla sabe más dulce y tostada.",
+      "Con 6 huevos para 800 g de patata queda firme; si la quieres más jugosa, añade 1 huevo más."
+    ],
+    "nutricion": {
+      "kcal": 530,
+      "proteina": 14,
+      "hidratos": 42,
+      "grasa": 34,
+      "fibra": 6,
+      "estimada": true
+    }
   }
 ]
