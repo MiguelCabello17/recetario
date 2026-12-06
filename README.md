@@ -68,7 +68,9 @@ Sin esto, cada móvil u ordenador guarda sus propios datos. Para compartirlos (f
    revoke all on function recetario_leer(text), recetario_guardar(text, jsonb) from public;
    grant execute on function recetario_leer(text), recetario_guardar(text, jsonb) to anon;
    ```
-3. En **Project Settings → API** copia la **Project URL** y la clave **anon public**.
+3. Copia la dirección y la clave del proyecto. Lo más fácil es el botón **Connect** de arriba en el panel del proyecto, que muestra las dos. También están en **Project Settings** (la rueda dentada de abajo a la izquierda):
+   - **Data API → Project URL**: la dirección, del tipo `https://abcd1234.supabase.co`.
+   - **API Keys → Publishable key**: la clave, que empieza por `sb_publishable_`. En proyectos antiguos es la **anon public** de la pestaña «Legacy API Keys» y empieza por `eyJ`. No uses nunca la *secret* ni la *service_role*.
 4. En la app, abre **Ajustes**, pega la URL y la clave, deja el código vacío y pulsa **Conectar**.
 5. Pulsa **Copiar enlace para otro dispositivo** y abre ese enlace en el otro móvil u ordenador.
 

@@ -371,8 +371,8 @@ main { padding: 4px max(16px, env(safe-area-inset-right)) calc(96px + env(safe-a
 .fits a { display: grid; gap: 6px; background: var(--surface); border-radius: 14px; box-shadow: var(--shadow); padding: 12px 16px; border-left: 5px solid var(--tile); }
 .fits a:hover { transform: translateY(-1px); }
 .ft { font-weight: 600; font-size: 16.5px; }
-.fbar { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
-.fbar i { display: block; height: 100%; background: var(--accent); }
+.mbar { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.mbar i { display: block; height: 100%; background: var(--accent); }
 .fm { font-size: 13.5px; color: var(--muted); }
 /* ---- Fotos y diario ---- */
 .rphoto { margin: 0 0 14px; border-radius: 26px; overflow: hidden; aspect-ratio: 16 / 9; max-height: 420px; width: 100%; background: var(--tile); }
@@ -407,6 +407,9 @@ main { padding: 4px max(16px, env(safe-area-inset-right)) calc(96px + env(safe-a
 .set .status { font-weight: 600; }
 .set .data-box { margin: 0; border: 0; padding: 0; }
 .set .search { box-shadow: none; }
+.ed form.hero-row { display: flex; }
+form.hero-row .search { flex: 1 1 240px; }
+form.hero-row .btn { flex: none; }
 .top-right { display: flex; align-items: center; gap: 8px; }
 .gear { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line); background: var(--surface); }
 .gear svg.i { width: 20px; height: 20px; }
@@ -1477,7 +1480,7 @@ main { padding: 4px max(16px, env(safe-area-inset-right)) calc(96px + env(safe-a
       var pct = x.total ? Math.round(x.hay / x.total * 100) : 0;
       var falta = x.falta.slice(0, 5).map(function (f) { return f.p.name; }).join(", ") + (x.falta.length > 5 ? "…" : "");
       return '<li style="' + tileVar(x.r.categoria) + '"><a href="#' + x.r.id + '"><span class="ft">' + esc(x.r.titulo) + "</span>" +
-        '<span class="fbar"><i style="width:' + pct + '%"></i></span>' +
+        '<span class="mbar"><i style="width:' + pct + '%"></i></span>' +
         '<span class="fm">Tienes ' + x.hay + " de " + x.total + (x.falta.length ? " · Te falta: " + esc(falta) : " · ¡Lo tienes todo!") + "</span></a></li>";
     }).join("") + "</ul>" : '<div class="empty-state"><h2>Nada encaja todavía</h2><p>Prueba a añadir más ingredientes.</p></div>';
     $("view").innerHTML = html + "</div>";
@@ -1630,7 +1633,7 @@ main { padding: 4px max(16px, env(safe-area-inset-right)) calc(96px + env(safe-a
   function rpc(fn, body) {
     return fetch(syncCfg.u.replace(/\/+$/, "") + "/rest/v1/rpc/" + fn, {
       method: "POST",
-      headers: { "Content-Type": "application/json", apikey: syncCfg.k, Authorization: "Bearer " + syncCfg.k },
+      headers: Object.assign({ "Content-Type": "application/json", apikey: syncCfg.k }, /^eyJ/.test(syncCfg.k) ? { Authorization: "Bearer " + syncCfg.k } : {}),
       body: JSON.stringify(body)
     }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); }).then(function (t) { return t ? JSON.parse(t) : null; });
   }
@@ -1722,7 +1725,7 @@ main { padding: 4px max(16px, env(safe-area-inset-right)) calc(96px + env(safe-a
       html += '<p>Hace falta un proyecto gratuito de Supabase (5 minutos, una sola vez). Los pasos están en el README del repositorio, apartado «Sincronizar entre dispositivos».</p>' +
         '<form id="sync-form" autocomplete="off">' +
         '<label class="field"><span>URL del proyecto</span><input name="u" required placeholder="https://xxxx.supabase.co" inputmode="url"></label>' +
-        '<label class="field"><span>Clave pública (anon key)</span><input name="k" required></label>' +
+        '<label class="field"><span>Clave pública</span><small>Empieza por <b>sb_publishable_</b> (o por <b>eyJ</b> si es la antigua «anon»).</small><input name="k" required></label>' +
         '<label class="field"><span>Código de sincronización</span><small>Déjalo vacío para crear uno nuevo. Si ya tienes otro dispositivo conectado, lo más fácil es abrir allí «Copiar enlace».</small><input name="c" minlength="20"></label>' +
         '<div class="fbar"><button type="submit" class="btn btn-dark">Conectar</button></div></form>';
     }
