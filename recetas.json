@@ -1,0 +1,2149 @@
+[
+  {
+    "id": "quiche-puerros",
+    "titulo": "Quiche de puerros y bacon",
+    "categoria": "Al horno",
+    "etiquetas": [
+      "Receta propia"
+    ],
+    "anadida": "2026-11-16",
+    "datos": {
+      "raciones": "4-6",
+      "tiempo": "50 min (15 de pochado + 30 de horno)"
+    },
+    "resumen": "Masa quebrada horneada en blanco y rellena de puerro, cebolla y bacon pochados con comino, cuajada con huevo y nata y gratinada con parmesano.",
+    "ingredientes": [
+      {
+        "grupo": "Base",
+        "items": [
+          "1 lámina de masa quebrada refrigerada (unos 230 g)",
+          "Un poco de mantequilla para el molde"
+        ]
+      },
+      {
+        "grupo": "Relleno",
+        "items": [
+          "2 puerros grandes (solo la parte blanca)",
+          "1 cebolla",
+          "100 g de bacon en tiras",
+          "1 cucharada de aceite de oliva",
+          "1 cucharadita de comino molido (½ + ½)",
+          "Sal y pimienta"
+        ]
+      },
+      {
+        "grupo": "Mezcla y gratinado",
+        "items": [
+          "4 huevos",
+          "200 ml de nata para cocinar (un bote)",
+          "60 g de parmesano rallado"
+        ]
+      }
+    ],
+    "pasos": [
+      "Corta los puerros y la cebolla en juliana fina. Pócalos a fuego medio-bajo con el aceite, sal, pimienta y ½ cucharadita de comino unos 15 min, hasta que estén blandos.",
+      "Añade el resto del comino y el bacon, y cocina 5 min más hasta que el bacon suelte la grasa.",
+      "Bate los 4 huevos con la nata y la mitad del parmesano. Salpimienta con moderación: el bacon y el queso ya salan.",
+      "Engrasa el molde, extiende la masa y pínchala con un tenedor. Hornéala sola 10 min a 150 °C.",
+      "Reparte el sofrito sobre la masa y vierte por encima la mezcla de huevo y nata.",
+      "Cubre con el resto del parmesano y hornea 20 min a 220 °C, hasta que cuaje y se dore. Deja reposar 10 min antes de cortar."
+    ],
+    "notas": [
+      "Si quieres la superficie más dorada, reparte unos pegotitos de mantequilla por encima antes de hornear o dale 3-5 min finales de grill.",
+      "Está igual de buena templada o fría al día siguiente. Aguanta 3 días en la nevera."
+    ]
+  },
+  {
+    "id": "risotto-gambones",
+    "titulo": "Risotto de gambones y tomate seco",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [],
+    "anadida": "2026-11-17",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "40 min"
+    },
+    "resumen": "Risotto cremoso con sofrito de tomate seco, gambón aliñado con limón por encima y, si te animas, piparras en tempura.",
+    "ingredientes": [
+      {
+        "grupo": "Risotto",
+        "items": [
+          "400 g de arroz para risotto (arborio o carnaroli)",
+          "1,3 L de caldo de pescado o marisco, caliente",
+          "1 cebolla picada (vale congelada)",
+          "60 g de tomates secos en aceite, picados",
+          "120 ml de vino blanco",
+          "3 cucharadas de aceite de oliva",
+          "½ cucharadita de ajo en polvo",
+          "1 pizca de cayena o sal picante",
+          "Sal y pimienta",
+          "40 g de mantequilla fría",
+          "60 g de Grana Padano rallado"
+        ]
+      },
+      {
+        "grupo": "Gambón aliñado",
+        "items": [
+          "400 g de colas de gambón peladas (unas 16)",
+          "1 limón (zumo y ralladura)",
+          "Una pizca de ajo en polvo, sal y pimienta"
+        ]
+      },
+      {
+        "grupo": "Piparras crujientes (opcional)",
+        "items": [
+          "12 piparras",
+          "60 g de harina",
+          "90 ml de cerveza muy fría",
+          "Aceite para freír"
+        ]
+      }
+    ],
+    "pasos": [
+      "Sofríe la cebolla en el aceite con sal, pimienta, ajo en polvo y la cayena, 6-8 min a fuego medio. Añade los tomates secos y el vino, y deja que se evapore el alcohol.",
+      "Echa el arroz y remueve 1-2 min para que se impregne del sofrito.",
+      "Añade el caldo caliente en tandas de un cazo, sin remover demasiado, esperando a que se absorba antes de echar la siguiente. Calcula 17-20 min.",
+      "Mientras, pica las colas de gambón y alíñalas en un cuenco con el zumo y la ralladura del limón, ajo, sal y pimienta. Resérvalas en la nevera.",
+      "Para las piparras: mezcla la harina y la cerveza fría hasta tener una masa lisa, rebózalas y fríelas en aceite bien caliente 1-2 min. Escúrrelas en papel.",
+      "Con el arroz al dente y algo caldoso, aparta del fuego y añade la mantequilla fría y el Grana Padano. Remueve con energía 1 min para que quede cremoso.",
+      "Sirve el risotto con el gambón picado por encima y las piparras."
+    ],
+    "notas": [
+      "El gambón va crudo, marinado con limón: usa gambón congelado de buena calidad y descongélalo en la nevera. Si lo prefieres hecho, márcalo 30 segundos en una sartén muy caliente.",
+      "Para 2 personas, usa la mitad de todo (200 g de arroz y unos 650 ml de caldo)."
+    ]
+  },
+  {
+    "id": "pasta-cremosa-sarten",
+    "titulo": "Pasta cremosa en una sola sartén",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-11-17",
+    "datos": {
+      "raciones": "2-3",
+      "tiempo": "20 min"
+    },
+    "resumen": "Tagliatelle cocidos directamente en la sartén con nata, cherry, cebolla morada y atún. Sin olla aparte.",
+    "ingredientes": [
+      {
+        "items": [
+          "250 g de tagliatelle en nidos (5-6 nidos)",
+          "200 g de tomates cherry partidos por la mitad",
+          "½ cebolla morada en rodajas finas",
+          "2 dientes de ajo picados",
+          "Un puñado de hojas de albahaca fresca",
+          "300 ml de nata ligera para cocinar (200 + 100)",
+          "400 ml de agua o caldo de verduras",
+          "2 latas de atún escurrido (unos 160 g)",
+          "1 cucharadita de orégano",
+          "40 g de queso rallado (parmesano o similar)",
+          "½ cucharadita de sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pon los nidos de tagliatelle crudos en una sartén amplia o una cazuela baja.",
+      "Reparte por encima la cebolla, el ajo, la albahaca y los tomates cherry.",
+      "Vierte 200 ml de nata y los 400 ml de agua, y echa la sal.",
+      "Lleva a ebullición, tapa y deja cocer a fuego medio 10-12 min. Remueve con cuidado a mitad para que los nidos se suelten y no se peguen.",
+      "Destapa, espolvorea el orégano y añade el atún desmigado.",
+      "Añade los 100 ml de nata restantes y cocina 2-3 min más, hasta que la pasta esté al dente y la salsa ligada.",
+      "Ralla el queso por encima, mezcla, pon pimienta y sirve."
+    ],
+    "notas": [
+      "Si la salsa se espesa antes de que la pasta esté hecha, añade un chorrito de agua caliente."
+    ]
+  },
+  {
+    "id": "sopa-pollo-rapida",
+    "titulo": "Sopa de pollo",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-11-16",
+    "datos": {
+      "raciones": "4 (3-4 boles)",
+      "tiempo": "1 h (40 min en olla rápida)"
+    },
+    "resumen": "Caldo casero con alitas y verduras, mucho mejor que cualquier sopa de sobre. Se puede triturar para que quede más espesa.",
+    "ingredientes": [
+      {
+        "items": [
+          "8 alitas de pollo o 2 muslos",
+          "1 cebolla",
+          "1 puerro",
+          "1 zanahoria",
+          "2 L de agua",
+          "½-1 vaso de pasta corta o fideos (50-100 g)",
+          "1 cucharada de aceite de oliva",
+          "1 cucharadita de sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Salpimienta las alitas y dóralas en una cazuela con el aceite, unos 5 min.",
+      "Añade las verduras troceadas y sofríe 5 minutos.",
+      "Cubre con los 2 L de agua y retira la espuma de la superficie cuando empiece a hervir.",
+      "Tapa y deja cocer a fuego medio 45 min (30 min en olla rápida).",
+      "Saca las alitas y resérvalas.",
+      "Tritura la sopa con las verduras para que engorde, o déjala con los trocitos. Prueba y ajusta de sal.",
+      "Echa la pasta y cuécela el tiempo del paquete (unos 4 min).",
+      "Mientras, desmenuza la carne de las alitas.",
+      "Vuelve a echar la carne a la sopa y sirve."
+    ],
+    "notas": [
+      "Para guardar: calienta solo lo que vayas a comer y echa ahí la pasta (¼ de vaso por persona). El resto de sopa, sin pasta, en un recipiente de cristal: dura 2-3 días en la nevera y se puede congelar."
+    ]
+  },
+  {
+    "id": "ensalada-proteina-fibra",
+    "titulo": "Ensalada de alubias, atún y yogur",
+    "categoria": "Ensaladas",
+    "etiquetas": [
+      "Ligera",
+      "Rápida"
+    ],
+    "anadida": "2026-11-16",
+    "datos": {
+      "raciones": "1",
+      "tiempo": "10 min",
+      "kcal": "≈ 420 kcal",
+      "macros": "≈ 36 g proteína · 47 g hidratos · 16 g fibra · 8 g grasa"
+    },
+    "resumen": "Alubias cocidas con atún y un picadillo de verduras muy fino, aliñadas con una salsa de yogur griego y mostaza. Se come sola como plato único.",
+    "ingredientes": [
+      {
+        "grupo": "Base",
+        "items": [
+          "200 g de alubias blancas cocidas (de bote, lavadas y escurridas)",
+          "1 lata de atún al natural, escurrido"
+        ]
+      },
+      {
+        "grupo": "Salsa",
+        "items": [
+          "100 g de yogur griego ligero",
+          "1 cucharadita de mostaza",
+          "½ cucharadita de orégano",
+          "Una pizca de sal"
+        ]
+      },
+      {
+        "grupo": "Picadillo",
+        "items": [
+          "1 huevo cocido",
+          "¼ de cebolla morada",
+          "¼ de pimiento rojo y ¼ de pimiento verde",
+          "3 pepinillos",
+          "½ zanahoria"
+        ]
+      }
+    ],
+    "pasos": [
+      "Mezcla el yogur con la mostaza, el orégano y la sal.",
+      "Pon el huevo y todas las verduras en una picadora.",
+      "Pícalos bien finos, sin llegar a hacer puré.",
+      "En un bol, junta las alubias, el atún, el picadillo y la salsa, y mezcla."
+    ],
+    "notas": [
+      "Admite variaciones: aguacate, pollo a la plancha o un puñado de frutos secos.",
+      "Aguanta bien en táper hasta el día siguiente."
+    ]
+  },
+  {
+    "id": "mousse-chocolate-fit",
+    "titulo": "Mousse de chocolate con huevo cocido",
+    "categoria": "Postres",
+    "etiquetas": [
+      "Ligera"
+    ],
+    "anadida": "2026-11-17",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "15 min + 2 h de nevera"
+    },
+    "resumen": "Huevos cocidos triturados con cacao puro y miel. Sale una crema densa con textura de mousse, sin azúcar añadido.",
+    "ingredientes": [
+      {
+        "items": [
+          "6 huevos cocidos (10 min de cocción) y pelados",
+          "30 g de cacao puro en polvo (unas 3 cucharadas)",
+          "70 g de miel (unas 3 cucharadas)",
+          "80 ml de leche",
+          "Una pizca de sal",
+          "Cacao extra para espolvorear"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pon los huevos cocidos y pelados, aún templados, en un vaso de batidora o bol alto.",
+      "Añade el cacao, la miel, la sal y la mitad de la leche.",
+      "Tritura con la batidora de brazo y ve añadiendo el resto de la leche hasta tener una crema lisa, sin grumos de clara.",
+      "Prueba y ajusta: más miel si la quieres más dulce, o más cacao si la quieres más intensa.",
+      "Reparte en 4 vasitos de cristal y deja en la nevera al menos 2 h, hasta que cuaje.",
+      "Espolvorea cacao por encima antes de servir."
+    ],
+    "notas": [
+      "Aguanta 2-3 días tapada en la nevera."
+    ]
+  },
+  {
+    "id": "ramen-pollo-cacahuete",
+    "titulo": "Ramen cremoso de pollo y cacahuete",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Picante"
+    ],
+    "anadida": "2026-11-18",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "25 min"
+    },
+    "resumen": "Caldo de pollo con leche de coco, crema de cacahuete y gochujang (pasta picante coreana de guindilla fermentada), con fideos udon, setas, pollo en lonchas y huevo meloso.",
+    "ingredientes": [
+      {
+        "grupo": "Caldo",
+        "items": [
+          "800 ml de caldo de pollo",
+          "200 ml de leche de coco (un vaso)",
+          "1 cucharada de crema de cacahuete",
+          "½-1 cucharada de gochujang (según lo picante que lo quieras)",
+          "2 cucharadas de salsa de soja",
+          "2 dientes de ajo picados",
+          "2 cm de jengibre fresco rallado",
+          "1 cucharadita de aceite picante",
+          "1 cucharada de aceite"
+        ]
+      },
+      {
+        "grupo": "Para servir",
+        "items": [
+          "2 pechugas de pollo (unos 400 g)",
+          "2 huevos",
+          "2 paquetes de fideos udon precocidos (unos 400 g)",
+          "150 g de setas (shiitake o champiñón) en láminas",
+          "Sal y pimienta",
+          "Opcional: cebolleta picada y sésamo"
+        ]
+      }
+    ],
+    "pasos": [
+      "Cuece los huevos 6 min y medio en agua hirviendo y pásalos a agua con hielo para cortar la cocción. Pélalos y resérvalos.",
+      "Salpimienta las pechugas y dóralas en la olla con el aceite, 3 min por cada lado. Retíralas.",
+      "En la misma olla, a fuego bajo, pon el ajo y el jengibre 1 min. Añade la crema de cacahuete, el gochujang, el aceite picante y la soja, y remueve hasta integrarlo.",
+      "Vierte la leche de coco y el caldo, y lleva a ebullición suave.",
+      "Devuelve el pollo con las setas y deja cocer a fuego medio 8-10 min, hasta que el pollo esté hecho por dentro. Sácalo.",
+      "Añade los udon y cuécelos unos 3 min. Prueba el caldo y ajusta de soja o picante.",
+      "Mientras, corta el pollo en lonchas.",
+      "Sirve el caldo con los fideos y las setas, el pollo por encima y el huevo partido por la mitad."
+    ],
+    "notas": [
+      "Con 6 min y medio la yema queda melosa; con 8 min, cuajada.",
+      "El gochujang se encuentra en supermercados asiáticos y en muchos grandes supermercados. Si no tienes, usa sriracha."
+    ]
+  },
+  {
+    "id": "crema-pollo-huevo-pochado",
+    "titulo": "Crema de pollo con huevo pochado",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Ligera"
+    ],
+    "anadida": "2026-11-18",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "45 min"
+    },
+    "resumen": "Pechuga cocida con patata, cebolla y zanahoria, todo triturado en una crema espesa, con el pollo desmenuzado dentro y un huevo pochado encima.",
+    "ingredientes": [
+      {
+        "grupo": "Crema",
+        "items": [
+          "1 pechuga de pollo entera (unos 300 g)",
+          "500 g de patatas (2-3)",
+          "2 cebollas (unos 350 g)",
+          "2 zanahorias",
+          "1 L de agua, aproximadamente (lo justo para cubrir)",
+          "1 hoja de laurel",
+          "1 cucharadita de sal",
+          "½ cucharadita de pimienta negra",
+          "½ cucharadita de cúrcuma (opcional, para el color)",
+          "1 cucharada de aceite de oliva virgen extra"
+        ]
+      },
+      {
+        "grupo": "Huevos pochados",
+        "items": [
+          "2 huevos",
+          "1 cucharada de vinagre"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pela y trocea las patatas, las cebollas y las zanahorias. Ponlas en una olla con la pechuga entera.",
+      "Cubre con agua, añade el laurel, la sal, la pimienta y la cúrcuma.",
+      "Cuece a fuego medio unos 30 min, hasta que la patata esté blanda y el pollo bien hecho.",
+      "Saca la pechuga y el laurel. Tritura las verduras con el caldo y el aceite hasta tener una crema lisa; si queda muy espesa, añade agua caliente.",
+      "Desmenuza la pechuga con dos tenedores e incorpórala a la crema. Ajusta de sal.",
+      "Para pochar los huevos: calienta agua en un cazo sin que llegue a hervir fuerte y añade el vinagre. Haz un remolino, echa un huevo en el centro y deja 3 min. Sácalo con una espumadera. Repite con el otro.",
+      "Sirve la crema con un huevo pochado encima de cada plato."
+    ],
+    "notas": [
+      "Si te cuesta pocharlos, casca antes cada huevo en un colador fino para quitar la clara más líquida: así no se deshace en el agua.",
+      "La crema sin el huevo aguanta 3 días en la nevera."
+    ]
+  },
+  {
+    "id": "arroz-meloso-carrilleras",
+    "titulo": "Arroz meloso de carrilleras ibéricas",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Fin de semana"
+    ],
+    "anadida": "2026-11-18",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "1 h 35 min (1 h de guiso + 16 min de arroz)"
+    },
+    "resumen": "Carrilleras guisadas con Pedro Ximénez y vino tinto que luego dan fondo a un arroz meloso con azafrán.",
+    "ingredientes": [
+      {
+        "grupo": "Guiso de carrilleras",
+        "items": [
+          "2 carrilleras ibéricas (unos 200 g)",
+          "4 cucharadas de aceite de oliva virgen extra",
+          "2 zanahorias picadas finas",
+          "¼ de pimiento rojo picado fino",
+          "½ manojo de ajos tiernos picados (4-5)",
+          "1 tomate pera rallado",
+          "1 cucharadita de pimentón dulce",
+          "50 ml de vino Pedro Ximénez (¼ de vaso)",
+          "100 ml de vino tinto (½ vaso)",
+          "200 ml de agua (1 vaso)",
+          "Sal fina y pimienta negra"
+        ]
+      },
+      {
+        "grupo": "Arroz",
+        "items": [
+          "180 g de arroz de Valencia (senia o bomba)",
+          "800 ml de caldo de carne, caliente",
+          "0,1 g de azafrán molido (un sobre pequeño)"
+        ]
+      }
+    ],
+    "pasos": [
+      "Corta las carrilleras en trozos, salpimiéntalas y séllalas en el aceite a fuego fuerte, 4-5 min. Resérvalas.",
+      "En la misma olla, sofríe la zanahoria, el pimiento y los ajos tiernos con una pizca de sal, 8-10 min a fuego medio.",
+      "Añade el pimentón, remueve unos segundos sin que se queme y echa el tomate rallado. Cocina 5 min.",
+      "Devuelve las carrilleras y añade el Pedro Ximénez, el vino tinto y el agua. Tapa y cocina a fuego medio-bajo 1 hora, hasta que la carne esté tierna y el líquido haya reducido. Si se seca, añade un poco de agua.",
+      "Vierte el caldo caliente y, cuando hierva, añade el azafrán y el arroz.",
+      "Cuece 5-6 min a fuego fuerte y unos 10 min a fuego moderado, removiendo sin prisa pero sin pausa para que suelte el almidón.",
+      "Ajusta de sal, deja reposar 2 min y sirve. Debe quedar meloso, con algo de caldo."
+    ],
+    "notas": [
+      "Proporción caldo/arroz de 4 a 1: con 180 g de arroz usas unos 720 ml; el resto del caldo, caliente, para corregir al final si hace falta.",
+      "El guiso de carrilleras se puede hacer la víspera: está aún mejor de un día para otro."
+    ]
+  },
+  {
+    "id": "pate-calabacin-tomate-seco",
+    "titulo": "Paté de calabacín y tomates secos",
+    "categoria": "Aperitivos",
+    "etiquetas": [
+      "Ligera",
+      "Rápida"
+    ],
+    "anadida": "2026-11-18",
+    "datos": {
+      "raciones": "4 (como aperitivo)",
+      "tiempo": "15 min + 1 h de nevera"
+    },
+    "resumen": "Calabacín salteado triturado con tomate seco, yogur griego y nueces. Un untable cremoso para picos, pan de pita o crudités.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 calabacín mediano (unos 300 g), lavado y troceado con piel",
+          "5-6 tomates secos en aceite (unos 40 g), escurridos",
+          "60 g de yogur griego (medio yogur) o 2 cucharadas de queso crema",
+          "30 g de nueces (un puñado)",
+          "1 diente de ajo (opcional)",
+          "2 cucharadas de aceite de oliva virgen extra, más un chorrito para servir",
+          "½ cucharadita de sal",
+          "Pimentón para decorar"
+        ]
+      }
+    ],
+    "pasos": [
+      "Saltea el calabacín con 1 cucharada de aceite y la sal a fuego medio-alto, 8-10 min, hasta que suelte el agua y se dore. Déjalo enfriar.",
+      "Ponlo en la batidora con los tomates secos, el yogur, las nueces, el ajo y la otra cucharada de aceite.",
+      "Tritura a tu gusto: con algo de tropezón o del todo fino. Si lo quieres más fluido, añade un chorrito de agua.",
+      "Déjalo en la nevera al menos 1 hora.",
+      "Sirve con un chorrito de aceite y pimentón por encima, con picos, pan de pita o crudités."
+    ],
+    "notas": [
+      "Aguanta 3 días en un recipiente cerrado en la nevera.",
+      "Si el calabacín ha soltado mucha agua al enfriar, escúrrelo antes de triturar para que no quede aguado."
+    ]
+  },
+  {
+    "id": "pasta-salmon-feta-horno",
+    "titulo": "Pasta al horno con salmón y feta",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-11-18",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "30 min"
+    },
+    "resumen": "Feta, cherry y salmón asados en la misma fuente; el queso se funde con el tomate y hace la salsa, y se mezcla con la pasta y espinacas frescas.",
+    "ingredientes": [
+      {
+        "items": [
+          "250 g de lomo de salmón sin piel",
+          "1 bloque de queso feta (unos 200 g)",
+          "300 g de tomates cherry",
+          "3 dientes de ajo pelados y aplastados",
+          "2 cucharadas de aceite de oliva",
+          "Pimienta negra",
+          "160 g de tagliatelle",
+          "60 g de espinacas frescas (2 puñados)",
+          "Opcional: ralladura de limón u orégano"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 200 °C.",
+      "En una fuente, reparte los cherry y los ajos, pon el bloque de feta en el centro, riega con el aceite y pon pimienta. Hornea 15 min.",
+      "Saca la fuente, coloca el salmón junto al feta y hornea 12 min más, hasta que el salmón se separe en lascas.",
+      "Mientras, cuece la pasta en agua con sal según el paquete. Reserva un vaso del agua de cocción antes de escurrirla.",
+      "Al sacar la fuente, aplasta el feta, los tomates y los ajos con un tenedor hasta formar una salsa, y desmiga el salmón.",
+      "Añade la pasta escurrida y las espinacas, y mezcla: se ablandan con el calor. Si la salsa queda espesa, añade un poco del agua de cocción.",
+      "Sirve con ralladura de limón u orégano por encima."
+    ],
+    "notas": [
+      "El feta ya sala bastante: no añadas sal a la fuente."
+    ]
+  },
+  {
+    "id": "arroz-al-horno",
+    "titulo": "Arroz al horno",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Fin de semana"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "1 h 15 min"
+    },
+    "resumen": "El clásico valenciano de aprovechamiento: arroz con costilla, panceta, morcilla y garbanzos, horneado en cazuela de barro con patata y una cabeza de ajos en el centro.",
+    "ingredientes": [
+      {
+        "grupo": "Carne y verduras",
+        "items": [
+          "300 g de costilla de cerdo troceada",
+          "150 g de panceta en tiras",
+          "2 morcillas de cebolla",
+          "1 cabeza de ajos entera",
+          "1 patata grande (unos 300 g) en rodajas de 1 cm",
+          "2 tomates (1 rallado y 1 en rodajas)",
+          "200 g de garbanzos cocidos",
+          "5 cucharadas de aceite de oliva"
+        ]
+      },
+      {
+        "grupo": "Arroz",
+        "items": [
+          "300 g de arroz redondo (bomba o senia)",
+          "750 ml de caldo de cocido o de carne, hirviendo",
+          "1 cucharadita de pimentón dulce",
+          "0,1 g de azafrán (o una pizca de colorante)",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 220 °C.",
+      "En la cazuela de barro, fríe las rodajas de patata en el aceite hasta que se doren por fuera. Sácalas.",
+      "En el mismo aceite, dora la costilla salada y la panceta 8-10 min. Añade la cabeza de ajos y las morcillas solo 1 min para que no se rompan. Saca la morcilla y los ajos.",
+      "Añade el tomate rallado, sofríe 5 min y echa el pimentón removiendo unos segundos.",
+      "Incorpora el arroz y remueve 1 min. Añade los garbanzos, el caldo hirviendo, el azafrán y sal al gusto.",
+      "Coloca encima las patatas, las rodajas de tomate, las morcillas y la cabeza de ajos en el centro.",
+      "Hornea a 200 °C unos 20 min, hasta que el arroz esté seco y suelto por arriba. Deja reposar 5 min antes de servir."
+    ],
+    "notas": [
+      "Si no tienes cazuela de barro, usa una fuente metálica apta para fuego y horno.",
+      "Proporción caldo/arroz: 2,5 a 1."
+    ]
+  },
+  {
+    "id": "espaguetis-carbonara",
+    "titulo": "Espaguetis a la carbonara",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "20 min"
+    },
+    "resumen": "La carbonara de verdad: sin nata, con guanciale crujiente y una crema de yema, queso y pimienta que se liga con el calor de la pasta.",
+    "ingredientes": [
+      {
+        "items": [
+          "200 g de espaguetis",
+          "100 g de guanciale (o panceta curada) en tiras",
+          "3 yemas y 1 huevo entero",
+          "50 g de pecorino romano rallado (o parmesano)",
+          "Pimienta negra recién molida, abundante",
+          "Sal gruesa para el agua"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pon a hervir agua abundante con sal.",
+      "Dora el guanciale en una sartén amplia sin aceite, a fuego medio, 6-8 min hasta que esté crujiente. Apaga el fuego y deja la grasa en la sartén.",
+      "Bate las yemas, el huevo, el queso y mucha pimienta hasta tener una pasta espesa.",
+      "Cuece los espaguetis 1 min menos de lo que diga el paquete. Reserva un vaso del agua de cocción.",
+      "Pasa la pasta a la sartén del guanciale, fuera del fuego, con un chorrito de agua de cocción. Mezcla.",
+      "Añade la crema de huevo y remueve rápido, añadiendo agua de cocción poco a poco, hasta que quede una salsa cremosa y brillante.",
+      "Sirve enseguida con más queso y pimienta."
+    ],
+    "notas": [
+      "Si el huevo se corta y forma grumos, la sartén estaba demasiado caliente: espera un minuto más antes de añadirlo."
+    ]
+  },
+  {
+    "id": "pasta-pesto",
+    "titulo": "Pasta al pesto casero",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "20 min"
+    },
+    "resumen": "Pesto genovés hecho en casa con albahaca fresca, piñones y queso, mezclado con la pasta en frío para que no pierda el color.",
+    "ingredientes": [
+      {
+        "grupo": "Pesto",
+        "items": [
+          "50 g de hojas de albahaca fresca",
+          "40 g de piñones",
+          "70 g de parmesano rallado (o 50 g de parmesano y 20 g de pecorino)",
+          "1 diente de ajo",
+          "100 ml de aceite de oliva virgen extra",
+          "Una pizca de sal gruesa"
+        ]
+      },
+      {
+        "grupo": "Pasta",
+        "items": [
+          "350 g de pasta (trofie, linguine o espaguetis)",
+          "Sal para el agua"
+        ]
+      }
+    ],
+    "pasos": [
+      "Tuesta los piñones en una sartén sin aceite 2-3 min, sin que se oscurezcan. Deja enfriar.",
+      "Tritura el ajo con los piñones y la sal. Añade la albahaca y el aceite y tritura a pulsos cortos para no calentar la hoja.",
+      "Incorpora el queso al final y mezcla.",
+      "Cuece la pasta en agua con sal. Reserva un vaso del agua de cocción.",
+      "Fuera del fuego, mezcla la pasta con el pesto y 3-4 cucharadas del agua de cocción hasta que quede cremoso."
+    ],
+    "notas": [
+      "El pesto sobrante aguanta 5 días en un tarro cubierto con una capa de aceite, o se congela en cubiteras.",
+      "Versión de Liguria: cuece con la pasta 1 patata en dados y 100 g de judías verdes."
+    ]
+  },
+  {
+    "id": "lasana-bolonesa",
+    "titulo": "Lasaña boloñesa",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Fin de semana",
+      "Para guardar"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "6",
+      "tiempo": "2 h 15 min"
+    },
+    "resumen": "Lasaña de toda la vida: boloñesa a fuego lento, bechamel casera y gratinado de queso.",
+    "ingredientes": [
+      {
+        "grupo": "Boloñesa",
+        "items": [
+          "500 g de carne picada mixta (ternera y cerdo)",
+          "1 cebolla",
+          "1 zanahoria",
+          "1 rama de apio",
+          "2 dientes de ajo",
+          "150 ml de vino tinto",
+          "400 g de tomate triturado",
+          "2 cucharadas de tomate concentrado",
+          "1 cucharadita de orégano",
+          "3 cucharadas de aceite de oliva",
+          "Sal y pimienta"
+        ]
+      },
+      {
+        "grupo": "Bechamel",
+        "items": [
+          "50 g de mantequilla",
+          "50 g de harina",
+          "750 ml de leche",
+          "Nuez moscada y sal"
+        ]
+      },
+      {
+        "grupo": "Montaje",
+        "items": [
+          "12 placas de lasaña (de las que no necesitan cocción previa)",
+          "100 g de queso rallado (mozzarella y parmesano)"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pica muy fino la cebolla, la zanahoria, el apio y el ajo. Sofríelos en el aceite 10 min a fuego medio.",
+      "Añade la carne, sube el fuego y cocina 8 min, deshaciéndola, hasta que pierda el color rosado.",
+      "Echa el vino y deja que se evapore. Añade el tomate triturado, el concentrado, el orégano, sal y pimienta.",
+      "Cuece a fuego bajo, tapado a medias, 45-60 min, removiendo de vez en cuando.",
+      "Para la bechamel, derrite la mantequilla, añade la harina y cocina 2 min. Incorpora la leche caliente poco a poco sin dejar de remover, y cuece 8-10 min hasta que espese. Sazona con sal y nuez moscada.",
+      "Precalienta el horno a 180 °C. En una fuente de unos 20 × 30 cm, pon una capa fina de bechamel, placas, boloñesa y bechamel. Repite 3-4 capas.",
+      "Termina con placas, bechamel y el queso. Hornea 35-40 min y gratina 5 min al final.",
+      "Deja reposar 10 min antes de cortar."
+    ],
+    "notas": [
+      "Se puede montar la víspera y hornear al día siguiente.",
+      "Se congela bien por raciones, ya horneada."
+    ]
+  },
+  {
+    "id": "lentejas-chorizo",
+    "titulo": "Lentejas estofadas con chorizo",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "1 h (25 min en olla rápida)"
+    },
+    "resumen": "Lentejas pardinas guisadas con sofrito, chorizo y patata. Mejores al día siguiente.",
+    "ingredientes": [
+      {
+        "items": [
+          "300 g de lentejas pardinas",
+          "1 chorizo para guisar (unos 150 g)",
+          "100 g de panceta (opcional)",
+          "1 cebolla",
+          "1 pimiento verde",
+          "1 zanahoria",
+          "2 dientes de ajo",
+          "1 tomate maduro rallado",
+          "1 patata mediana (unos 250 g)",
+          "1 hoja de laurel",
+          "1 cucharadita de pimentón dulce",
+          "3 cucharadas de aceite de oliva",
+          "1,5 L de agua",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pica la cebolla, el pimiento, la zanahoria y el ajo, y sofríelos en el aceite 10 min a fuego medio.",
+      "Añade el tomate y cocina 5 min. Aparta del fuego, echa el pimentón y remueve unos segundos.",
+      "Añade las lentejas lavadas, el chorizo en rodajas, la panceta, el laurel y el agua fría.",
+      "Lleva a ebullición, baja el fuego y cuece 30 min.",
+      "Añade la patata cascada en trozos (corta un poco y rómpela para que suelte almidón) y cuece 15 min más, hasta que las lentejas estén tiernas.",
+      "Sala al final y deja reposar 5 min."
+    ],
+    "notas": [
+      "Las pardinas no necesitan remojo.",
+      "En olla rápida: todo junto, 10 min desde que sube la válvula."
+    ]
+  },
+  {
+    "id": "crema-calabaza-jengibre",
+    "titulo": "Crema de calabaza y jengibre",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Vegetariana",
+      "Ligera"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "35 min"
+    },
+    "resumen": "Crema suave de calabaza asada en la olla con un punto de jengibre, terminada con leche de coco y pipas tostadas.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 kg de calabaza pelada y troceada (mejor tipo cacahuete)",
+          "1 cebolla",
+          "1 puerro (parte blanca)",
+          "1 patata pequeña (unos 150 g)",
+          "2 cm de jengibre fresco rallado",
+          "750 ml de caldo de verduras",
+          "100 ml de leche de coco o nata (opcional)",
+          "2 cucharadas de aceite de oliva",
+          "Sal, pimienta y una pizca de nuez moscada",
+          "Pipas de calabaza tostadas para servir"
+        ]
+      }
+    ],
+    "pasos": [
+      "Sofríe la cebolla y el puerro picados en el aceite 8 min, sin que se doren.",
+      "Añade el jengibre y, 1 min después, la calabaza y la patata troceadas. Rehoga 3 min.",
+      "Cubre con el caldo, sala y cuece 20 min, hasta que todo esté blando.",
+      "Tritura hasta que quede muy fina. Añade la leche de coco y ajusta de sal, pimienta y nuez moscada.",
+      "Sirve con pipas de calabaza y un hilo de aceite."
+    ],
+    "notas": [
+      "Se congela muy bien sin la leche de coco: añádela al recalentar."
+    ]
+  },
+  {
+    "id": "salmorejo",
+    "titulo": "Salmorejo cordobés",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "15 min + 2 h de nevera"
+    },
+    "resumen": "Crema fría y espesa de tomate, pan y aceite de oliva, con huevo duro y jamón por encima.",
+    "ingredientes": [
+      {
+        "grupo": "Salmorejo",
+        "items": [
+          "1 kg de tomates pera muy maduros",
+          "200 g de pan de miga dura del día anterior",
+          "1 diente de ajo pequeño, sin el germen",
+          "150 ml de aceite de oliva virgen extra",
+          "1 cucharadita de sal",
+          "1 cucharada de vinagre de Jerez (opcional)"
+        ]
+      },
+      {
+        "grupo": "Para servir",
+        "items": [
+          "2 huevos cocidos picados",
+          "50 g de jamón serrano en taquitos"
+        ]
+      }
+    ],
+    "pasos": [
+      "Lava y trocea los tomates, tritúralos y cuela el puré para quitar pieles y pepitas.",
+      "Remoja el pan troceado en el tomate 10 min.",
+      "Tritura el tomate con el pan, el ajo y la sal hasta que quede fino.",
+      "Con la batidora en marcha, añade el aceite en hilo para que emulsione y quede cremoso. Añade el vinagre si lo usas y ajusta de sal.",
+      "Enfría en la nevera al menos 2 horas.",
+      "Sirve con el huevo, el jamón y un hilo de aceite por encima."
+    ],
+    "notas": [
+      "Aguanta 3 días en la nevera en una jarra tapada.",
+      "Si queda muy espeso, aclara con un poco de agua fría."
+    ]
+  },
+  {
+    "id": "garbanzos-espinacas",
+    "titulo": "Garbanzos con espinacas",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "30 min"
+    },
+    "resumen": "Guiso sevillano de garbanzos con espinacas, espesado con un majado de pan frito, ajo, comino y pimentón.",
+    "ingredientes": [
+      {
+        "items": [
+          "500 g de garbanzos cocidos escurridos (2 botes)",
+          "300 g de espinacas frescas (o 400 g congeladas)",
+          "4 dientes de ajo",
+          "2 rebanadas de pan del día anterior (unos 60 g)",
+          "1 cucharadita de comino molido",
+          "1 cucharadita de pimentón dulce",
+          "½ cucharadita de pimentón picante (opcional)",
+          "1 cucharada de vinagre de Jerez",
+          "4 cucharadas de aceite de oliva",
+          "250 ml de agua o caldo de verduras",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Fríe los ajos laminados y el pan en el aceite hasta que estén dorados. Sácalos y reserva el aceite en la sartén.",
+      "Maja en un mortero o picadora el ajo, el pan, el comino, los pimentones y el vinagre hasta tener una pasta.",
+      "Saltea las espinacas en el aceite reservado hasta que se reduzcan.",
+      "Añade los garbanzos, el majado y el agua. Cuece 10 min a fuego suave.",
+      "Ajusta de sal y sirve."
+    ],
+    "notas": [
+      "Queda muy bien con un huevo duro picado por encima."
+    ]
+  },
+  {
+    "id": "pollo-curry-coco",
+    "titulo": "Pollo al curry con leche de coco",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "35 min"
+    },
+    "resumen": "Curry suave de contramuslo en salsa de tomate y leche de coco, con arroz basmati.",
+    "ingredientes": [
+      {
+        "grupo": "Curry",
+        "items": [
+          "600 g de contramuslos de pollo deshuesados, en dados",
+          "1 cebolla",
+          "3 dientes de ajo",
+          "3 cm de jengibre fresco rallado",
+          "2 cucharadas de curry en polvo",
+          "1 cucharadita de garam masala (opcional)",
+          "400 ml de leche de coco",
+          "200 g de tomate triturado",
+          "2 cucharadas de aceite",
+          "Sal",
+          "Zumo de ½ lima",
+          "Cilantro fresco"
+        ]
+      },
+      {
+        "grupo": "Acompañamiento",
+        "items": [
+          "300 g de arroz basmati"
+        ]
+      }
+    ],
+    "pasos": [
+      "Sofríe la cebolla picada en el aceite 8 min. Añade el ajo y el jengibre y cocina 1 min.",
+      "Añade el curry y el garam masala y remueve 30 segundos para que suelten el aroma.",
+      "Incorpora el pollo salado y cocina 5 min, hasta que se selle.",
+      "Añade el tomate y la leche de coco. Cuece a fuego suave 15 min, hasta que la salsa espese.",
+      "Mientras, cuece el arroz basmati según el paquete.",
+      "Termina con el zumo de lima y el cilantro picado. Sirve con el arroz."
+    ],
+    "notas": [
+      "El contramuslo queda más jugoso que la pechuga; si usas pechuga, reduce la cocción a 10 min."
+    ]
+  },
+  {
+    "id": "albondigas-tomate",
+    "titulo": "Albóndigas en salsa de tomate",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4 (unas 24 albóndigas)",
+      "tiempo": "1 h"
+    },
+    "resumen": "Albóndigas caseras de ternera y cerdo, fritas y terminadas en una salsa de tomate con vino blanco.",
+    "ingredientes": [
+      {
+        "grupo": "Albóndigas",
+        "items": [
+          "500 g de carne picada mixta (ternera y cerdo)",
+          "1 huevo",
+          "2 dientes de ajo picados",
+          "2 cucharadas de perejil picado",
+          "40 g de pan rallado remojado en 50 ml de leche",
+          "1 cucharadita de sal y pimienta",
+          "Harina para rebozar",
+          "150 ml de aceite de oliva para freír"
+        ]
+      },
+      {
+        "grupo": "Salsa",
+        "items": [
+          "1 cebolla",
+          "1 diente de ajo",
+          "100 ml de vino blanco",
+          "800 g de tomate triturado",
+          "1 cucharadita de azúcar",
+          "1 hoja de laurel",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Mezcla la carne con el huevo, el ajo, el perejil, el pan remojado, la sal y la pimienta. Deja reposar 15 min en la nevera.",
+      "Forma bolas de 3-4 cm, pásalas por harina y fríelas por tandas 4-5 min, hasta que estén doradas por fuera. Resérvalas.",
+      "En una cazuela con 2 cucharadas del aceite de freír, sofríe la cebolla picada 10 min y el ajo 1 min.",
+      "Añade el vino y deja que se evapore. Incorpora el tomate, el azúcar, el laurel y sal, y cuece 15 min.",
+      "Tritura la salsa si la quieres fina. Añade las albóndigas y cocina 15 min tapado a fuego suave."
+    ],
+    "notas": [
+      "Acompaña con arroz blanco o patatas fritas.",
+      "Se congelan muy bien con la salsa."
+    ]
+  },
+  {
+    "id": "solomillo-mostaza",
+    "titulo": "Solomillo de cerdo a la mostaza",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "2-3",
+      "tiempo": "25 min"
+    },
+    "resumen": "Medallones de solomillo sellados y terminados en una salsa cremosa de dos mostazas.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 solomillo de cerdo (unos 450 g)",
+          "1 cucharada de mostaza de Dijon",
+          "1 cucharada de mostaza en grano",
+          "200 ml de nata para cocinar",
+          "100 ml de vino blanco",
+          "1 chalota (o ½ cebolla)",
+          "1 cucharada de mantequilla",
+          "1 cucharada de aceite",
+          "Unas hojas de tomillo",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Limpia el solomillo de grasa y córtalo en medallones de 3 cm. Salpimiéntalos.",
+      "Séllalos en el aceite a fuego fuerte, 2-3 min por cada lado. Resérvalos.",
+      "Baja el fuego, añade la mantequilla y la chalota picada y cocina 3 min.",
+      "Echa el vino y deja que reduzca a la mitad.",
+      "Añade las mostazas, la nata y el tomillo, y cuece 3-4 min.",
+      "Devuelve los medallones con su jugo y cocina 3-4 min más. Deben quedar algo rosados por dentro."
+    ],
+    "notas": [
+      "Queda muy bien con puré de patata o patatas asadas."
+    ]
+  },
+  {
+    "id": "pollo-al-ajillo",
+    "titulo": "Pollo al ajillo",
+    "categoria": "Carnes y aves",
+    "etiquetas": [],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "45 min"
+    },
+    "resumen": "Pollo troceado dorado a fuego lento con una cabeza de ajos y terminado con vino blanco.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 kg de pollo troceado con hueso (o contramuslos)",
+          "1 cabeza de ajos (10-12 dientes), con piel y aplastados",
+          "150 ml de vino blanco o fino",
+          "1 hoja de laurel",
+          "1 guindilla (opcional)",
+          "6 cucharadas de aceite de oliva",
+          "2 cucharadas de perejil picado",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Salpimienta el pollo 15 min antes de cocinarlo.",
+      "Dóralo en el aceite a fuego medio-alto, por tandas, 8-10 min, hasta que esté bien dorado.",
+      "Añade los ajos, el laurel y la guindilla. Baja el fuego, tapa y cocina 15 min, moviendo de vez en cuando.",
+      "Sube el fuego, echa el vino y deja que se evapore el alcohol.",
+      "Cocina 10 min más sin tapa, hasta que la salsa reduzca y el pollo esté hecho.",
+      "Espolvorea el perejil y sirve."
+    ],
+    "notas": [
+      "Los ajos con piel se confitan y se comen untados en pan."
+    ]
+  },
+  {
+    "id": "contramuslos-horno-limon",
+    "titulo": "Contramuslos al horno con patatas y limón",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "1 h"
+    },
+    "resumen": "Todo en la misma bandeja: pollo con la piel crujiente, patatas en gajos, limón y hierbas.",
+    "ingredientes": [
+      {
+        "items": [
+          "8 contramuslos de pollo con hueso y piel (unos 1,2 kg)",
+          "800 g de patatas en gajos",
+          "1 cebolla en gajos",
+          "1 limón en rodajas",
+          "6 dientes de ajo con piel",
+          "2 ramitas de romero (o 1 cucharadita seco)",
+          "1 cucharadita de tomillo seco",
+          "1 cucharadita de pimentón dulce",
+          "4 cucharadas de aceite de oliva",
+          "100 ml de vino blanco",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 200 °C.",
+      "Reparte las patatas y la cebolla en una bandeja grande con la mitad del aceite, sal y pimienta.",
+      "Frota los contramuslos con el resto del aceite, el pimentón, el tomillo y sal, y colócalos encima, con la piel hacia arriba.",
+      "Añade el limón, los ajos y el romero, y riega con el vino.",
+      "Hornea 45-50 min, hasta que la piel esté dorada y crujiente y las patatas blandas."
+    ],
+    "notas": [
+      "Si la piel no está crujiente al final, dale 3-4 min de grill."
+    ]
+  },
+  {
+    "id": "salmon-teriyaki",
+    "titulo": "Salmón teriyaki",
+    "categoria": "Pescados y mariscos",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "20 min"
+    },
+    "resumen": "Lomos de salmón dorados y glaseados en una salsa de soja, miel y jengibre. Con arroz blanco.",
+    "ingredientes": [
+      {
+        "grupo": "Salmón",
+        "items": [
+          "2 lomos de salmón (unos 300 g)",
+          "1 cucharada de aceite",
+          "Sésamo y cebolleta picada para servir",
+          "150 g de arroz para acompañar"
+        ]
+      },
+      {
+        "grupo": "Salsa teriyaki",
+        "items": [
+          "4 cucharadas de salsa de soja",
+          "2 cucharadas de mirin (o 1 cucharada de azúcar y 1 de vino blanco)",
+          "1 cucharada de miel",
+          "1 cucharadita de jengibre fresco rallado",
+          "1 diente de ajo rallado",
+          "1 cucharadita de maicena disuelta en 2 cucharadas de agua"
+        ]
+      }
+    ],
+    "pasos": [
+      "Cuece el arroz según el paquete.",
+      "Mezcla todos los ingredientes de la salsa.",
+      "Dora el salmón en el aceite con la piel hacia abajo, 4 min a fuego medio-alto. Dale la vuelta y cocina 2 min más.",
+      "Baja el fuego, añade la salsa y báñalo con ella 1-2 min, hasta que espese y brille.",
+      "Sirve sobre el arroz con sésamo y cebolleta."
+    ]
+  },
+  {
+    "id": "merluza-salsa-verde",
+    "titulo": "Merluza en salsa verde",
+    "categoria": "Pescados y mariscos",
+    "etiquetas": [],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "30 min (+ 30 min de purgar las almejas)"
+    },
+    "resumen": "Plato vasco de cazuela: merluza con almejas en una salsa ligada de ajo, perejil y vino blanco.",
+    "ingredientes": [
+      {
+        "items": [
+          "4 lomos o rodajas de merluza (unos 800 g)",
+          "500 g de almejas (opcional)",
+          "4 dientes de ajo picados muy finos",
+          "1 cucharada de harina",
+          "150 ml de vino blanco",
+          "250 ml de caldo de pescado",
+          "4 cucharadas de perejil picado",
+          "6 cucharadas de aceite de oliva virgen extra",
+          "Sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Si usas almejas, déjalas 30 min en agua fría con sal para que suelten la arena.",
+      "En una cazuela baja, calienta el aceite a fuego suave con el ajo, sin que llegue a dorarse.",
+      "Añade la harina y remueve 1 min. Incorpora el vino y deja que reduzca 1 min.",
+      "Añade el caldo y, cuando hierva, coloca la merluza salada con la piel hacia arriba.",
+      "Cocina 3-4 min moviendo la cazuela en vaivén para que la salsa ligue.",
+      "Dale la vuelta a la merluza, añade las almejas y el perejil, y cocina 3 min más, hasta que se abran las almejas."
+    ]
+  },
+  {
+    "id": "gambas-ajillo",
+    "titulo": "Gambas al ajillo",
+    "categoria": "Pescados y mariscos",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "2 (4 como aperitivo)",
+      "tiempo": "10 min"
+    },
+    "resumen": "Gambas en aceite hirviendo con ajo laminado y guindilla, servidas en la misma cazuela para mojar pan.",
+    "ingredientes": [
+      {
+        "items": [
+          "300 g de gambas o langostinos crudos y pelados",
+          "5 dientes de ajo laminados",
+          "1 guindilla cayena",
+          "100 ml de aceite de oliva virgen extra",
+          "1 cucharada de perejil picado",
+          "Sal en escamas",
+          "Pan para mojar"
+        ]
+      }
+    ],
+    "pasos": [
+      "Calienta el aceite con el ajo y la guindilla a fuego medio, en una cazuela de barro o sartén pequeña.",
+      "Cuando el ajo empiece a dorarse, añade las gambas y una pizca de sal.",
+      "Cocina 1-2 min, solo hasta que cambien de color.",
+      "Espolvorea el perejil y sirve enseguida, con el aceite aún chisporroteando."
+    ],
+    "notas": [
+      "Si usas gambas congeladas, descongélalas en la nevera y sécalas bien para que no salpiquen."
+    ]
+  },
+  {
+    "id": "ensalada-cesar",
+    "titulo": "Ensalada César con pollo",
+    "categoria": "Ensaladas",
+    "etiquetas": [],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "25 min"
+    },
+    "resumen": "Lechuga romana, pollo a la plancha, picatostes y lascas de parmesano con una salsa César rápida.",
+    "ingredientes": [
+      {
+        "grupo": "Ensalada",
+        "items": [
+          "1 lechuga romana",
+          "2 pechugas de pollo pequeñas (unos 350 g)",
+          "2 rebanadas de pan (unos 80 g) en dados",
+          "30 g de parmesano en lascas",
+          "1 cucharada de aceite",
+          "Sal y pimienta"
+        ]
+      },
+      {
+        "grupo": "Salsa",
+        "items": [
+          "2 cucharadas de mayonesa",
+          "2 filetes de anchoa",
+          "1 diente de ajo pequeño",
+          "1 cucharadita de mostaza de Dijon",
+          "Zumo de ½ limón",
+          "1 cucharadita de salsa Worcestershire",
+          "30 g de parmesano rallado",
+          "3 cucharadas de aceite de oliva suave",
+          "Pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Tritura todos los ingredientes de la salsa hasta que quede cremosa.",
+      "Tuesta los dados de pan en una sartén con un poco de aceite hasta que estén crujientes.",
+      "Salpimienta el pollo y hazlo a la plancha 5-6 min por cada lado. Déjalo reposar 3 min y córtalo en tiras.",
+      "Corta la lechuga, mézclala con la mitad de la salsa y repártela en los platos.",
+      "Pon encima el pollo, los picatostes, las lascas de parmesano y el resto de la salsa."
+    ]
+  },
+  {
+    "id": "poke-salmon",
+    "titulo": "Poke de salmón",
+    "categoria": "Ensaladas",
+    "etiquetas": [],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "30 min"
+    },
+    "resumen": "Bol de arroz de sushi con salmón marinado en soja, aguacate, pepino, edamame y mayonesa picante.",
+    "ingredientes": [
+      {
+        "grupo": "Base",
+        "items": [
+          "150 g de arroz de sushi (o redondo)",
+          "2 cucharadas de vinagre de arroz",
+          "1 cucharadita de azúcar",
+          "½ cucharadita de sal"
+        ]
+      },
+      {
+        "grupo": "Salmón marinado",
+        "items": [
+          "250 g de salmón apto para comer crudo, en dados",
+          "3 cucharadas de salsa de soja",
+          "1 cucharadita de aceite de sésamo",
+          "1 cucharadita de vinagre de arroz",
+          "½ cucharadita de jengibre rallado"
+        ]
+      },
+      {
+        "grupo": "Toppings",
+        "items": [
+          "1 aguacate",
+          "½ pepino",
+          "1 zanahoria rallada",
+          "100 g de edamame desgranado",
+          "2 cebolletas",
+          "Sésamo",
+          "2 cucharadas de mayonesa con 1 cucharadita de sriracha"
+        ]
+      }
+    ],
+    "pasos": [
+      "Lava el arroz hasta que el agua salga clara y cuécelo según el paquete. Mézclalo templado con el vinagre, el azúcar y la sal.",
+      "Mezcla los ingredientes de la marinada con el salmón y déjalo 10 min en la nevera.",
+      "Corta el aguacate y el pepino en dados y la cebolleta en aros. Cuece el edamame 3 min si es congelado.",
+      "Reparte el arroz en dos boles y coloca encima el salmón y los toppings por zonas.",
+      "Termina con la mayonesa picante y el sésamo."
+    ],
+    "notas": [
+      "El salmón crudo debe haber estado congelado al menos 5 días a -20 °C para evitar el anisakis, o comprarse ya congelado y apto para consumo en crudo."
+    ]
+  },
+  {
+    "id": "ensalada-quinoa-feta",
+    "titulo": "Ensalada de quinoa, garbanzos y feta",
+    "categoria": "Ensaladas",
+    "etiquetas": [
+      "Vegetariana",
+      "Para guardar"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "2 (3 tápers)",
+      "tiempo": "25 min"
+    },
+    "resumen": "Ensalada mediterránea completa: quinoa, garbanzos, pepino, cherry, aceitunas y feta con aliño de limón.",
+    "ingredientes": [
+      {
+        "grupo": "Ensalada",
+        "items": [
+          "150 g de quinoa",
+          "240 g de garbanzos cocidos escurridos (1 bote)",
+          "1 pepino",
+          "200 g de tomates cherry",
+          "½ cebolla morada",
+          "100 g de queso feta",
+          "12 aceitunas negras (mejor kalamata)",
+          "Un puñado de perejil o menta"
+        ]
+      },
+      {
+        "grupo": "Aliño",
+        "items": [
+          "3 cucharadas de aceite de oliva virgen extra",
+          "Zumo de 1 limón",
+          "1 cucharadita de orégano",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Lava la quinoa en un colador y cuécela en 300 ml de agua con sal, tapada, 12-15 min. Extiéndela para que se enfríe.",
+      "Corta el pepino en dados, los cherry por la mitad y la cebolla en juliana fina.",
+      "Mezcla los ingredientes del aliño.",
+      "Junta la quinoa, los garbanzos, las verduras, las aceitunas y las hierbas, y aliña.",
+      "Desmiga el feta por encima."
+    ],
+    "notas": [
+      "Aguanta 3 días en la nevera: si es para táper, aliña justo antes de comer."
+    ]
+  },
+  {
+    "id": "tortilla-patatas",
+    "titulo": "Tortilla de patatas",
+    "categoria": "Huevos y verduras",
+    "etiquetas": [
+      "Vegetariana"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "45 min"
+    },
+    "resumen": "Tortilla jugosa con cebolla: patata pochada lentamente en aceite y cuajada justo lo necesario.",
+    "ingredientes": [
+      {
+        "items": [
+          "600 g de patatas",
+          "6 huevos",
+          "1 cebolla (unos 150 g)",
+          "400 ml de aceite de oliva para pochar (se recupera)",
+          "1 cucharadita de sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pela las patatas y córtalas en láminas finas. Corta la cebolla en juliana.",
+      "Pocha la patata y la cebolla en el aceite a fuego medio, 20-25 min, hasta que estén muy blandas pero sin dorarse mucho.",
+      "Escúrrelas bien en un colador (guarda el aceite para otra vez).",
+      "Bate los huevos con la sal, añade la patata templada y deja reposar 5-10 min.",
+      "Calienta una sartén de 24 cm con 1 cucharada del aceite. Vierte la mezcla y cuaja 2 min a fuego medio-alto, despegando los bordes.",
+      "Dale la vuelta con un plato, cocina 1-2 min por el otro lado y sírvela jugosa."
+    ],
+    "notas": [
+      "Para tortilla sin cebolla, usa 700 g de patata.",
+      "Si te gusta más cuajada, deja 1 min más por cada lado."
+    ]
+  },
+  {
+    "id": "shakshuka",
+    "titulo": "Shakshuka",
+    "categoria": "Huevos y verduras",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida",
+      "Picante"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "30 min"
+    },
+    "resumen": "Huevos escalfados en una salsa especiada de tomate, pimiento y cebolla, con feta y pan para mojar.",
+    "ingredientes": [
+      {
+        "items": [
+          "4 huevos",
+          "1 cebolla",
+          "1 pimiento rojo",
+          "2 dientes de ajo",
+          "400 g de tomate triturado (1 lata)",
+          "1 cucharadita de comino molido",
+          "1 cucharadita de pimentón dulce",
+          "½ cucharadita de pimentón picante o harissa",
+          "Una pizca de azúcar",
+          "2 cucharadas de aceite de oliva",
+          "Sal y pimienta",
+          "50 g de queso feta",
+          "Perejil o cilantro y pan para servir"
+        ]
+      }
+    ],
+    "pasos": [
+      "Sofríe la cebolla y el pimiento en tiras en el aceite 10 min, en una sartén amplia.",
+      "Añade el ajo y las especias y remueve 30 segundos.",
+      "Incorpora el tomate, el azúcar, sal y pimienta. Cuece 10 min hasta que espese.",
+      "Haz 4 huecos en la salsa y casca un huevo en cada uno.",
+      "Tapa y cocina a fuego bajo 6-8 min, hasta que la clara esté cuajada y la yema siga líquida.",
+      "Desmiga el feta y espolvorea las hierbas. Sirve en la sartén con pan."
+    ]
+  },
+  {
+    "id": "berenjenas-rellenas",
+    "titulo": "Berenjenas rellenas de carne",
+    "categoria": "Al horno",
+    "etiquetas": [
+      "Fin de semana"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "1 h 10 min"
+    },
+    "resumen": "Berenjenas asadas y rellenas con su pulpa y carne picada en tomate, cubiertas de bechamel y gratinadas.",
+    "ingredientes": [
+      {
+        "grupo": "Relleno",
+        "items": [
+          "2 berenjenas grandes",
+          "300 g de carne picada de ternera o mixta",
+          "1 cebolla",
+          "2 dientes de ajo",
+          "200 g de tomate triturado",
+          "3 cucharadas de aceite de oliva",
+          "1 cucharadita de orégano",
+          "Sal y pimienta"
+        ]
+      },
+      {
+        "grupo": "Bechamel y gratinado",
+        "items": [
+          "20 g de mantequilla",
+          "20 g de harina",
+          "250 ml de leche",
+          "Nuez moscada",
+          "80 g de queso rallado"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 200 °C. Parte las berenjenas por la mitad a lo largo, haz cortes en cruz en la pulpa, sala y riega con un poco de aceite.",
+      "Ásalas 25-30 min, hasta que la pulpa esté blanda.",
+      "Vacíalas con una cuchara dejando 1 cm de pulpa pegada a la piel. Pica la pulpa.",
+      "Sofríe la cebolla y el ajo picados 8 min, añade la carne y cocina 5 min. Incorpora la pulpa, el tomate, el orégano, sal y pimienta, y cuece 10 min.",
+      "Haz una bechamel ligera con la mantequilla, la harina y la leche (8 min). Sazona con sal y nuez moscada.",
+      "Rellena las berenjenas, cubre con la bechamel y el queso, y gratina a 200 °C 10-15 min."
+    ]
+  },
+  {
+    "id": "hummus",
+    "titulo": "Hummus",
+    "categoria": "Aperitivos",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "6 (como aperitivo)",
+      "tiempo": "10 min"
+    },
+    "resumen": "Crema de garbanzos con tahini, limón y comino, muy fina gracias al agua helada.",
+    "ingredientes": [
+      {
+        "items": [
+          "400 g de garbanzos cocidos escurridos (guarda el líquido)",
+          "3 cucharadas de tahini (pasta de sésamo)",
+          "Zumo de 1 limón",
+          "1 diente de ajo",
+          "1 cucharadita de comino molido",
+          "½ cucharadita de sal",
+          "3-4 cucharadas de agua muy fría o del líquido de los garbanzos",
+          "2 cucharadas de aceite de oliva virgen extra",
+          "Pimentón y aceite para servir"
+        ]
+      }
+    ],
+    "pasos": [
+      "Tritura el tahini con el zumo de limón 1 min, hasta que blanquee.",
+      "Añade el ajo, el comino, la sal y los garbanzos, y tritura.",
+      "Con la batidora en marcha, añade el agua helada poco a poco hasta que quede muy cremoso.",
+      "Añade el aceite y ajusta de sal y limón.",
+      "Sírvelo en un plato con un hueco en el centro, aceite y pimentón."
+    ],
+    "notas": [
+      "Para que quede más fino, quita la piel a los garbanzos frotándolos entre las manos.",
+      "Aguanta 4-5 días en la nevera."
+    ]
+  },
+  {
+    "id": "guacamole",
+    "titulo": "Guacamole",
+    "categoria": "Aperitivos",
+    "etiquetas": [
+      "Vegetariana",
+      "Rápida",
+      "Picante"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "10 min"
+    },
+    "resumen": "Aguacate machacado a tenedor con cebolla, tomate, cilantro, lima y un toque de jalapeño.",
+    "ingredientes": [
+      {
+        "items": [
+          "3 aguacates maduros",
+          "½ cebolla blanca o morada picada muy fina (unos 50 g)",
+          "1 tomate pera sin semillas, en dados",
+          "1 chile jalapeño picado (opcional)",
+          "2 cucharadas de cilantro picado",
+          "Zumo de 1 lima",
+          "½ cucharadita de sal",
+          "Nachos o crudités para servir"
+        ]
+      }
+    ],
+    "pasos": [
+      "Machaca la pulpa de los aguacates con un tenedor, dejando algo de tropezón.",
+      "Añade la cebolla, el tomate, el jalapeño, el cilantro, el zumo de lima y la sal.",
+      "Mezcla, prueba y ajusta de sal y lima."
+    ],
+    "notas": [
+      "Para que no se oscurezca, guarda el hueso dentro y cubre con film pegado a la superficie."
+    ]
+  },
+  {
+    "id": "croquetas-jamon",
+    "titulo": "Croquetas de jamón",
+    "categoria": "Aperitivos",
+    "etiquetas": [
+      "Fin de semana",
+      "Para guardar"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "Unas 30 croquetas",
+      "tiempo": "45 min + 4 h de nevera"
+    },
+    "resumen": "Croquetas cremosas de bechamel con jamón serrano, rebozadas en huevo y pan rallado.",
+    "ingredientes": [
+      {
+        "grupo": "Masa",
+        "items": [
+          "100 g de mantequilla",
+          "100 g de harina de trigo",
+          "1 L de leche entera caliente",
+          "150 g de jamón serrano picado muy fino",
+          "½ cebolla picada muy fina (opcional)",
+          "Nuez moscada",
+          "Sal (con cuidado, el jamón ya sala)"
+        ]
+      },
+      {
+        "grupo": "Rebozado y fritura",
+        "items": [
+          "2 huevos batidos",
+          "150 g de pan rallado",
+          "Aceite de oliva suave o de girasol para freír"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pocha la cebolla en la mantequilla 5 min a fuego suave. Añade el jamón y rehoga 1 min.",
+      "Añade la harina y cocina 2-3 min, removiendo, para que pierda el sabor a crudo.",
+      "Incorpora la leche caliente poco a poco sin dejar de remover.",
+      "Cuece 15-20 min a fuego medio-bajo, removiendo, hasta que la masa se despegue de las paredes. Sazona con nuez moscada y prueba de sal.",
+      "Extiende la masa en una fuente, cubre con film pegado a la superficie y deja en la nevera al menos 4 horas (mejor toda la noche).",
+      "Forma las croquetas, pásalas por huevo y pan rallado.",
+      "Fríelas por tandas en aceite abundante a 180 °C, 1-2 min, hasta que estén doradas. Escúrrelas en papel."
+    ],
+    "notas": [
+      "Se congelan crudas y rebozadas, y se fríen directamente desde congeladas."
+    ]
+  },
+  {
+    "id": "tarta-queso-horno",
+    "titulo": "Tarta de queso cremosa al horno",
+    "categoria": "Postres",
+    "etiquetas": [
+      "Fin de semana"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "8",
+      "tiempo": "45 min + 4 h de nevera"
+    },
+    "resumen": "Tarta de queso sin base, con la superficie muy tostada y el centro cremoso.",
+    "ingredientes": [
+      {
+        "items": [
+          "600 g de queso crema en bloque, a temperatura ambiente",
+          "200 g de azúcar",
+          "4 huevos grandes",
+          "300 ml de nata para montar (35 % de materia grasa)",
+          "15 g de harina (1 cucharada colmada)",
+          "Una pizca de sal"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 220 °C, con calor arriba y abajo. Forra un molde desmontable de 22-24 cm con papel de horno arrugado, que sobresalga por los bordes.",
+      "Bate el queso con el azúcar a velocidad baja hasta que quede liso, sin montarlo.",
+      "Añade los huevos de uno en uno, batiendo después de cada uno.",
+      "Incorpora la nata y, por último, la harina tamizada y la sal.",
+      "Vierte en el molde y hornea 25-30 min, hasta que la superficie esté muy tostada y el centro tiemble al mover el molde.",
+      "Deja enfriar a temperatura ambiente y luego al menos 4 horas en la nevera."
+    ],
+    "notas": [
+      "Si te gusta más cuajada, dale 5 min más de horno.",
+      "Sácala de la nevera 30 min antes de servir."
+    ]
+  },
+  {
+    "id": "torrijas",
+    "titulo": "Torrijas",
+    "categoria": "Postres",
+    "etiquetas": [],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "4 (8 torrijas)",
+      "tiempo": "30 min"
+    },
+    "resumen": "Pan empapado en leche infusionada con canela y limón, frito y rebozado en azúcar con canela.",
+    "ingredientes": [
+      {
+        "items": [
+          "8 rebanadas de pan del día anterior, de 2-3 cm (pan de torrijas o barra)",
+          "500 ml de leche entera",
+          "60 g de azúcar",
+          "1 rama de canela",
+          "La piel de 1 limón (solo la parte amarilla)",
+          "2 huevos batidos",
+          "300 ml de aceite de oliva suave para freír",
+          "100 g de azúcar y 1 cucharada de canela molida para rebozar"
+        ]
+      }
+    ],
+    "pasos": [
+      "Calienta la leche con el azúcar, la canela y la piel de limón. Al primer hervor, apaga y deja infusionar 10 min. Cuela y deja templar.",
+      "Empapa las rebanadas en la leche 1-2 min por cada lado, sin que se deshagan.",
+      "Pásalas por el huevo batido.",
+      "Fríelas en el aceite a fuego medio 1-2 min por cada lado, hasta que estén doradas. Escúrrelas en papel.",
+      "Rebózalas en la mezcla de azúcar y canela mientras están calientes."
+    ],
+    "notas": [
+      "Están aún mejor al día siguiente, frías.",
+      "Versión al horno: tras el huevo, hornéalas a 200 °C 15 min, dándoles la vuelta a mitad."
+    ]
+  },
+  {
+    "id": "bizcocho-platano",
+    "titulo": "Bizcocho de plátano",
+    "categoria": "Postres",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "8-10",
+      "tiempo": "1 h 15 min"
+    },
+    "resumen": "Bizcocho húmedo para aprovechar plátanos muy maduros, con nueces o chocolate.",
+    "ingredientes": [
+      {
+        "items": [
+          "3 plátanos muy maduros (unos 300 g pelados)",
+          "2 huevos",
+          "80 ml de aceite de girasol (o 80 g de mantequilla derretida)",
+          "100 g de azúcar moreno",
+          "1 cucharadita de extracto de vainilla",
+          "220 g de harina de trigo",
+          "1 cucharadita de bicarbonato",
+          "½ cucharadita de sal",
+          "1 cucharadita de canela",
+          "60 g de nueces picadas o pepitas de chocolate (opcional)"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 175 °C y engrasa un molde rectangular de unos 23 × 13 cm.",
+      "Machaca los plátanos con un tenedor. Añade los huevos, el aceite, el azúcar y la vainilla, y mezcla.",
+      "En otro bol, mezcla la harina, el bicarbonato, la sal y la canela.",
+      "Une los secos con los húmedos con una espátula, sin batir de más. Añade las nueces o el chocolate.",
+      "Vierte en el molde y hornea 50-60 min, hasta que un palillo salga limpio. Si se dora demasiado, cúbrelo con papel de aluminio.",
+      "Deja enfriar 15 min en el molde antes de desmoldar."
+    ],
+    "notas": [
+      "Aguanta 4 días envuelto en film y se congela por rebanadas."
+    ]
+  },
+  {
+    "id": "tortitas-avena-platano",
+    "titulo": "Tortitas de avena y plátano",
+    "categoria": "Desayunos",
+    "etiquetas": [
+      "Rápida",
+      "Ligera"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "2 (unas 8 tortitas)",
+      "tiempo": "15 min"
+    },
+    "resumen": "Tortitas sin harina ni azúcar: plátano, huevo y avena triturados y hechos en sartén.",
+    "ingredientes": [
+      {
+        "items": [
+          "1 plátano maduro",
+          "2 huevos",
+          "80 g de copos de avena",
+          "100 ml de leche",
+          "1 cucharadita de levadura química",
+          "Una pizca de canela y de sal",
+          "1 cucharadita de aceite o mantequilla para la sartén",
+          "Yogur, fruta y miel para servir"
+        ]
+      }
+    ],
+    "pasos": [
+      "Tritura todos los ingredientes hasta tener una masa lisa. Déjala reposar 5 min.",
+      "Calienta una sartén antiadherente a fuego medio-bajo y engrásala ligeramente.",
+      "Vierte 2-3 cucharadas de masa por tortita y cocina 2 min, hasta que salgan burbujas.",
+      "Dales la vuelta y cocina 1 min más.",
+      "Sirve con yogur, fruta y un hilo de miel."
+    ]
+  },
+  {
+    "id": "avena-nocturna-frutos-rojos",
+    "titulo": "Avena nocturna con frutos rojos",
+    "categoria": "Desayunos",
+    "etiquetas": [
+      "Ligera",
+      "Para guardar"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "1",
+      "tiempo": "5 min + una noche"
+    },
+    "resumen": "Desayuno que se prepara la noche anterior: avena hidratada con yogur, leche y chía, con frutos rojos.",
+    "ingredientes": [
+      {
+        "items": [
+          "50 g de copos de avena",
+          "125 g de yogur griego natural",
+          "100 ml de leche",
+          "1 cucharada de semillas de chía",
+          "1 cucharadita de miel",
+          "80 g de frutos rojos (frescos o congelados)",
+          "Una pizca de canela"
+        ]
+      }
+    ],
+    "pasos": [
+      "Mezcla en un tarro la avena, el yogur, la leche, la chía, la miel y la canela.",
+      "Pon los frutos rojos por encima, cierra y deja en la nevera toda la noche.",
+      "Por la mañana, remueve y añade un chorrito de leche si está muy espesa."
+    ],
+    "notas": [
+      "Se pueden preparar 3-4 tarros de una vez: aguantan 3 días en la nevera."
+    ]
+  },
+  {
+    "id": "steak-tartar",
+    "titulo": "Steak tartar",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "25 min (+ 15 min de congelador)"
+    },
+    "resumen": "Solomillo de ternera picado a cuchillo y aliñado con mostaza, yema, alcaparras, pepinillo, chalota y un toque picante. Con pan tostado o patatas.",
+    "ingredientes": [
+      {
+        "grupo": "Carne",
+        "items": [
+          "300 g de solomillo de ternera muy fresco, en una pieza"
+        ]
+      },
+      {
+        "grupo": "Aliño",
+        "items": [
+          "1 yema de huevo (y 2 más para servir encima, opcional)",
+          "1 cucharada de mostaza de Dijon",
+          "1 chalota picada muy fina (unos 30 g)",
+          "1 cucharada de alcaparras picadas",
+          "2 pepinillos picados",
+          "1 cucharada de perejil picado",
+          "1 cucharadita de salsa Worcestershire",
+          "4-5 gotas de tabasco",
+          "1 cucharadita de kétchup (opcional)",
+          "Unas gotas de brandy (opcional)",
+          "1 cucharada de aceite de oliva virgen extra",
+          "½ cucharadita de sal en escamas",
+          "Pimienta negra recién molida"
+        ]
+      },
+      {
+        "grupo": "Para servir",
+        "items": [
+          "Pan tostado, patatas fritas o patatas chips"
+        ]
+      }
+    ],
+    "pasos": [
+      "Mete la carne 15 min en el congelador: así se corta mucho mejor.",
+      "En un bol frío, bate la yema con la mostaza, la Worcestershire, el tabasco, el kétchup, el brandy y el aceite.",
+      "Añade la chalota, las alcaparras, los pepinillos y el perejil, y mezcla.",
+      "Limpia la carne de grasa y nervios. Córtala a cuchillo en láminas finas, luego en tiras y luego en dados de 3-4 mm.",
+      "Justo antes de servir, mezcla la carne con el aliño, la sal y la pimienta. Prueba y ajusta el picante y la sal.",
+      "Emplata con un aro, pon una yema encima si quieres y sirve enseguida con pan tostado o patatas."
+    ],
+    "notas": [
+      "Pide al carnicero la pieza entera y pícala tú en casa: la carne ya picada no sirve para comer cruda.",
+      "Mantén la carne y el bol en frío todo el tiempo y cómelo en el momento: no se guarda.",
+      "Lleva carne y yema crudas: no es recomendable para embarazadas, niños pequeños ni personas con las defensas bajas."
+    ]
+  },
+  {
+    "id": "ensalada-huevo-gambas",
+    "titulo": "Ensalada cremosa de huevo y gambas",
+    "categoria": "Ensaladas",
+    "etiquetas": [
+      "Ligera",
+      "Rápida"
+    ],
+    "anadida": "2026-11-23",
+    "datos": {
+      "raciones": "1",
+      "tiempo": "20 min",
+      "kcal": "≈ 390 kcal",
+      "macros": "≈ 46 g proteína · 12 g hidratos · 2 g fibra · 17 g grasa"
+    },
+    "resumen": "Huevo cocido machacado con yogur griego y dos mostazas, con gambas, pepino y cebolla morada. Cremosa, muy saciante y con mucha proteína.",
+    "ingredientes": [
+      {
+        "grupo": "Base cremosa",
+        "items": [
+          "3 huevos",
+          "2 cucharadas de yogur griego ligero (unos 40 g)",
+          "1 cucharada de mostaza",
+          "1 cucharadita de mostaza en grano",
+          "Zumo de ½ limón",
+          "Sal y pimienta"
+        ]
+      },
+      {
+        "grupo": "Tropezones",
+        "items": [
+          "100 g de gambas cocidas y peladas, troceadas",
+          "½ pepino en dados pequeños",
+          "¼ de cebolla morada picada muy fina"
+        ]
+      }
+    ],
+    "pasos": [
+      "Cuece los huevos 10 min en agua hirviendo, pásalos a agua fría y pélalos.",
+      "Ponlos en un bol con el yogur, las dos mostazas, el zumo de limón, sal y pimienta.",
+      "Machácalo todo con un tenedor hasta que quede cremoso, con algún trozo de huevo.",
+      "Añade las gambas, el pepino y la cebolla morada.",
+      "Mezcla bien y sirve sola, sobre hojas de lechuga o en tostas."
+    ],
+    "notas": [
+      "Sin gambas: queda igual de bien con pollo a la plancha desmenuzado o atún.",
+      "Si no tienes mostaza en grano, usa solo la normal (1 cucharada y media).",
+      "Aguanta un día en la nevera bien tapada."
+    ]
+  },
+  {
+    "id": "garbanzos-verduras-asadas-pollo",
+    "titulo": "Garbanzos con salsa de verduras asadas y pollo deshilachado",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-11-24",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "1 h (casi todo es horno)"
+    },
+    "resumen": "Calabaza, pimientos y puerro asados y triturados con caldo y yogur griego en una salsa cremosa, con garbanzos y pechuga cocida deshilachada.",
+    "ingredientes": [
+      {
+        "grupo": "Verduras asadas",
+        "items": [
+          "500 g de calabaza pelada (½ calabaza cacahuete pequeña)",
+          "1 pimiento rojo",
+          "1 pimiento verde",
+          "1 puerro",
+          "2 cucharadas de aceite de oliva",
+          "½ cucharadita de sal y pimienta"
+        ]
+      },
+      {
+        "grupo": "Pollo",
+        "items": [
+          "2 pechugas de pollo (unos 400 g)",
+          "1 L de caldo de pollo"
+        ]
+      },
+      {
+        "grupo": "Salsa y montaje",
+        "items": [
+          "1 yogur griego (125 g)",
+          "500 g de garbanzos cocidos, escurridos",
+          "Sal y pimienta",
+          "Cebollino picado (opcional)"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 180 °C.",
+      "Pela la calabaza y córtala en dados de unos 3 cm. Trocea los pimientos y el puerro en trozos parecidos.",
+      "Reparte las verduras en una fuente con el aceite, la sal y la pimienta, y hornea 40-50 min, hasta que estén blandas y algo tostadas.",
+      "Mientras, cuece las pechugas cubiertas con el caldo a fuego medio 20-25 min. Sácalas, desmenúzalas con dos tenedores y reserva el caldo.",
+      "Tritura las verduras asadas con 250 ml del caldo, el yogur, sal y pimienta hasta que quede una salsa fina. Si está muy espesa, añade más caldo.",
+      "En una sartén amplia, junta los garbanzos, la salsa y el pollo. Calienta a fuego bajo 5-6 min, removiendo y sin que llegue a hervir.",
+      "Sirve con cebollino picado por encima."
+    ],
+    "notas": [
+      "Deja templar un poco las verduras antes de triturarlas con el yogur, y no dejes hervir la salsa: así el yogur no se corta.",
+      "El caldo que sobra sirve para una sopa o para aligerar la salsa al recalentar.",
+      "Aguanta 3 días en la nevera en táper."
+    ]
+  },
+  {
+    "id": "estofado-ternera-pure-boniato",
+    "titulo": "Estofado de ternera con puré de boniato",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Fin de semana",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-03",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "2 h 30 min (45 min en olla rápida)"
+    },
+    "resumen": "Ternera guisada a fuego lento con vino tinto y zanahoria, con una onza de chocolate negro al final que redondea la salsa. Se sirve sobre un puré cremoso de boniato. Plato de fiesta que se puede dejar hecho la víspera.",
+    "ingredientes": [
+      {
+        "grupo": "Estofado",
+        "items": [
+          "1 kg de ternera para guisar (morcillo, aguja o espaldilla) en dados de 4 cm",
+          "1 cebolla",
+          "4 zanahorias",
+          "200 ml de vino tinto (un vaso)",
+          "1 L de caldo de carne",
+          "1 hoja de laurel (opcional)",
+          "10 g de chocolate negro de 70 % o más (una onza)",
+          "1 cucharadita de harina de avena (opcional, para espesar)",
+          "3 cucharadas de aceite de oliva virgen extra",
+          "1 cucharadita de sal y pimienta"
+        ]
+      },
+      {
+        "grupo": "Puré de boniato",
+        "items": [
+          "2 boniatos medianos (unos 800 g)",
+          "100 g de queso cottage (3-4 cucharadas)",
+          "50-80 ml de leche",
+          "Sal, pimienta y nuez moscada"
+        ]
+      }
+    ],
+    "pasos": [
+      "Salpimienta la carne y séllala en una olla con el aceite a fuego fuerte, por tandas, hasta que esté dorada por todos lados. Resérvala.",
+      "En la misma olla, pocha la cebolla picada 8 min a fuego medio. Añade las zanahorias en rodajas y cocina 3 min más.",
+      "Vuelve a poner la carne, echa el vino y deja que reduzca a la mitad, unos 5 min.",
+      "Cubre con el caldo, añade el laurel, tapa y cocina a fuego lento unas 2 horas, hasta que la carne se deshaga. En olla rápida, 35-40 min desde que sube la válvula.",
+      "Al final, añade la onza de chocolate y remueve hasta que se funda. Si quieres la salsa más espesa, disuelve la harina de avena en un poco de caldo, añádela y cuece 5 min. Ajusta de sal.",
+      "Para el puré, pincha los boniatos, envuélvelos en papel de cocina húmedo y hazlos en el microondas 10-12 min (unos 7 min si es uno solo), hasta que estén blandos.",
+      "Saca la pulpa y tritúrala con el queso cottage, la leche, sal, pimienta y nuez moscada hasta que quede cremoso.",
+      "Sirve una base de puré en cada plato y el estofado por encima con su salsa."
+    ],
+    "notas": [
+      "Está aún mejor de un día para otro: recalienta el estofado a fuego suave y haz el puré en el momento.",
+      "El boniato también se puede asar en el horno a 200 °C unos 45 min.",
+      "El estofado se congela bien; el puré, mejor recién hecho."
+    ]
+  },
+  {
+    "id": "tortilla-calabacin",
+    "titulo": "Tortilla de calabacín",
+    "categoria": "Huevos y verduras",
+    "etiquetas": [
+      "Vegetariana",
+      "Ligera"
+    ],
+    "anadida": "2026-12-03",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "35 min"
+    },
+    "resumen": "Tortilla jugosa de calabacín y cebolla pochados, más ligera que la de patata. Conviene cuajarla un poco más, porque el calabacín ya aporta mucha jugosidad.",
+    "ingredientes": [
+      {
+        "items": [
+          "2 calabacines medianos (unos 600 g)",
+          "1 cebolla (unos 150 g)",
+          "6 huevos",
+          "1 cucharadita de sal (repartida)",
+          "3 cucharadas de aceite de oliva virgen extra"
+        ]
+      }
+    ],
+    "pasos": [
+      "Corta el calabacín en dados pequeños o medias lunas finas, y la cebolla en juliana.",
+      "Pocha ambos en una sartén con 2 cucharadas de aceite y media cucharadita de sal, a fuego medio, 15-20 min, hasta que estén blandos y haya evaporado el agua que suelta el calabacín.",
+      "Bate los huevos con el resto de la sal, añade la verdura bien escurrida y deja reposar 5 min.",
+      "Calienta una sartén de 24 cm con la cucharada de aceite restante. Vierte la mezcla y cuaja 3 min a fuego medio, despegando los bordes.",
+      "Dale la vuelta con un plato y cocina 2-3 min más por el otro lado. Mejor algo más cuajada que la de patata."
+    ],
+    "notas": [
+      "Si el calabacín ha soltado mucho líquido, escúrrelo antes de mezclarlo con el huevo para que la tortilla no quede aguada.",
+      "Está muy buena fría al día siguiente, en táper o en bocadillo."
+    ]
+  },
+  {
+    "id": "tortilla-patata-huevo-pavo",
+    "titulo": "Tortilla de patata, huevo y pavo",
+    "categoria": "Huevos y verduras",
+    "etiquetas": [],
+    "anadida": "2026-12-04",
+    "datos": {
+      "raciones": "No indicado",
+      "tiempo": "No indicado"
+    },
+    "resumen": "Tortilla de patata cocida, huevo, claras y pavo en lonchas, con queso rallado light y salsa barbacoa opcional.",
+    "ingredientes": [
+      {
+        "items": [
+          "100 g de patata ya cocida (si no, cocínala al horno o hervida antes)",
+          "1 huevo M (50 g)",
+          "100 g de claras de huevo pasteurizadas",
+          "Pimienta",
+          "Sal",
+          "30 g de queso rallado light",
+          "Unos 70 g de pavo en lonchas",
+          "Salsa barbacoa (opcional)"
+        ]
+      }
+    ],
+    "pasos": []
+  },
+  {
+    "id": "tupper-lentejas-ventresca",
+    "titulo": "Tupper de lentejas con ventresca de atún",
+    "categoria": "Ensaladas",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-12-05",
+    "datos": {
+      "raciones": "No indicado",
+      "tiempo": "5 min"
+    },
+    "resumen": "Tupper de lentejas con cebolla, piparras y ventresca de atún, listo en 5 minutos.",
+    "ingredientes": [
+      {
+        "items": [
+          "Lentejas",
+          "Cebolla",
+          "Piparras",
+          "Ventresca de atún"
+        ]
+      }
+    ],
+    "notas": [
+      "Cantidades no indicadas."
+    ],
+    "pasos": []
+  }
+]
