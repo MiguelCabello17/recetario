@@ -254,6 +254,11 @@ main { padding: 4px max(16px, env(safe-area-inset-right)) calc(96px + env(safe-a
 .page-sub { color: var(--muted); margin: 0 0 22px; }
 .toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .toolbar .btn { min-height: 40px; font-size: 14px; padding: 0 14px; }
+.seg { display: inline-flex; padding: 3px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); margin-bottom: 14px; }
+.seg button { padding: 7px 14px; border-radius: 9px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.shop-grp .from { display: block; font-size: 12.5px; color: var(--muted); font-family: var(--display, inherit); margin-top: 1px; }
+.shop-grp h3 .n { margin-left: auto; color: var(--muted); font-weight: 500; font-size: 13px; font-variant-numeric: tabular-nums; }
 .shop-grp { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 6px 18px 8px; margin-bottom: 14px; }
 .shop-grp h3 { display: flex; align-items: center; gap: 10px; font-size: 15px; margin: 10px 0 2px; }
 .shop-grp h3 .dot { width: 12px; height: 12px; border-radius: 4px; background: var(--tile); flex: none; }
@@ -838,29 +843,67 @@ main { padding: 4px max(16px, env(safe-area-inset-right)) calc(96px + env(safe-a
   }
 
   /* ---------- Compra ---------- */
-  function renderShop() {
+  /* Secciones del súper, en el orden en que se suele recorrer. La primera regla que encaja gana. */
+  var PASILLOS = [
+    ["congelados", "Congelados", "c-pescado", /\bedamame/],
+    ["bebidas", "Vinos y bebidas", "c-aperitivo", /\bvinos?\b|cerveza|brandy|pedro ximenez/],
+    ["conservas", "Conservas, caldos y salsas", "c-sopa", /leche de coco|tomate (triturado|concentrado|frito)|tomates? secos|caldo|\batun\b|ventresca|anchoa|aceitunas|alcaparra|pepinillo|piparra|garbanzos? cocidos|salsa|soja|mayonesa|mostaza|ketchup|tabasco|gochujang|sriracha|tahini|crema de cacahuete|worcestershire|vinagre|mirin/],
+    ["pescaderia", "Pescadería", "c-pescado", /salmon|merluza|gamba|gambon|langostino|almeja|bacalao|pescado|marisco/],
+    ["despensa", "Pasta, arroz, legumbres y harinas", "c-arroz", /pasta|espagueti|tagliatelle|macarron|fideo|udon|lasana|trofie|linguine|arroz|quinoa|lenteja|garbanzo|alubia|harina|pan rallado|maicena/],
+    ["basicos", "Aceite, especias y básicos", "c-otros", /aceite|\bsal\b|pimienta|comino|pimenton|oregano|curry|garam|nuez moscada|canela|laurel|tomillo|romero|cayena|guindilla|azafran|curcuma|colorante|ajo en polvo|\bagua\b/],
+    ["carniceria", "Carnicería y charcutería", "c-carne", /pollo|pechuga|contramuslo|alita|muslo|ternera|cerdo|carne|solomillo|costilla|panceta|bacon|chorizo|morcill|jamon|guanciale|pavo|carrillera/],
+    ["lacteos", "Lácteos, huevos y frescos", "c-huevo", /leche|nata|yogur|queso|mantequilla|huevo|yema|claras|parmesano|pecorino|grana padano|feta|mozzarella|cottage|masa quebrada/],
+    ["desayuno", "Desayuno, dulce y frutos secos", "c-postre", /azucar|miel|cacao|chocolate|avena|chia|vainilla|levadura|bicarbonato|nueces|pinones|sesamo|pipas|nachos/],
+    ["panaderia", "Panadería", "c-horno", /\bpan\b|\bpanes\b/],
+    ["fruteria", "Fruta y verdura", "c-ensalada", /cebolla|cebolleta|\bajos?\b|puerro|zanahoria|patata|tomate|pimiento|calabac|calabaza|berenjena|espinaca|lechuga|pepino|aguacate|limon|\blima\b|platano|frutos rojos|setas|shiitake|champinon|apio|chalota|jengibre|albahaca|perejil|cilantro|menta|cebollino|boniato|jalapeno|chile|crudites/]
+  ];
+  var ORDEN_PASILLOS = ["fruteria", "carniceria", "pescaderia", "lacteos", "panaderia", "despensa", "conservas", "desayuno", "basicos", "bebidas", "congelados", "otros"];
+  function pasillo(t) {
+    var n = norm(t);
+    for (var i = 0; i < PASILLOS.length; i++) if (PASILLOS[i][3].test(n)) return PASILLOS[i];
+    return ["otros", "Otros", "c-otros"];
+  }
+  function shopGroups() {
     var groups = [], idx = {};
     store.compra.forEach(function (x) {
-      if (!(x.r in idx)) { idx[x.r] = groups.length; groups.push({ r: x.r, items: [] }); }
-      groups[idx[x.r]].items.push(x);
+      var key = x.r, extra = {};
+      if (store.vista !== "receta") { var ps = pasillo(x.t); key = ps[0]; extra = { title: ps[1], color: ps[2] }; }
+      if (!(key in idx)) { idx[key] = groups.length; groups.push({ k: key, title: extra.title, color: extra.color, items: [] }); }
+      groups[idx[key]].items.push(x);
     });
+    if (store.vista !== "receta") groups.sort(function (a, b) { return ORDEN_PASILLOS.indexOf(a.k) - ORDEN_PASILLOS.indexOf(b.k); });
+    return groups;
+  }
+  function renderShop() {
+    var porPasillo = store.vista !== "receta";
+    var groups = shopGroups();
     var pend = store.compra.filter(function (x) { return !x.ok; }).length;
     var html = '<div class="wrap"><h1 class="page-h">La compra</h1>' +
       '<p class="page-sub">' + (store.compra.length ? pend + " por comprar de " + store.compra.length + ". " : "") + '<span data-syncline>' + esc($("sync-note").textContent) + "</span></p>";
     if (!store.compra.length) {
-      html += '<div class="empty-state">' + svg("basket") + "<h2>La lista está vacía</h2><p>Desde cualquier receta, pulsa «A la compra» y sus ingredientes aparecerán aquí, agrupados por plato.</p>" +
+      html += '<div class="empty-state">' + svg("basket") + "<h2>La lista está vacía</h2><p>Desde cualquier receta, pulsa «A la compra» y sus ingredientes aparecerán aquí, ordenados por secciones del súper.</p>" +
         '<a class="btn btn-dark" href="#">Elegir recetas</a></div></div>';
       $("view").innerHTML = html; return;
     }
     html += '<div class="toolbar">' +
       '<button type="button" class="btn btn-soft" id="shop-copy">' + svg("copy") + "Copiar lista</button>" +
       '<button type="button" class="btn btn-soft" id="shop-clean"' + (store.compra.length - pend ? "" : " disabled") + ">" + svg("check") + "Quitar lo comprado</button>" +
-      '<button type="button" class="btn btn-soft" id="shop-clear">' + svg("trash") + "Vaciar lista</button></div>";
+      '<button type="button" class="btn btn-soft" id="shop-clear">' + svg("trash") + "Vaciar lista</button></div>" +
+      '<div class="seg" role="group" aria-label="Agrupar la lista"><button type="button" data-shopview="pasillo" aria-pressed="' + porPasillo + '">Por sección del súper</button>' +
+      '<button type="button" data-shopview="receta" aria-pressed="' + !porPasillo + '">Por receta</button></div>';
     html += groups.map(function (g) {
-      var r = byId[g.r], title = r ? r.titulo : "Otros";
-      return '<section class="shop-grp" style="' + tileVar(r ? r.categoria : "") + '"><h3><span class="dot"></span>' + (r ? '<a href="#' + r.id + '">' + esc(title) + "</a>" : esc(title)) + "</h3>" +
+      var head;
+      if (porPasillo) {
+        var left = g.items.filter(function (x) { return !x.ok; }).length;
+        head = '<section class="shop-grp" style="--tile:var(--' + g.color + ')"><h3><span class="dot"></span>' + esc(g.title) + '<span class="n">' + left + "</span></h3>";
+      } else {
+        var r = byId[g.k], title = r ? r.titulo : "Otros";
+        head = '<section class="shop-grp" style="' + tileVar(r ? r.categoria : "") + '"><h3><span class="dot"></span>' + (r ? '<a href="#' + r.id + '">' + esc(title) + "</a>" : esc(title)) + "</h3>";
+      }
+      return head +
         '<ul class="ing">' + g.items.map(function (x) {
-          return '<li><label><input type="checkbox" data-buy="' + esc(x.id) + '"' + (x.ok ? " checked" : "") + "><span>" + esc(x.t) + '</span><button type="button" class="del" data-del="' + esc(x.id) + '" aria-label="Quitar ' + esc(x.t) + '">' + svg("x") + "</button></label></li>";
+          var from = porPasillo && byId[x.r] ? '<span class="from">' + esc(byId[x.r].titulo) + "</span>" : "";
+          return '<li><label><input type="checkbox" data-buy="' + esc(x.id) + '"' + (x.ok ? " checked" : "") + "><span>" + esc(x.t) + from + '</span><button type="button" class="del" data-del="' + esc(x.id) + '" aria-label="Quitar ' + esc(x.t) + '">' + svg("x") + "</button></label></li>";
         }).join("") + "</ul></section>";
     }).join("");
     $("view").innerHTML = html + "</div>";
@@ -872,10 +915,12 @@ main { padding: 4px max(16px, env(safe-area-inset-right)) calc(96px + env(safe-a
     };
   }
   function shopText() {
-    var lines = ["Lista de la compra", ""], last = null;
-    store.compra.filter(function (x) { return !x.ok; }).forEach(function (x) {
-      if (x.r !== last) { if (last !== null) lines.push(""); lines.push((byId[x.r] ? byId[x.r].titulo : "Otros") + ":"); last = x.r; }
-      lines.push("- " + x.t);
+    var lines = ["Lista de la compra"], porPasillo = store.vista !== "receta";
+    shopGroups().forEach(function (g) {
+      var items = g.items.filter(function (x) { return !x.ok; });
+      if (!items.length) return;
+      lines.push("", (porPasillo ? g.title : byId[g.k] ? byId[g.k].titulo : "Otros") + ":");
+      items.forEach(function (x) { lines.push("- " + x.t + (porPasillo && byId[x.r] ? " (" + byId[x.r].titulo + ")" : "")); });
     });
     return lines.join("\n");
   }
@@ -996,6 +1041,7 @@ main { padding: 4px max(16px, env(safe-area-inset-right)) calc(96px + env(safe-a
       Object.keys(marks).forEach(function (m) { if (m.indexOf(rid + ":") === 0) delete marks[m]; });
       ls("recetario-marcas", marks); renderRecipe(byId[rid]); return;
     }
+    if (t.hasAttribute("data-shopview")) { store.vista = t.getAttribute("data-shopview"); persist(); renderShop(); return; }
     if (t.hasAttribute("data-nut")) {
       var nk = t.getAttribute("data-nut"), ix = fnut.indexOf(nk);
       if (ix >= 0) fnut.splice(ix, 1); else fnut.push(nk);

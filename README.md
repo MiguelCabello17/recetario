@@ -1,6 +1,6 @@
 # Recetario
 
-App web instalable (móvil y ordenador) con las recetas de Miguel: buscador, categorías, favoritas, lista de la compra, modo cocina paso a paso, nutrición por ración y edición de recetas desde la propia app. Funciona sin conexión.
+App web instalable (móvil y ordenador) con las recetas de Miguel: buscador, categorías, favoritas, lista de la compra por secciones del súper, modo cocina paso a paso, nutrición por ración y edición de recetas desde la propia app. Funciona sin conexión.
 
 ## Instalarla
 
@@ -19,6 +19,10 @@ Favoritas y lista de la compra se guardan en cada dispositivo.
 - **Nueva receta** (en la portada) y **Editar** / **Borrar** (al pie de cada receta).
 - Esos cambios se guardan en el dispositivo, encima de `recetas.json`: las recetas que no toques siguen actualizándose desde este repositorio. En una receta editada, «Volver a la original» descarta tus cambios.
 - **Exportar copia** (al final de la portada) descarga todas tus recetas en un `.json`. Sirve para pasarlas a otro dispositivo con **Importar copia** o para hacerlas permanentes para todos: sube ese archivo aquí como `recetas.json`.
+
+## Lista de la compra
+
+Al pulsar «A la compra» en una receta, sus ingredientes van a la lista. Se puede ver **por sección del súper** (fruta y verdura, carnicería, pescadería, lácteos, panadería, pasta y legumbres, conservas, desayuno y dulce, aceite y especias, bebidas, congelados), en el orden en que se suele recorrer la tienda, o **por receta**. La sección se deduce del texto del ingrediente con las reglas de `PASILLOS` en `index.html`.
 
 ## Nutrición
 
