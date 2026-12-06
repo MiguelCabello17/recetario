@@ -1,6 +1,15 @@
 # Recetario
 
-App web instalable (móvil y ordenador) con las recetas de Miguel: buscador, categorías, favoritas, lista de la compra por secciones del súper, modo cocina paso a paso, nutrición por ración y edición de recetas desde la propia app. Funciona sin conexión.
+App web instalable (móvil y ordenador) con las recetas de Miguel. Funciona sin conexión.
+
+- Buscador, categorías, favoritas y filtros de nutrición.
+- Raciones ajustables: las cantidades se recalculan solas.
+- Modo cocina paso a paso, con temporizadores que avisan con sonido y vibración.
+- Menú de la semana con totales de calorías y proteína por día.
+- Lista de la compra por secciones del súper, que suma ingredientes repetidos y aparta lo que siempre tienes en casa.
+- «Con lo que tengo»: recetas que encajan con lo que hay en la nevera.
+- Crear, editar y pegar recetas desde la app; fotos, valoración y notas propias.
+- Sincronización opcional entre dispositivos.
 
 ## Instalarla
 
@@ -23,6 +32,47 @@ Favoritas y lista de la compra se guardan en cada dispositivo.
 ## Lista de la compra
 
 Al pulsar «A la compra» en una receta, sus ingredientes van a la lista. Se puede ver **por sección del súper** (fruta y verdura, carnicería, pescadería, lácteos, panadería, pasta y legumbres, conservas, desayuno y dulce, aceite y especias, bebidas, congelados), en el orden en que se suele recorrer la tienda, o **por receta**. La sección se deduce del texto del ingrediente con las reglas de `PASILLOS` en `index.html`.
+
+## Sincronizar entre dispositivos (opcional)
+
+Sin esto, cada móvil u ordenador guarda sus propios datos. Para compartirlos (favoritas, compra, menú, notas y recetas creadas o editadas; las fotos no) hace falta un proyecto gratuito de [Supabase](https://supabase.com):
+
+1. Crea una cuenta y un proyecto nuevo (plan gratuito).
+2. En el proyecto, abre **SQL Editor**, pega esto y pulsa **Run**:
+
+   ```sql
+   create table if not exists recetario (
+     codigo text primary key,
+     datos jsonb not null,
+     actualizado timestamptz not null default now()
+   );
+   alter table recetario enable row level security;  -- sin políticas: nadie lee la tabla directamente
+
+   create or replace function recetario_leer(p_codigo text) returns jsonb
+   language sql security definer set search_path = public as $$
+     select jsonb_build_object('datos', datos, 'actualizado', actualizado)
+     from recetario where codigo = p_codigo and length(p_codigo) >= 20
+   $$;
+
+   create or replace function recetario_guardar(p_codigo text, p_datos jsonb) returns timestamptz
+   language plpgsql security definer set search_path = public as $$
+   declare t timestamptz;
+   begin
+     if length(p_codigo) < 20 then raise exception 'código demasiado corto'; end if;
+     insert into recetario (codigo, datos, actualizado) values (p_codigo, p_datos, now())
+     on conflict (codigo) do update set datos = excluded.datos, actualizado = now()
+     returning actualizado into t;
+     return t;
+   end $$;
+
+   revoke all on function recetario_leer(text), recetario_guardar(text, jsonb) from public;
+   grant execute on function recetario_leer(text), recetario_guardar(text, jsonb) to anon;
+   ```
+3. En **Project Settings → API** copia la **Project URL** y la clave **anon public**.
+4. En la app, abre **Ajustes**, pega la URL y la clave, deja el código vacío y pulsa **Conectar**.
+5. Pulsa **Copiar enlace para otro dispositivo** y abre ese enlace en el otro móvil u ordenador.
+
+Cómo funciona: cada dispositivo sube sus datos un segundo y medio después de cada cambio y descarga los del servidor al abrir la app; si hay dos versiones, gana la más reciente. Quien tenga el enlace (que incluye el código) puede ver y cambiar los datos del recetario, así que no lo publiques.
 
 ## Nutrición
 
