@@ -51,7 +51,15 @@
     "notas": [
       "Si quieres la superficie más dorada, reparte unos pegotitos de mantequilla por encima antes de hornear o dale 3-5 min finales de grill.",
       "Está igual de buena templada o fría al día siguiente. Aguanta 3 días en la nevera."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 490,
+      "proteina": 16,
+      "hidratos": 28,
+      "grasa": 35,
+      "fibra": 2,
+      "estimada": true
+    }
   },
   {
     "id": "risotto-gambones",
@@ -111,7 +119,15 @@
     "notas": [
       "El gambón va crudo, marinado con limón: usa gambón congelado de buena calidad y descongélalo en la nevera. Si lo prefieres hecho, márcalo 30 segundos en una sartén muy caliente.",
       "Para 2 personas, usa la mitad de todo (200 g de arroz y unos 650 ml de caldo)."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 780,
+      "proteina": 34,
+      "hidratos": 92,
+      "grasa": 28,
+      "fibra": 4,
+      "estimada": true
+    }
   },
   {
     "id": "pasta-cremosa-sarten",
@@ -154,7 +170,15 @@
     ],
     "notas": [
       "Si la salsa se espesa antes de que la pasta esté hecha, añade un chorrito de agua caliente."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 720,
+      "proteina": 37,
+      "hidratos": 82,
+      "grasa": 26,
+      "fibra": 4,
+      "estimada": true
+    }
   },
   {
     "id": "sopa-pollo-rapida",
@@ -196,7 +220,15 @@
     ],
     "notas": [
       "Para guardar: calienta solo lo que vayas a comer y echa ahí la pasta (¼ de vaso por persona). El resto de sopa, sin pasta, en un recipiente de cristal: dura 2-3 días en la nevera y se puede congelar."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 290,
+      "proteina": 18,
+      "hidratos": 17,
+      "grasa": 16,
+      "fibra": 2,
+      "estimada": true
+    }
   },
   {
     "id": "ensalada-proteina-fibra",
@@ -251,7 +283,15 @@
     "notas": [
       "Admite variaciones: aguacate, pollo a la plancha o un puñado de frutos secos.",
       "Aguanta bien en táper hasta el día siguiente."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 420,
+      "proteina": 36,
+      "hidratos": 47,
+      "grasa": 8,
+      "fibra": 16,
+      "estimada": false
+    }
   },
   {
     "id": "mousse-chocolate-fit",
@@ -288,7 +328,15 @@
     ],
     "notas": [
       "Aguanta 2-3 días tapada en la nevera."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 200,
+      "proteina": 11,
+      "hidratos": 16,
+      "grasa": 9,
+      "fibra": 3,
+      "estimada": true
+    }
   },
   {
     "id": "ramen-pollo-cacahuete",
@@ -343,7 +391,15 @@
     "notas": [
       "Con 6 min y medio la yema queda melosa; con 8 min, cuajada.",
       "El gochujang se encuentra en supermercados asiáticos y en muchos grandes supermercados. Si no tienes, usa sriracha."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 900,
+      "proteina": 62,
+      "hidratos": 63,
+      "grasa": 39,
+      "fibra": 4,
+      "estimada": true
+    }
   },
   {
     "id": "crema-pollo-huevo-pochado",
@@ -394,7 +450,15 @@
     "notas": [
       "Si te cuesta pocharlos, casca antes cada huevo en un colador fino para quitar la clara más líquida: así no se deshace en el agua.",
       "La crema sin el huevo aguanta 3 días en la nevera."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 590,
+      "proteina": 46,
+      "hidratos": 62,
+      "grasa": 14,
+      "fibra": 9,
+      "estimada": true
+    }
   },
   {
     "id": "arroz-meloso-carrilleras",
@@ -447,7 +511,15 @@
     "notas": [
       "Proporción caldo/arroz de 4 a 1: con 180 g de arroz usas unos 720 ml; el resto del caldo, caliente, para corregir al final si hace falta.",
       "El guiso de carrilleras se puede hacer la víspera: está aún mejor de un día para otro."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 820,
+      "proteina": 26,
+      "hidratos": 80,
+      "grasa": 43,
+      "fibra": 3,
+      "estimada": true
+    }
   },
   {
     "id": "pate-calabacin-tomate-seco",
@@ -487,7 +559,15 @@
     "notas": [
       "Aguanta 3 días en un recipiente cerrado en la nevera.",
       "Si el calabacín ha soltado mucha agua al enfriar, escúrrelo antes de triturar para que no quede aguado."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 170,
+      "proteina": 4,
+      "hidratos": 6,
+      "grasa": 15,
+      "fibra": 2,
+      "estimada": true
+    }
   },
   {
     "id": "pasta-salmon-feta-horno",
@@ -528,7 +608,15 @@
     ],
     "notas": [
       "El feta ya sala bastante: no añadas sal a la fuente."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 950,
+      "proteina": 51,
+      "hidratos": 65,
+      "grasa": 52,
+      "fibra": 5,
+      "estimada": true
+    }
   },
   {
     "id": "arroz-al-horno",
@@ -580,7 +668,15 @@
     "notas": [
       "Si no tienes cazuela de barro, usa una fuente metálica apta para fuego y horno.",
       "Proporción caldo/arroz: 2,5 a 1."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 1060,
+      "proteina": 30,
+      "hidratos": 90,
+      "grasa": 63,
+      "fibra": 6,
+      "estimada": true
+    }
   },
   {
     "id": "espaguetis-carbonara",
@@ -618,7 +714,15 @@
     ],
     "notas": [
       "Si el huevo se corta y forma grumos, la sartén estaba demasiado caliente: espera un minuto más antes de añadirlo."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 840,
+      "proteina": 31,
+      "hidratos": 75,
+      "grasa": 46,
+      "fibra": 4,
+      "estimada": true
+    }
   },
   {
     "id": "pasta-pesto",
@@ -664,7 +768,15 @@
     "notas": [
       "El pesto sobrante aguanta 5 días en un tarro cubierto con una capa de aceite, o se congela en cubiteras.",
       "Versión de Liguria: cuece con la pasta 1 patata en dados y 100 g de judías verdes."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 670,
+      "proteina": 18,
+      "hidratos": 65,
+      "grasa": 37,
+      "fibra": 4,
+      "estimada": true
+    }
   },
   {
     "id": "lasana-bolonesa",
@@ -727,7 +839,15 @@
     "notas": [
       "Se puede montar la víspera y hornear al día siguiente.",
       "Se congela bien por raciones, ya horneada."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 680,
+      "proteina": 30,
+      "hidratos": 50,
+      "grasa": 39,
+      "fibra": 4,
+      "estimada": true
+    }
   },
   {
     "id": "lentejas-chorizo",
@@ -773,7 +893,15 @@
     "notas": [
       "Las pardinas no necesitan remojo.",
       "En olla rápida: todo junto, 10 min desde que sube la válvula."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 690,
+      "proteina": 29,
+      "hidratos": 55,
+      "grasa": 37,
+      "fibra": 11,
+      "estimada": true
+    }
   },
   {
     "id": "crema-calabaza-jengibre",
@@ -814,7 +942,15 @@
     ],
     "notas": [
       "Se congela muy bien sin la leche de coco: añádela al recalentar."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 260,
+      "proteina": 4,
+      "hidratos": 32,
+      "grasa": 12,
+      "fibra": 6,
+      "estimada": true
+    }
   },
   {
     "id": "salmorejo",
@@ -860,7 +996,15 @@
     "notas": [
       "Aguanta 3 días en la nevera en una jarra tapada.",
       "Si queda muy espeso, aclara con un poco de agua fría."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 520,
+      "proteina": 10,
+      "hidratos": 32,
+      "grasa": 38,
+      "fibra": 4,
+      "estimada": true
+    }
   },
   {
     "id": "garbanzos-espinacas",
@@ -902,7 +1046,15 @@
     ],
     "notas": [
       "Queda muy bien con un huevo duro picado por encima."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 330,
+      "proteina": 11,
+      "hidratos": 33,
+      "grasa": 16,
+      "fibra": 9,
+      "estimada": true
+    }
   },
   {
     "id": "pollo-curry-coco",
@@ -952,7 +1104,15 @@
     ],
     "notas": [
       "El contramuslo queda más jugoso que la pechuga; si usas pechuga, reduce la cocción a 10 min."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 770,
+      "proteina": 34,
+      "hidratos": 66,
+      "grasa": 40,
+      "fibra": 3,
+      "estimada": true
+    }
   },
   {
     "id": "albondigas-tomate",
@@ -1004,7 +1164,15 @@
     "notas": [
       "Acompaña con arroz blanco o patatas fritas.",
       "Se congelan muy bien con la salsa."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 520,
+      "proteina": 27,
+      "hidratos": 27,
+      "grasa": 34,
+      "fibra": 4,
+      "estimada": true
+    }
   },
   {
     "id": "solomillo-mostaza",
@@ -1045,7 +1213,15 @@
     ],
     "notas": [
       "Queda muy bien con puré de patata o patatas asadas."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 500,
+      "proteina": 39,
+      "hidratos": 5,
+      "grasa": 35,
+      "fibra": 1,
+      "estimada": true
+    }
   },
   {
     "id": "pollo-al-ajillo",
@@ -1082,7 +1258,15 @@
     ],
     "notas": [
       "Los ajos con piel se confitan y se comen untados en pan."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 560,
+      "proteina": 36,
+      "hidratos": 3,
+      "grasa": 45,
+      "fibra": 1,
+      "estimada": true
+    }
   },
   {
     "id": "contramuslos-horno-limon",
@@ -1123,7 +1307,15 @@
     ],
     "notas": [
       "Si la piel no está crujiente al final, dale 3-4 min de grill."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 750,
+      "proteina": 41,
+      "hidratos": 37,
+      "grasa": 47,
+      "fibra": 4,
+      "estimada": true
+    }
   },
   {
     "id": "salmon-teriyaki",
@@ -1166,7 +1358,15 @@
       "Dora el salmón en el aceite con la piel hacia abajo, 4 min a fuego medio-alto. Dale la vuelta y cocina 2 min más.",
       "Baja el fuego, añade la salsa y báñalo con ella 1-2 min, hasta que espese y brille.",
       "Sirve sobre el arroz con sésamo y cebolleta."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 700,
+      "proteina": 36,
+      "hidratos": 78,
+      "grasa": 27,
+      "fibra": 1,
+      "estimada": true
+    }
   },
   {
     "id": "merluza-salsa-verde",
@@ -1201,7 +1401,15 @@
       "Añade el caldo y, cuando hierva, coloca la merluza salada con la piel hacia arriba.",
       "Cocina 3-4 min moviendo la cazuela en vaivén para que la salsa ligue.",
       "Dale la vuelta a la merluza, añade las almejas y el perejil, y cocina 3 min más, hasta que se abran las almejas."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 390,
+      "proteina": 40,
+      "hidratos": 3,
+      "grasa": 22,
+      "fibra": 1,
+      "estimada": true
+    }
   },
   {
     "id": "gambas-ajillo",
@@ -1237,7 +1445,16 @@
     ],
     "notas": [
       "Si usas gambas congeladas, descongélalas en la nevera y sécalas bien para que no salpiquen."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 490,
+      "proteina": 35,
+      "hidratos": 12,
+      "grasa": 33,
+      "fibra": 1,
+      "estimada": true,
+      "porcion": "por ración, con un poco de pan"
+    }
   },
   {
     "id": "ensalada-cesar",
@@ -1283,7 +1500,15 @@
       "Salpimienta el pollo y hazlo a la plancha 5-6 min por cada lado. Déjalo reposar 3 min y córtalo en tiras.",
       "Corta la lechuga, mézclala con la mitad de la salsa y repártela en los platos.",
       "Pon encima el pollo, los picatostes, las lascas de parmesano y el resto de la salsa."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 780,
+      "proteina": 53,
+      "hidratos": 24,
+      "grasa": 51,
+      "fibra": 3,
+      "estimada": true
+    }
   },
   {
     "id": "poke-salmon",
@@ -1338,7 +1563,15 @@
     ],
     "notas": [
       "El salmón crudo debe haber estado congelado al menos 5 días a -20 °C para evitar el anisakis, o comprarse ya congelado y apto para consumo en crudo."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 870,
+      "proteina": 35,
+      "hidratos": 75,
+      "grasa": 48,
+      "fibra": 7,
+      "estimada": true
+    }
   },
   {
     "id": "ensalada-quinoa-feta",
@@ -1387,7 +1620,15 @@
     ],
     "notas": [
       "Aguanta 3 días en la nevera: si es para táper, aliña justo antes de comer."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 800,
+      "proteina": 27,
+      "hidratos": 75,
+      "grasa": 43,
+      "fibra": 13,
+      "estimada": true
+    }
   },
   {
     "id": "tortilla-patatas",
@@ -1424,7 +1665,15 @@
     "notas": [
       "Para tortilla sin cebolla, usa 700 g de patata.",
       "Si te gusta más cuajada, deja 1 min más por cada lado."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 420,
+      "proteina": 11,
+      "hidratos": 27,
+      "grasa": 30,
+      "fibra": 3,
+      "estimada": true
+    }
   },
   {
     "id": "shakshuka",
@@ -1467,7 +1716,16 @@
       "Haz 4 huecos en la salsa y casca un huevo en cada uno.",
       "Tapa y cocina a fuego bajo 6-8 min, hasta que la clara esté cuajada y la yema siga líquida.",
       "Desmiga el feta y espolvorea las hierbas. Sirve en la sartén con pan."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 440,
+      "proteina": 17,
+      "hidratos": 20,
+      "grasa": 32,
+      "fibra": 6,
+      "estimada": true,
+      "porcion": "por ración, sin pan"
+    }
   },
   {
     "id": "berenjenas-rellenas",
@@ -1514,7 +1772,15 @@
       "Sofríe la cebolla y el ajo picados 8 min, añade la carne y cocina 5 min. Incorpora la pulpa, el tomate, el orégano, sal y pimienta, y cuece 10 min.",
       "Haz una bechamel ligera con la mantequilla, la harina y la leche (8 min). Sazona con sal y nuez moscada.",
       "Rellena las berenjenas, cubre con la bechamel y el queso, y gratina a 200 °C 10-15 min."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 490,
+      "proteina": 23,
+      "hidratos": 20,
+      "grasa": 35,
+      "fibra": 7,
+      "estimada": true
+    }
   },
   {
     "id": "hummus",
@@ -1555,7 +1821,16 @@
     "notas": [
       "Para que quede más fino, quita la piel a los garbanzos frotándolos entre las manos.",
       "Aguanta 4-5 días en la nevera."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 165,
+      "proteina": 6,
+      "hidratos": 12,
+      "grasa": 10,
+      "fibra": 5,
+      "estimada": true,
+      "porcion": "por ración, sin pan"
+    }
   },
   {
     "id": "guacamole",
@@ -1593,7 +1868,16 @@
     ],
     "notas": [
       "Para que no se oscurezca, guarda el hueso dentro y cubre con film pegado a la superficie."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 190,
+      "proteina": 2,
+      "hidratos": 10,
+      "grasa": 17,
+      "fibra": 8,
+      "estimada": true,
+      "porcion": "por ración, sin nachos"
+    }
   },
   {
     "id": "croquetas-jamon",
@@ -1642,7 +1926,16 @@
     ],
     "notas": [
       "Se congelan crudas y rebozadas, y se fríen directamente desde congeladas."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 630,
+      "proteina": 17,
+      "hidratos": 48,
+      "grasa": 42,
+      "fibra": 2,
+      "estimada": true,
+      "porcion": "por 5 croquetas"
+    }
   },
   {
     "id": "tarta-queso-horno",
@@ -1680,7 +1973,15 @@
     "notas": [
       "Si te gusta más cuajada, dale 5 min más de horno.",
       "Sácala de la nevera 30 min antes de servir."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 455,
+      "proteina": 8,
+      "hidratos": 30,
+      "grasa": 34,
+      "fibra": 0,
+      "estimada": true
+    }
   },
   {
     "id": "torrijas",
@@ -1717,7 +2018,16 @@
     "notas": [
       "Están aún mejor al día siguiente, frías.",
       "Versión al horno: tras el huevo, hornéalas a 200 °C 15 min, dándoles la vuelta a mitad."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 585,
+      "proteina": 14,
+      "hidratos": 80,
+      "grasa": 23,
+      "fibra": 3,
+      "estimada": true,
+      "porcion": "por 2 torrijas"
+    }
   },
   {
     "id": "bizcocho-platano",
@@ -1758,7 +2068,16 @@
     ],
     "notas": [
       "Aguanta 4 días envuelto en film y se congela por rebanadas."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 300,
+      "proteina": 5,
+      "hidratos": 38,
+      "grasa": 15,
+      "fibra": 2,
+      "estimada": true,
+      "porcion": "por porción (1/9)"
+    }
   },
   {
     "id": "tortitas-avena-platano",
@@ -1794,7 +2113,16 @@
       "Vierte 2-3 cucharadas de masa por tortita y cocina 2 min, hasta que salgan burbujas.",
       "Dales la vuelta y cocina 1 min más.",
       "Sirve con yogur, fruta y un hilo de miel."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 330,
+      "proteina": 14,
+      "hidratos": 44,
+      "grasa": 11,
+      "fibra": 5,
+      "estimada": true,
+      "porcion": "por ración, sin acompañamientos"
+    }
   },
   {
     "id": "avena-nocturna-frutos-rojos",
@@ -1830,7 +2158,15 @@
     ],
     "notas": [
       "Se pueden preparar 3-4 tarros de una vez: aguantan 3 días en la nevera."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 490,
+      "proteina": 17,
+      "hidratos": 53,
+      "grasa": 23,
+      "fibra": 11,
+      "estimada": true
+    }
   },
   {
     "id": "steak-tartar",
@@ -1889,7 +2225,16 @@
       "Pide al carnicero la pieza entera y pícala tú en casa: la carne ya picada no sirve para comer cruda.",
       "Mantén la carne y el bol en frío todo el tiempo y cómelo en el momento: no se guarda.",
       "Lleva carne y yema crudas: no es recomendable para embarazadas, niños pequeños ni personas con las defensas bajas."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 305,
+      "proteina": 33,
+      "hidratos": 3,
+      "grasa": 18,
+      "fibra": 1,
+      "estimada": true,
+      "porcion": "por ración, sin acompañamiento"
+    }
   },
   {
     "id": "ensalada-huevo-gambas",
@@ -1939,7 +2284,15 @@
       "Sin gambas: queda igual de bien con pollo a la plancha desmenuzado o atún.",
       "Si no tienes mostaza en grano, usa solo la normal (1 cucharada y media).",
       "Aguanta un día en la nevera bien tapada."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 390,
+      "proteina": 46,
+      "hidratos": 12,
+      "grasa": 17,
+      "fibra": 2,
+      "estimada": false
+    }
   },
   {
     "id": "garbanzos-verduras-asadas-pollo",
@@ -1996,7 +2349,15 @@
       "Deja templar un poco las verduras antes de triturarlas con el yogur, y no dejes hervir la salsa: así el yogur no se corta.",
       "El caldo que sobra sirve para una sopa o para aligerar la salsa al recalentar.",
       "Aguanta 3 días en la nevera en táper."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 850,
+      "proteina": 68,
+      "hidratos": 75,
+      "grasa": 30,
+      "fibra": 22,
+      "estimada": true
+    }
   },
   {
     "id": "estofado-ternera-pure-boniato",
@@ -2052,7 +2413,15 @@
       "Está aún mejor de un día para otro: recalienta el estofado a fuego suave y haz el puré en el momento.",
       "El boniato también se puede asar en el horno a 200 °C unos 45 min.",
       "El estofado se congela bien; el puré, mejor recién hecho."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 760,
+      "proteina": 55,
+      "hidratos": 55,
+      "grasa": 35,
+      "fibra": 8,
+      "estimada": true
+    }
   },
   {
     "id": "tortilla-calabacin",
@@ -2089,7 +2458,15 @@
     "notas": [
       "Si el calabacín ha soltado mucho líquido, escúrrelo antes de mezclarlo con el huevo para que la tortilla no quede aguada.",
       "Está muy buena fría al día siguiente, en táper o en bocadillo."
-    ]
+    ],
+    "nutricion": {
+      "kcal": 240,
+      "proteina": 11,
+      "hidratos": 8,
+      "grasa": 18,
+      "fibra": 2,
+      "estimada": true
+    }
   },
   {
     "id": "tortilla-patata-huevo-pavo",
@@ -2116,7 +2493,16 @@
         ]
       }
     ],
-    "pasos": []
+    "pasos": [],
+    "nutricion": {
+      "kcal": 340,
+      "proteina": 41,
+      "hidratos": 19,
+      "grasa": 11,
+      "fibra": 2,
+      "estimada": true,
+      "porcion": "por tortilla (1 ración)"
+    }
   },
   {
     "id": "tupper-lentejas-ventresca",

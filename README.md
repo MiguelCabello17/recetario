@@ -1,6 +1,6 @@
 # Recetario
 
-App web instalable (móvil y ordenador) con las recetas de Miguel: buscador, categorías, favoritas, lista de la compra y modo cocina paso a paso. Funciona sin conexión.
+App web instalable (móvil y ordenador) con las recetas de Miguel: buscador, categorías, favoritas, lista de la compra, modo cocina paso a paso, nutrición por ración y edición de recetas desde la propia app. Funciona sin conexión.
 
 ## Instalarla
 
@@ -13,6 +13,22 @@ App web instalable (móvil y ordenador) con las recetas de Miguel: buscador, cat
 Todas las recetas están en `recetas.json`. Al cambiar ese archivo en este repositorio, GitHub Pages publica la nueva versión en un minuto o dos, y la app la recoge la próxima vez que se abra con conexión. No hace falta reinstalar nada.
 
 Favoritas y lista de la compra se guardan en cada dispositivo.
+
+## Crear y editar recetas desde la app
+
+- **Nueva receta** (en la portada) y **Editar** / **Borrar** (al pie de cada receta).
+- Esos cambios se guardan en el dispositivo, encima de `recetas.json`: las recetas que no toques siguen actualizándose desde este repositorio. En una receta editada, «Volver a la original» descarta tus cambios.
+- **Exportar copia** (al final de la portada) descarga todas tus recetas en un `.json`. Sirve para pasarlas a otro dispositivo con **Importar copia** o para hacerlas permanentes para todos: sube ese archivo aquí como `recetas.json`.
+
+## Nutrición
+
+Cada receta puede llevar un campo `nutricion` por ración:
+
+```json
+"nutricion": { "kcal": 420, "proteina": 36, "hidratos": 47, "grasa": 8, "fibra": 16, "estimada": true, "porcion": "por ración" }
+```
+
+`estimada: true` indica que los valores se han calculado a partir de los ingredientes y son orientativos; `porcion` es opcional (p. ej. «por 5 croquetas»). Con estos datos la portada filtra por **Proteicas** (≥ 30 g de proteína), **Ligeras** (≤ 450 kcal), **Bajas en hidratos** (≤ 20 g) y **Ricas en fibra** (≥ 8 g), ordena por proteína, calorías o fibra, y el buscador entiende palabras como «proteica» o «ligera».
 
 ## Archivos
 
