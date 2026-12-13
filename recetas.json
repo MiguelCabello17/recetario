@@ -5182,5 +5182,74 @@
       "fibra": 6,
       "estimada": true
     }
+  },
+  {
+    "id": "arroz-meloso-carrilleras-vino-tinto",
+    "titulo": "Arroz meloso de carrilleras al vino tinto",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Fin de semana"
+    ],
+    "anadida": "2026-12-13",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "2 h (1 h 30 de carrilleras + 16 min de arroz)"
+    },
+    "resumen": "Carrilleras enteras guisadas con verduras, vino tinto y caldo; ese mismo caldo, triturado, es la base de un arroz meloso con azafrán.",
+    "ingredientes": [
+      {
+        "grupo": "Para cocer las carrilleras",
+        "items": [
+          "4 carrilleras (unos 400 g), salpimentadas",
+          "1 puerro picado fino",
+          "1 zanahoria picada fina",
+          "1 cebolla picada fina",
+          "2 dientes de ajo troceados",
+          "1 tomate pera rallado",
+          "2 hojas de laurel",
+          "200 ml de vino tinto",
+          "100 ml de aceite de oliva virgen extra",
+          "1 L de caldo de carne suave"
+        ]
+      },
+      {
+        "grupo": "Para el arroz",
+        "items": [
+          "180 g de arroz de Valencia (senia o bomba)",
+          "0,8 L del caldo de las carrilleras",
+          "1 diente de ajo picado fino",
+          "1 tomate pera rallado",
+          "1 cucharadita de pimentón dulce",
+          "0,1 g de azafrán molido (un sobre pequeño)",
+          "4 cucharadas de aceite de oliva virgen extra",
+          "Sal fina y pimienta negra",
+          "Cebollino picado, para decorar"
+        ]
+      }
+    ],
+    "pasos": [
+      "Dora las carrilleras enteras en los 100 ml de aceite a fuego fuerte, 2-3 min por cada lado. Sácalas y resérvalas.",
+      "En el mismo aceite, pocha el puerro, la zanahoria, la cebolla y el ajo a fuego medio 10-15 min. Añade el tomate rallado y cocina 5 min más.",
+      "Vierte el vino tinto y deja que reduzca 3-4 min para que se evapore el alcohol.",
+      "Vuelve a meter las carrilleras con el laurel y el caldo de carne. Tapa y cuece a fuego medio-bajo 1 h 30 min, hasta que estén muy tiernas.",
+      "Saca las carrilleras y córtalas en trozos. Quita el laurel y tritura el caldo con las verduras. Aparta 0,8 L; si ha quedado muy espeso, aligéralo con un poco de agua. Mantenlo caliente.",
+      "En una paella o cazuela ancha, calienta las 4 cucharadas de aceite y sofríe el ajo picado 1 min. Añade el tomate rallado y cocina 4-5 min.",
+      "Aparta un momento del fuego, añade el pimentón y remueve unos segundos. Echa el arroz y la carrillera troceada y rehoga 1 min.",
+      "Vierte el caldo caliente, el azafrán, sal y pimienta. Cuece 5-6 min a fuego fuerte y unos 10 min más a fuego moderado, removiendo de vez en cuando (16 min en total).",
+      "Deja reposar 2 min, decora con cebollino y sirve. Debe quedar meloso, con algo de caldo."
+    ],
+    "notas": [
+      "La proporción es de 4 medidas de caldo por 1 de arroz, medidas en volumen: 180 g de arroz ocupan unos 200 ml, de ahí los 0,8 L.",
+      "Las carrilleras y su caldo se pueden hacer la víspera; el arroz se hace en el momento.",
+      "El caldo que sobre sirve para corregir el arroz al final si se queda seco."
+    ],
+    "nutricion": {
+      "kcal": 1090,
+      "proteina": 45,
+      "hidratos": 85,
+      "grasa": 62,
+      "fibra": 5,
+      "estimada": true
+    }
   }
 ]
