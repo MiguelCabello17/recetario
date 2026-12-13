@@ -5136,5 +5136,51 @@
       "fibra": 17,
       "estimada": true
     }
+  },
+  {
+    "id": "castanas-asadas",
+    "titulo": "Castañas asadas",
+    "categoria": "Aperitivos",
+    "etiquetas": [
+      "Vegetariana"
+    ],
+    "anadida": "2026-12-13",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "45 min (15 de remojo + 25-30 de horno)"
+    },
+    "resumen": "Castañas asadas al horno como las de los puestos de la calle: tostadas por fuera, tiernas por dentro y fáciles de pelar. Con versión en sartén.",
+    "ingredientes": [
+      {
+        "items": [
+          "500 g de castañas frescas",
+          "Agua para el remojo",
+          "Sal gorda (opcional)"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 200 °C, con calor arriba y abajo.",
+      "Lava las castañas y hazles un corte de unos 2 cm en la parte abombada con un cuchillo pequeño y afilado. Corta solo la cáscara y la piel, sin llegar mucho a la carne.",
+      "Ponlas en remojo en agua templada 15 min y tira las que floten. Escúrrelas.",
+      "Repártelas en una bandeja con el corte hacia arriba, sin amontonar, y espolvorea un poco de sal gorda si quieres.",
+      "Hornea 25-30 min, moviendo la bandeja a mitad de tiempo, hasta que el corte se abra y la cáscara esté tostada.",
+      "Envuélvelas en un paño de cocina 5-10 min para que suden.",
+      "Pélalas aún calientes, quitando la cáscara y la piel fina de dentro."
+    ],
+    "notas": [
+      "El corte es imprescindible: sin él, el vapor de dentro hace que las castañas revienten.",
+      "En sartén: usa una castañera (sartén con agujeros) o una sartén normal tapada, a fuego medio 20-25 min, moviéndolas a menudo para que no se quemen.",
+      "Elige castañas brillantes, pesadas y sin agujeros. Las que flotan en el remojo suelen estar vacías o con bicho.",
+      "Están mejor recién hechas. Las crudas aguantan 1-2 semanas en la nevera, en una bolsa de papel."
+    ],
+    "nutricion": {
+      "kcal": 210,
+      "proteina": 3,
+      "hidratos": 44,
+      "grasa": 2,
+      "fibra": 6,
+      "estimada": true
+    }
   }
 ]
