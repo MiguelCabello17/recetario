@@ -5070,5 +5070,71 @@
       "Receta de @eatventure.food",
       "Vídeo: instagram.com/reel/De6edAkqREQ/"
     ]
+  },
+  {
+    "id": "potaje-garbanzos-pollo-espinacas",
+    "titulo": "Potaje de garbanzos, pollo y espinacas",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Para guardar",
+      "Fin de semana"
+    ],
+    "anadida": "2026-12-13",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "2 h + 12 h de remojo (1 h con olla exprés)"
+    },
+    "resumen": "Potaje de cuchara con garbanzos secos cocidos en casa, contramuslos de pollo, espinacas y huevo duro.",
+    "ingredientes": [
+      {
+        "grupo": "La noche antes",
+        "items": [
+          "400 g de garbanzos secos (castellano o pedrosillano)",
+          "1 cucharadita de sal para el remojo"
+        ]
+      },
+      {
+        "grupo": "Potaje",
+        "items": [
+          "600 g de contramuslos de pollo deshuesados y sin piel",
+          "1 cebolla",
+          "1 zanahoria",
+          "2 dientes de ajo",
+          "1 tomate maduro",
+          "1 cucharadita de pimentón dulce",
+          "1 hoja de laurel",
+          "1,5 L de agua o caldo de pollo, caliente",
+          "300 g de espinacas frescas",
+          "2 huevos",
+          "3 cucharadas de aceite de oliva",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "La noche anterior, pon los garbanzos en remojo en abundante agua templada con la cucharadita de sal, unas 12 h. Al día siguiente, enjuágalos y escúrrelos.",
+      "Corta el pollo en trozos grandes, salpimiéntalo y dóralo en el aceite en una olla grande, 5 min. Sácalo y resérvalo.",
+      "En el mismo aceite, sofríe la cebolla, la zanahoria y el ajo picados a fuego medio 10 min. Añade el tomate rallado y cocina 5 min más.",
+      "Aparta del fuego, añade el pimentón y remueve unos segundos para que no se queme.",
+      "Vierte el agua o caldo caliente con el laurel y, cuando hierva, echa los garbanzos. Cuece a fuego suave y tapado 1 h, quitando la espuma del principio.",
+      "Incorpora el pollo con su jugo y sigue 30 min más, hasta que los garbanzos estén tiernos. Mientras, cuece los huevos 10 min, enfríalos y pélalos.",
+      "Añade las espinacas y cocina 3-4 min. Ajusta de sal.",
+      "Deja reposar 10 min fuera del fuego y sirve con el huevo duro picado por encima."
+    ],
+    "notas": [
+      "Con olla exprés: tras echar los garbanzos, añade también el pollo, cierra y cuece 20 min desde que suba la válvula. Luego sigue con las espinacas.",
+      "Echa siempre los garbanzos en agua ya caliente y, si hace falta añadir más durante la cocción, que también esté caliente: con agua fría se quedan duros.",
+      "Para un caldo más espeso, aplasta unos cuantos garbanzos con un poco de caldo y devuélvelos a la olla.",
+      "Si usas pechuga en vez de contramuslo, añádela solo los últimos 15 min para que no quede seca.",
+      "Aguanta 3-4 días en la nevera y está aún mejor al día siguiente. Se puede congelar sin el huevo."
+    ],
+    "nutricion": {
+      "kcal": 660,
+      "proteina": 52,
+      "hidratos": 52,
+      "grasa": 24,
+      "fibra": 17,
+      "estimada": true
+    }
   }
 ]
