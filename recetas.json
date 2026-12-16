@@ -5251,5 +5251,61 @@
       "fibra": 5,
       "estimada": true
     }
+  },
+  {
+    "id": "pasta-setas-vermut",
+    "titulo": "Pasta con setas, salchicha y vermut",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Fin de semana"
+    ],
+    "anadida": "2026-12-16",
+    "datos": {
+      "raciones": "2",
+      "tiempo": "35 min"
+    },
+    "resumen": "Pasta cocinada en la misma sartén como un risotto: panceta, salchicha y setas doradas, vermut y caldo, y un final cremoso de mantequilla, parmesano, nueces y limón.",
+    "ingredientes": [
+      {
+        "items": [
+          "250 g de pasta corta (macarrones, rigatoni o similar)",
+          "3-4 salchichas frescas (unos 250 g)",
+          "2 lonchas de panceta",
+          "2-3 dientes de ajo",
+          "250 g de setas variadas (las que más te gusten)",
+          "1 vaso de vermut rojo (unos 150 ml)",
+          "700-800 ml de caldo de pollo o de verduras, caliente",
+          "30 g de mantequilla en dados",
+          "70 g de parmesano rallado, y más para servir",
+          "1 puñado de nueces (unos 30 g), picadas",
+          "Ralladura de 1 limón",
+          "Perejil fresco picado",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Corta la panceta en tiras y dórala en una sartén grande y honda, sin aceite, para que suelte la grasa.",
+      "Añade la carne de las salchichas sin piel, desmenuzándola, y cocínala hasta que coja color, 5 min.",
+      "Incorpora el ajo picado y, al momento, las setas troceadas. Cocina 5-6 min, hasta que todo esté bien dorado.",
+      "Añade la pasta en seco y tuéstala 2 min, removiendo.",
+      "Vierte el vermut y deja que reduzca casi del todo.",
+      "Ve añadiendo el caldo caliente poco a poco, como en un risotto, removiendo y esperando a que se absorba antes de echar más, hasta que la pasta esté al dente (10-12 min, según la pasta).",
+      "Aparta del fuego y añade la mantequilla, el parmesano y las nueces. Remueve bien hasta que quede cremosa. Ajusta de sal y pimienta.",
+      "Sirve con más parmesano, la ralladura de limón y el perejil por encima."
+    ],
+    "notas": [
+      "Se hace todo en una sola sartén: solo se mancha un cacharro.",
+      "Ten el caldo caliente en un cazo al lado. La cantidad exacta depende de la pasta; si se acaba y la pasta sigue dura, sigue con agua caliente.",
+      "Ojo con la sal: la panceta, la salchicha y el parmesano ya salan bastante, así que prueba antes de añadirla."
+    ],
+    "nutricion": {
+      "kcal": 1250,
+      "proteina": 51,
+      "hidratos": 96,
+      "grasa": 72,
+      "fibra": 6,
+      "estimada": true
+    }
   }
 ]
