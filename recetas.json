@@ -5307,5 +5307,105 @@
       "fibra": 6,
       "estimada": true
     }
+  },
+  {
+    "id": "noche-de-tacos",
+    "titulo": "Noche de tacos al pastor",
+    "categoria": "Carnes y aves",
+    "etiquetas": [
+      "Fin de semana",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-17",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "1 h + 1 h de marinado"
+    },
+    "resumen": "Cerdo adobado con chiles y piña, dorado a fuego fuerte, con tortillas de maíz y una mesa de acompañamientos para que cada uno monte sus tacos: pico de gallo, cebolla morada encurtida, guacamole y salsa de yogur y lima.",
+    "ingredientes": [
+      {
+        "grupo": "Carne al pastor",
+        "items": [
+          "800 g de cabezada o presa de cerdo en filetes finos",
+          "2 chiles secos guajillo o ancho (o 2 cdas de pimentón dulce + 1 cdta de pimentón picante)",
+          "1 chile chipotle en adobo",
+          "3 dientes de ajo",
+          "100 ml de zumo de piña",
+          "2 cdas de vinagre de manzana",
+          "1 cdta de comino molido",
+          "1 cdta de orégano seco",
+          "1 cda de pasta de achiote (opcional, da el color rojizo)",
+          "1/4 de piña fresca en dados pequeños",
+          "Aceite de oliva suave",
+          "Sal"
+        ]
+      },
+      {
+        "grupo": "Pico de gallo",
+        "items": [
+          "3 tomates maduros",
+          "1/2 cebolla blanca",
+          "1 jalapeño (o 1/2 si lo quieres suave)",
+          "1 manojo pequeño de cilantro",
+          "Zumo de 1 lima",
+          "Sal"
+        ]
+      },
+      {
+        "grupo": "Cebolla morada encurtida",
+        "items": [
+          "1 cebolla morada",
+          "100 ml de vinagre de manzana",
+          "Zumo de 1 lima",
+          "1 cdta de azúcar",
+          "1/2 cdta de sal"
+        ]
+      },
+      {
+        "grupo": "Salsa de yogur y lima",
+        "items": [
+          "200 g de yogur griego",
+          "Zumo de 1/2 lima",
+          "1 cdta del adobo del chipotle (opcional)",
+          "Sal"
+        ]
+      },
+      {
+        "grupo": "Para montar",
+        "items": [
+          "16-20 tortillas de maíz pequeñas",
+          "Guacamole (ver su receta) o 2 aguacates en láminas",
+          "100 g de queso fresco o feta desmenuzado",
+          "Cilantro fresco",
+          "2 limas en cuartos"
+        ]
+      }
+    ],
+    "pasos": [
+      "Quita el rabo y las semillas a los chiles secos y remójalos en agua muy caliente 15 min.",
+      "Tritura los chiles escurridos con el chipotle, los ajos, el zumo de piña, el vinagre, el comino, el orégano, el achiote y una buena pizca de sal, hasta tener una pasta fina.",
+      "Corta la carne en tiras finas, mézclala con el adobo y déjala marinar en la nevera al menos 1 h (mejor desde la noche anterior).",
+      "Encurtido: corta la cebolla morada en juliana muy fina, cúbrela con el vinagre, la lima, el azúcar, la sal y un chorro de agua caliente. Déjala 30 min como mínimo.",
+      "Pico de gallo: pica el tomate sin semillas, la cebolla, el jalapeño y el cilantro. Mezcla con la lima y sal, y guárdalo en la nevera.",
+      "Salsa: mezcla el yogur con la lima, el adobo del chipotle si lo usas y sal.",
+      "Dora la piña en una sartén muy caliente con unas gotas de aceite, 3-4 min, hasta que caramelice. Resérvala.",
+      "Saltea la carne en la misma sartén, muy caliente y por tandas para que no cueza, 4-5 min por tanda, hasta que quede tostada por los bordes. Júntala con la piña y pícala un poco en la tabla.",
+      "Calienta las tortillas en una sartén seca, 30 s por cada lado, y guárdalas envueltas en un paño limpio para que no se sequen.",
+      "Pon en la mesa la carne, las tortillas y todos los acompañamientos, y que cada uno monte sus tacos."
+    ],
+    "notas": [
+      "Casi todo se adelanta: el adobo, el encurtido y la salsa pueden hacerse por la mañana o el día antes; a última hora solo queda dorar la carne y calentar tortillas.",
+      "Cuenta 4-5 tacos por persona. Para que no se rompan, usa dos tortillas superpuestas por taco.",
+      "Versión de pollo: usa contramuslos deshuesados con el mismo adobo y la misma cocción.",
+      "La cebolla encurtida aguanta una semana en un tarro en la nevera."
+    ],
+    "nutricion": {
+      "kcal": 950,
+      "proteina": 50,
+      "hidratos": 75,
+      "grasa": 48,
+      "fibra": 12,
+      "estimada": true
+    }
   }
 ]
