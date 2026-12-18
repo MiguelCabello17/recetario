@@ -5466,5 +5466,61 @@
       "fibra": 4,
       "estimada": true
     }
+  },
+  {
+    "id": "sopa-pollo-abuela",
+    "titulo": "Sopa de pollo de la abuela con garbanzos",
+    "categoria": "Sopas y cuchara",
+    "etiquetas": [
+      "Para guardar"
+    ],
+    "anadida": "2026-12-18",
+    "datos": {
+      "raciones": "6",
+      "tiempo": "1 h 30 min"
+    },
+    "resumen": "Sopa de cuchara a fuego lento con pechuga, puerro, zanahoria y calabacín. Las verduras se trituran para que el caldo quede espeso y sedoso, y después se le añaden el pollo desmenuzado, garbanzos y fideos.",
+    "ingredientes": [
+      {
+        "items": [
+          "2 pechugas de pollo grandes (unos 700 g)",
+          "1 puerro grande",
+          "3 zanahorias",
+          "½ calabacín",
+          "2 dientes de ajo",
+          "1 cda de tomate triturado",
+          "2 hojas de laurel",
+          "2 L de agua, aproximadamente (lo justo para cubrir)",
+          "1 bote de garbanzos cocidos (400 g), escurridos y enjuagados",
+          "100 g de fideos",
+          "2 cdas de aceite de oliva",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Salpimienta las pechugas y dóralas en una olla grande con el aceite, 2-3 min por cada lado. Sácalas y resérvalas.",
+      "Trocea el puerro, las zanahorias y el calabacín, y pica los ajos. Échalos en la misma olla con sal y pimienta. Si el fondo se ha pegado, añade un chorrito de agua y rasca con la cuchara para despegarlo.",
+      "Sofríe las verduras a fuego medio unos 5 min.",
+      "Añade el tomate triturado, remueve bien y cubre con el agua. Incorpora las hojas de laurel.",
+      "Deja hervir 10 min a fuego medio.",
+      "Vuelve a meter las pechugas, tapa y deja cocer a fuego suave unos 50 min.",
+      "Saca las pechugas y el laurel, y tritura las verduras con el caldo hasta que quede fino. Prueba y ajusta de sal.",
+      "Añade los garbanzos y los fideos y cuece el tiempo que indique el paquete de los fideos (unos 4-5 min).",
+      "Mientras, desmenuza el pollo con dos tenedores. Incorpóralo a la sopa, mezcla y deja 2 min más para que se caliente. Sirve."
+    ],
+    "notas": [
+      "El truco está en triturar las verduras: el caldo queda con cuerpo sin necesidad de nata ni harina.",
+      "Si la vas a guardar, cuece los fideos aparte o añádelos al recalentar; si no, absorben el caldo. Sin fideos aguanta 4 días en la nevera y se congela bien.",
+      "Puedes cambiar los fideos por arroz o por pasta pequeña, o quitar los garbanzos para una versión más ligera."
+    ],
+    "nutricion": {
+      "kcal": 320,
+      "proteina": 32,
+      "hidratos": 25,
+      "grasa": 8,
+      "fibra": 4,
+      "estimada": true
+    }
   }
 ]
