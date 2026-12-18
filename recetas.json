@@ -5407,5 +5407,64 @@
       "fibra": 12,
       "estimada": true
     }
+  },
+  {
+    "id": "wrap-proteico-cottage",
+    "titulo": "Wrap proteico de queso cottage",
+    "categoria": "Al horno",
+    "etiquetas": [
+      "Ligera",
+      "Para guardar"
+    ],
+    "anadida": "2026-12-18",
+    "datos": {
+      "raciones": "2 wraps",
+      "tiempo": "40 min + 10 min de enfriado"
+    },
+    "resumen": "Una lámina sin harina hecha solo con queso cottage, huevo y orégano, horneada hasta que queda flexible y dorada. Se rellena como una tortilla de trigo: aquí con pollo, lechuga, tomate y aguacate.",
+    "ingredientes": [
+      {
+        "grupo": "Base del wrap",
+        "items": [
+          "200 g de queso cottage",
+          "2 huevos",
+          "1 cdta de orégano seco",
+          "1/2 cdta de sal",
+          "Unas gotas de aceite de oliva para el papel"
+        ]
+      },
+      {
+        "grupo": "Relleno (para los 2 wraps)",
+        "items": [
+          "150 g de pechuga de pollo a la plancha en tiras",
+          "Un puñado de lechuga o canónigos",
+          "1 tomate en rodajas finas",
+          "1/2 aguacate en láminas",
+          "Sal y pimienta"
+        ]
+      }
+    ],
+    "pasos": [
+      "Precalienta el horno a 180 °C con calor arriba y abajo. Forra una bandeja de horno con papel y úntalo con unas gotas de aceite.",
+      "Tritura el queso cottage con los huevos, el orégano y la sal en la batidora de vaso hasta tener una crema lisa, 30-60 s.",
+      "Vierte la mezcla sobre el papel y extiéndela con una espátula en un rectángulo de unos 30 × 25 cm, con un grosor uniforme de 3-4 mm.",
+      "Hornea 30 min, hasta que la superficie esté dorada y seca al tacto. Si los bordes se tuestan demasiado antes de tiempo, baja a 170 °C.",
+      "Deja enfriar la lámina 10 min sobre el papel y despégala con cuidado.",
+      "Córtala por la mitad, reparte el relleno sobre cada trozo, salpimienta y enrolla o dobla como un wrap."
+    ],
+    "notas": [
+      "Si el cottage trae mucho suero, escúrrelo unos minutos en un colador antes de triturarlo; así la lámina queda más firme.",
+      "No la extiendas demasiado fina o se romperá al doblarla; mejor 3-4 mm que menos.",
+      "Las láminas sin rellenar aguantan 3 días en la nevera, separadas con papel de horno. Sirven también para el tupper.",
+      "Otros rellenos: atún con yogur y pepino, salmón ahumado con queso crema y rúcula, o pavo con queso y tomate."
+    ],
+    "nutricion": {
+      "kcal": 370,
+      "proteina": 40,
+      "hidratos": 10,
+      "grasa": 18,
+      "fibra": 4,
+      "estimada": true
+    }
   }
 ]
