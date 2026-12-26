@@ -5522,5 +5522,65 @@
       "fibra": 4,
       "estimada": true
     }
+  },
+  {
+    "id": "pasta-pesto-nueces-calabacin-guanciale",
+    "titulo": "Pasta con pesto de nueces y calabacín con guanciale",
+    "categoria": "Arroces y pasta",
+    "etiquetas": [
+      "Rápida"
+    ],
+    "anadida": "2026-12-27",
+    "datos": {
+      "raciones": "4",
+      "tiempo": "25 min"
+    },
+    "resumen": "Pasta corta con un pesto cremoso de calabacín salteado, nueces, queso curado y albahaca, terminada con guanciale crujiente y pimienta negra. Sin nata: la cremosidad sale del calabacín y del agua de cocer la pasta.",
+    "ingredientes": [
+      {
+        "grupo": "Pesto de nueces y calabacín",
+        "items": [
+          "250 g de calabacín",
+          "30 g de nueces peladas",
+          "20 g de grana padano rallado",
+          "1 diente de ajo",
+          "2 hojas de albahaca",
+          "2 cdas de aceite de oliva virgen extra",
+          "1 pizca de sal"
+        ]
+      },
+      {
+        "grupo": "Pasta",
+        "items": [
+          "320 g de pasta corta (gnocchetti, cavatelli o casarecce)",
+          "100 g de guanciale",
+          "1 cazo de agua de cocer la pasta",
+          "Pimienta negra recién molida",
+          "Albahaca fresca para servir"
+        ]
+      }
+    ],
+    "pasos": [
+      "Pon a hervir abundante agua con sal para la pasta.",
+      "Corta el calabacín en rodajas finas y saltéalo en una sartén con 1 cda de aceite, el ajo pelado y una pizca de sal, a fuego medio, unos 8-10 min, hasta que esté tierno. Deja que se temple un poco.",
+      "Corta el guanciale en tiras y dóralo en otra sartén sin aceite, a fuego medio-bajo, unos 6-8 min, hasta que suelte la grasa y quede crujiente. Sácalo y resérvalo; deja la grasa en la sartén.",
+      "Cuece la pasta el tiempo que indique el paquete menos 1 min. Antes de escurrirla, guarda un cazo del agua de cocción.",
+      "Mientras, tritura el calabacín (con el ajo), las nueces, el queso, la albahaca y el resto del aceite con 2-3 cdas del agua de la pasta, hasta tener una crema fina. Prueba y ajusta de sal.",
+      "Escurre la pasta y échala a la sartén con la grasa del guanciale. Añade el pesto y un chorrito de agua de cocción, y remueve a fuego suave 1 min hasta que quede cremosa y bien ligada.",
+      "Sirve con el guanciale crujiente por encima, pimienta negra recién molida y unas hojas de albahaca."
+    ],
+    "notas": [
+      "Si no encuentras guanciale, usa panceta curada en tiras; el resultado es muy parecido.",
+      "Si el pesto queda espeso al mezclar, añade agua de la pasta poco a poco: el almidón lo vuelve cremoso sin necesidad de nata.",
+      "El pesto aguanta 2 días en la nevera en un bote con una capa de aceite por encima."
+    ],
+    "nutricion": {
+      "kcal": 570,
+      "proteina": 16,
+      "hidratos": 61,
+      "grasa": 29,
+      "fibra": 4,
+      "estimada": true
+    }
   }
 ]
